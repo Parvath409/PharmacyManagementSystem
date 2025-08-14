@@ -1,0 +1,1997 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<com.yattasolutions.uml.diagrams.classifier:ClassDiagram xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:com.yattasolutions.uml.diagrams.classifier="http://ns.yatta-solutions.com/umllab/diagrams/classifier/1.1.0" xmi:id="_V8M50Hg0EfC21uGxCw163w">
+  <modelElement href="Orders-Micro-Service-PMS2.uml#_XBCa8Hg0EfC21uGxCw163w"/>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_X-wAYHg0EfC21uGxCw163w" sourceAnchor="0.0,13.0" targetAnchor="0.0,78.0" target="_X_p_UHg0EfC21uGxCw163w" source="_X-wAaXg0EfC21uGxCw163w">
+    <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt2doHg0EfC21uGxCw163w"/>
+    <bendpoints xmi:id="_PQKNsHg2EfC21uGxCw163w" sourceX="-1697" targetX="-428" targetY="-328"/>
+    <bendpoints xmi:id="_PQKNsXg2EfC21uGxCw163w" sourceX="-1695" sourceY="328" targetX="-426"/>
+    <stereotypes xmi:id="_X-wAYXg0EfC21uGxCw163w" name="Reference">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt3EsHg0EfC21uGxCw163w"/>
+    </stereotypes>
+    <nameVisual xmi:id="_X-wAYng0EfC21uGxCw163w" text="">
+      <visualProperties xmi:id="_YQ4SMHg0EfC21uGxCw163w" position="42.0,-163.0000000000001"/>
+    </nameVisual>
+    <sourceRole xmi:id="_X-wAY3g0EfC21uGxCw163w" aggregationKind="NONE" name="">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt2doXg0EfC21uGxCw163w"/>
+      <visualProperties xmi:id="_YQ3rKXg0EfC21uGxCw163w" position="-16.0,-86.0"/>
+      <visibility xmi:id="_X-wAZHg0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X-wAZXg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_X-wAZng0EfC21uGxCw163w" aggregationKind="NONE" name="orderService" navigable="true">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtHd0Hg0EfC21uGxCw163w"/>
+      <visualProperties xmi:id="_YQ4SMXg0EfC21uGxCw163w" position="-138.0,-47.0"/>
+      <visibility xmi:id="_X-wAZ3g0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X-wAaHg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_X-3VIHg0EfC21uGxCw163w" sourceAnchor="182.0,58.0" targetAnchor="89.0,223.0" target="_X_p_UHg0EfC21uGxCw163w" source="_X-6_iXg0EfC21uGxCw163w">
+    <modelElement href="Orders-Micro-Service-PMS2.uml#_XtsspXg0EfC21uGxCw163w"/>
+    <bendpoints xmi:id="_PQK0xHg2EfC21uGxCw163w" sourceX="116" targetY="148"/>
+    <nameVisual xmi:id="_X-38MHg0EfC21uGxCw163w" text="">
+      <visualProperties xmi:id="_YQ4SM3g0EfC21uGxCw163w" position="-18.0,-104.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_X-38MXg0EfC21uGxCw163w" aggregationKind="NONE" name="allOrders" navigable="true">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XEBdgHg0EfC21uGxCw163w"/>
+      <visualProperties xmi:id="_YQ4SMng0EfC21uGxCw163w" position="63.0,-17.5"/>
+      <visibility xmi:id="_X-4jQng0EfC21uGxCw163w" label="~"/>
+      <cardinality xmi:id="_X-4jQXg0EfC21uGxCw163w" label="1..*" max="-1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_X-4jQHg0EfC21uGxCw163w" aggregationKind="NONE" name="">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_Xtsspng0EfC21uGxCw163w"/>
+      <visualProperties xmi:id="_YQ4SNHg0EfC21uGxCw163w" position="-16.0,62.0"/>
+      <visibility xmi:id="_X-4jRHg0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X-4jQ3g0EfC21uGxCw163w" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_X-5KUHg0EfC21uGxCw163w" source="_X-6_iXg0EfC21uGxCw163w">
+    <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt3EsXg0EfC21uGxCw163w"/>
+    <stereotypes xmi:id="_X-5KUXg0EfC21uGxCw163w" name="Reference">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt3rwHg0EfC21uGxCw163w"/>
+    </stereotypes>
+    <nameVisual xmi:id="_X-5KUng0EfC21uGxCw163w" text=""/>
+    <sourceRole xmi:id="_X-5KU3g0EfC21uGxCw163w" aggregationKind="NONE" name="">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt3Esng0EfC21uGxCw163w"/>
+      <visibility xmi:id="_X-5KVHg0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X-5KVXg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_X-5KVng0EfC21uGxCw163w" aggregationKind="NONE" name="order_date" navigable="true">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtIr9Xg0EfC21uGxCw163w"/>
+      <visibility xmi:id="_X-5KV3g0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X-5KWHg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_X-5xYHg0EfC21uGxCw163w" sourceAnchor="182.0,118.0" targetAnchor="0.0,149.0" target="_X_AfEHg0EfC21uGxCw163w" source="_X-6_iXg0EfC21uGxCw163w">
+    <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt3rwXg0EfC21uGxCw163w"/>
+    <bendpoints xmi:id="_PQK0xXg2EfC21uGxCw163w" sourceX="651" targetX="-227" targetY="472"/>
+    <bendpoints xmi:id="_PQK0xng2EfC21uGxCw163w" sourceX="651" sourceY="-472" targetX="-227"/>
+    <stereotypes xmi:id="_X-5xYXg0EfC21uGxCw163w" name="Reference">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt454Hg0EfC21uGxCw163w"/>
+    </stereotypes>
+    <nameVisual xmi:id="_X-5xYng0EfC21uGxCw163w" text="">
+      <visualProperties xmi:id="_YQ45QXg0EfC21uGxCw163w" position="1.0,-195.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_X-5xY3g0EfC21uGxCw163w" aggregationKind="NONE" name="">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt3rwng0EfC21uGxCw163w"/>
+      <visualProperties xmi:id="_YQ45QHg0EfC21uGxCw163w" position="58.636363636363626,2.0"/>
+      <visibility xmi:id="_X-5xZHg0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X-5xZXg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_X-5xZng0EfC21uGxCw163w" aggregationKind="NONE" name="order_items" navigable="true">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtJTAng0EfC21uGxCw163w"/>
+      <visualProperties xmi:id="_YQ45Qng0EfC21uGxCw163w" position="-127.33333333333326,1.9999999999999432"/>
+      <visibility xmi:id="_X-5xZ3g0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X-5xaHg0EfC21uGxCw163w" label="1..*" max="-1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_X-6YcHg0EfC21uGxCw163w" sourceAnchor="182.0,15.0" targetAnchor="0.0,52.0" target="_X_DiaXg0EfC21uGxCw163w" source="_X-6_iXg0EfC21uGxCw163w">
+    <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt454Xg0EfC21uGxCw163w"/>
+    <stereotypes xmi:id="_X-6YcXg0EfC21uGxCw163w" name="Reference">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt4543g0EfC21uGxCw163w"/>
+    </stereotypes>
+    <nameVisual xmi:id="_X-6Ycng0EfC21uGxCw163w" text="">
+      <visualProperties xmi:id="_YQ5gUXg0EfC21uGxCw163w" position="-33.0,-39.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_X-6Yc3g0EfC21uGxCw163w" aggregationKind="NONE" name="">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt454ng0EfC21uGxCw163w"/>
+      <visualProperties xmi:id="_YQ5gUHg0EfC21uGxCw163w" position="5.0,2.0"/>
+      <visibility xmi:id="_X-6YdHg0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X-6YdXg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_X-6Ydng0EfC21uGxCw163w" aggregationKind="NONE" name="prescription" navigable="true">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtJ6E3g0EfC21uGxCw163w"/>
+      <visualProperties xmi:id="_YQ5gUng0EfC21uGxCw163w" position="-41.5,41.0"/>
+      <visibility xmi:id="_X-6Yd3g0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X-6YeHg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_X-6YeXg0EfC21uGxCw163w" sourceAnchor="0.0,126.0" targetAnchor="0.0,67.0" target="_X_QWuXg0EfC21uGxCw163w" source="_X-6_iXg0EfC21uGxCw163w">
+    <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt5g8Hg0EfC21uGxCw163w"/>
+    <bendpoints xmi:id="_PQK0x3g2EfC21uGxCw163w" sourceX="-424" targetX="-533" targetY="539"/>
+    <bendpoints xmi:id="_PQK0yHg2EfC21uGxCw163w" sourceX="-424" sourceY="-539" targetX="-533"/>
+    <stereotypes xmi:id="_X-6Yeng0EfC21uGxCw163w" name="Reference">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt5g8ng0EfC21uGxCw163w"/>
+    </stereotypes>
+    <nameVisual xmi:id="_X-6Ye3g0EfC21uGxCw163w" text="">
+      <visualProperties xmi:id="_YQ6HYHg0EfC21uGxCw163w" position="1.0000000000000568,212.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_X-6YfHg0EfC21uGxCw163w" aggregationKind="NONE" name="">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt5g8Xg0EfC21uGxCw163w"/>
+      <visualProperties xmi:id="_YQ5gU3g0EfC21uGxCw163w" position="-53.0,2.0"/>
+      <visibility xmi:id="_X-6YfXg0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X-6Yfng0EfC21uGxCw163w" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_X-6Yf3g0EfC21uGxCw163w" aggregationKind="NONE" name="billing_details" navigable="true">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtJ6GHg0EfC21uGxCw163w"/>
+      <visualProperties xmi:id="_YQ6HYXg0EfC21uGxCw163w" position="-151.42857142857133,-46.999999999999886"/>
+      <visibility xmi:id="_X-6YgHg0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X-6YgXg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_X-6_gHg0EfC21uGxCw163w" sourceAnchor="182.0,88.0" targetAnchor="46.0,61.0" target="_X_fAOXg0EfC21uGxCw163w" source="_X-6_iXg0EfC21uGxCw163w">
+    <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt5g83g0EfC21uGxCw163w"/>
+    <bendpoints xmi:id="_PQK0yXg2EfC21uGxCw163w" sourceX="530" targetY="250"/>
+    <stereotypes xmi:id="_X-6_gXg0EfC21uGxCw163w" name="Reference">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt6IAHg0EfC21uGxCw163w"/>
+    </stereotypes>
+    <nameVisual xmi:id="_X-6_gng0EfC21uGxCw163w" text="">
+      <visualProperties xmi:id="_YQ6HY3g0EfC21uGxCw163w" position="2.0,-141.20000000000005"/>
+    </nameVisual>
+    <sourceRole xmi:id="_X-6_g3g0EfC21uGxCw163w" aggregationKind="NONE" name="">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt5g9Hg0EfC21uGxCw163w"/>
+      <visualProperties xmi:id="_YQ6HYng0EfC21uGxCw163w" position="97.1875,2.0"/>
+      <visibility xmi:id="_X-6_hHg0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X-6_hXg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_X-6_hng0EfC21uGxCw163w" aggregationKind="NONE" name="order_tracking" navigable="true">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtKhLHg0EfC21uGxCw163w"/>
+      <visualProperties xmi:id="_YQ6HZHg0EfC21uGxCw163w" position="2.0,34.83333333333337"/>
+      <visibility xmi:id="_X-6_h3g0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X-6_iHg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_X_DiYHg0EfC21uGxCw163w" sourceAnchor="36.0,0.0" targetAnchor="148.0,114.0" target="_X_F-oHg0EfC21uGxCw163w" source="_X_DiaXg0EfC21uGxCw163w">
+    <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt6IAXg0EfC21uGxCw163w"/>
+    <bendpoints xmi:id="_PQKNsng2EfC21uGxCw163w" sourceY="-38" targetX="92" targetY="-1"/>
+    <stereotypes xmi:id="_X_DiYXg0EfC21uGxCw163w" name="Reference">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt6vEHg0EfC21uGxCw163w"/>
+    </stereotypes>
+    <nameVisual xmi:id="_X_DiYng0EfC21uGxCw163w" text="">
+      <visualProperties xmi:id="_YQ6ucXg0EfC21uGxCw163w" position="-39.0,7.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_X_DiY3g0EfC21uGxCw163w" aggregationKind="NONE" name="">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt6IAng0EfC21uGxCw163w"/>
+      <visualProperties xmi:id="_YQ6ucHg0EfC21uGxCw163w" position="-61.0,-36.0"/>
+      <visibility xmi:id="_X_DiZHg0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X_DiZXg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_X_DiZng0EfC21uGxCw163w" aggregationKind="NONE" name="document" navigable="true">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtOylHg0EfC21uGxCw163w"/>
+      <visualProperties xmi:id="_YQ6ucng0EfC21uGxCw163w" position="8.0,-47.0"/>
+      <visibility xmi:id="_X_DiZ3g0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_DiaHg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_X_JB8Hg0EfC21uGxCw163w" sourceAnchor="273.0,37.0" targetAnchor="0.0,71.0" target="_X_UBEHg0EfC21uGxCw163w" source="_X_QWuXg0EfC21uGxCw163w">
+    <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt6vEXg0EfC21uGxCw163w"/>
+    <stereotypes xmi:id="_X_JB8Xg0EfC21uGxCw163w" name="Reference">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt7WIHg0EfC21uGxCw163w"/>
+    </stereotypes>
+    <nameVisual xmi:id="_X_JB8ng0EfC21uGxCw163w" text="">
+      <visualProperties xmi:id="_YQ6udHg0EfC21uGxCw163w" position="-35.0,2.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_X_JB83g0EfC21uGxCw163w" aggregationKind="NONE" name="">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt6vEng0EfC21uGxCw163w"/>
+      <visualProperties xmi:id="_YQ6uc3g0EfC21uGxCw163w" position="17.0,-47.0"/>
+      <visibility xmi:id="_X_JB9Hg0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X_JB9Xg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_X_JB9ng0EfC21uGxCw163w" aggregationKind="NONE" name="applied_offers" navigable="true">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtR15Hg0EfC21uGxCw163w"/>
+      <visualProperties xmi:id="_YQ7VgHg0EfC21uGxCw163w" position="-164.0,2.0"/>
+      <visibility xmi:id="_X_JB93g0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_JB-Hg0EfC21uGxCw163w" label="1..*" max="-1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_X_PvoHg0EfC21uGxCw163w" sourceAnchor="0.0,9.0" targetAnchor="116.0,164.0" target="_X_WdUHg0EfC21uGxCw163w" source="_X_QWuXg0EfC21uGxCw163w">
+    <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt7WIXg0EfC21uGxCw163w"/>
+    <bendpoints xmi:id="_PQKNs3g2EfC21uGxCw163w" sourceX="-533" targetX="-853" targetY="-544"/>
+    <bendpoints xmi:id="_PQK0wHg2EfC21uGxCw163w" sourceX="-536" sourceY="650" targetX="-856" targetY="106"/>
+    <bendpoints xmi:id="_PQK0wXg2EfC21uGxCw163w" sourceX="320" sourceY="650" targetY="106"/>
+    <stereotypes xmi:id="_X_PvoXg0EfC21uGxCw163w" name="Reference">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt7WI3g0EfC21uGxCw163w"/>
+    </stereotypes>
+    <nameVisual xmi:id="_X_Pvong0EfC21uGxCw163w" text="">
+      <visualProperties xmi:id="_YQ7Vgng0EfC21uGxCw163w" position="40.99999999999994,-18.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_X_Pvo3g0EfC21uGxCw163w" aggregationKind="NONE" name="">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt7WIng0EfC21uGxCw163w"/>
+      <visualProperties xmi:id="_YQ7VgXg0EfC21uGxCw163w" position="-81.0,-47.0"/>
+      <visibility xmi:id="_X_PvpHg0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X_PvpXg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_X_Pvpng0EfC21uGxCw163w" aggregationKind="NONE" name="gst_calculation" navigable="true">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtSc8ng0EfC21uGxCw163w"/>
+      <visualProperties xmi:id="_YQ7Vg3g0EfC21uGxCw163w" position="-135.0,60.0"/>
+      <visibility xmi:id="_X_Pvp3g0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_PvqHg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_X_PvqXg0EfC21uGxCw163w" sourceAnchor="0.0,145.0" targetAnchor="271.0,63.0" target="_X_ZgoHg0EfC21uGxCw163w" source="_X_QWuXg0EfC21uGxCw163w">
+    <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt7WJHg0EfC21uGxCw163w"/>
+    <stereotypes xmi:id="_X_Pvqng0EfC21uGxCw163w" name="Reference">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt79MHg0EfC21uGxCw163w"/>
+    </stereotypes>
+    <nameVisual xmi:id="_X_Pvq3g0EfC21uGxCw163w" text="">
+      <visualProperties xmi:id="_YQ78kXg0EfC21uGxCw163w" position="-18.0,2.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_X_PvrHg0EfC21uGxCw163w" aggregationKind="NONE" name="">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt7WJXg0EfC21uGxCw163w"/>
+      <visualProperties xmi:id="_YQ78kHg0EfC21uGxCw163w" position="-29.0,2.0"/>
+      <visibility xmi:id="_X_PvrXg0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X_Pvrng0EfC21uGxCw163w" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_X_Pvr3g0EfC21uGxCw163w" aggregationKind="NONE" name="final_total" navigable="true">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtSc-Xg0EfC21uGxCw163w"/>
+      <visualProperties xmi:id="_YQ78kng0EfC21uGxCw163w" position="39.0,-46.99999999999997"/>
+      <visibility xmi:id="_X_PvsHg0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_PvsXg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_X_QWsHg0EfC21uGxCw163w" sourceAnchor="136.0,0.0" targetAnchor="0.0,15.0" target="_X_b84Hg0EfC21uGxCw163w" source="_X_QWuXg0EfC21uGxCw163w">
+    <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt79MXg0EfC21uGxCw163w"/>
+    <bendpoints xmi:id="_PQK0wng2EfC21uGxCw163w" sourceX="-1" sourceY="-50" targetX="-1082"/>
+    <stereotypes xmi:id="_X_QWsXg0EfC21uGxCw163w" name="Reference">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt8kQHg0EfC21uGxCw163w"/>
+    </stereotypes>
+    <nameVisual xmi:id="_X_QWsng0EfC21uGxCw163w" text="">
+      <visualProperties xmi:id="_YQ8joHg0EfC21uGxCw163w" position="522.0,2.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_X_QWs3g0EfC21uGxCw163w" aggregationKind="NONE" name="">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt79Mng0EfC21uGxCw163w"/>
+      <visualProperties xmi:id="_YQ78k3g0EfC21uGxCw163w" position="41.0,-48.0"/>
+      <visibility xmi:id="_X_QWtHg0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X_QWtXg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_X_QWtng0EfC21uGxCw163w" aggregationKind="NONE" name="doc" navigable="true">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtTrFng0EfC21uGxCw163w"/>
+      <visualProperties xmi:id="_YQ8joXg0EfC21uGxCw163w" position="-102.0,-46.99999999999993"/>
+      <visibility xmi:id="_X_QWt3g0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_QWuHg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_X_fAMHg0EfC21uGxCw163w" sourceAnchor="43.0,0.0" targetAnchor="180.0,52.0" target="_X_iDgHg0EfC21uGxCw163w" source="_X_fAOXg0EfC21uGxCw163w">
+    <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt8kQXg0EfC21uGxCw163w"/>
+    <bendpoints xmi:id="_PQK0w3g2EfC21uGxCw163w" sourceX="-4" sourceY="-164" targetX="46"/>
+    <stereotypes xmi:id="_X_fAMXg0EfC21uGxCw163w" name="Reference">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt8kQ3g0EfC21uGxCw163w"/>
+    </stereotypes>
+    <nameVisual xmi:id="_X_fAMng0EfC21uGxCw163w" text="">
+      <visualProperties xmi:id="_YQ8jo3g0EfC21uGxCw163w" position="-38.0,41.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_X_fAM3g0EfC21uGxCw163w" aggregationKind="NONE" name="">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt8kQng0EfC21uGxCw163w"/>
+      <visualProperties xmi:id="_YQ8jong0EfC21uGxCw163w" position="2.0,-75.0"/>
+      <visibility xmi:id="_X_fANHg0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X_fANXg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_X_fANng0EfC21uGxCw163w" aggregationKind="NONE" name="stage_history" navigable="true">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_Xta_0Hg0EfC21uGxCw163w"/>
+      <visualProperties xmi:id="_YQ8jpHg0EfC21uGxCw163w" position="55.0,30.0"/>
+      <visibility xmi:id="_X_fAN3g0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_fAOHg0EfC21uGxCw163w" label="1..*" max="-1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_X_gOUHg0EfC21uGxCw163w" source="_X_iDgHg0EfC21uGxCw163w">
+    <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt9LUHg0EfC21uGxCw163w"/>
+    <stereotypes xmi:id="_X_g1Y3g0EfC21uGxCw163w" name="Reference">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt9LUng0EfC21uGxCw163w"/>
+    </stereotypes>
+    <nameVisual xmi:id="_X_g1YHg0EfC21uGxCw163w" text=""/>
+    <sourceRole xmi:id="_X_g1YXg0EfC21uGxCw163w" aggregationKind="NONE" name="">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt9LUXg0EfC21uGxCw163w"/>
+      <visibility xmi:id="_X_g1ZXg0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X_g1ZHg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_X_g1Yng0EfC21uGxCw163w" aggregationKind="NONE" name="timestamp" navigable="true">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_Xtbm7Hg0EfC21uGxCw163w"/>
+      <visibility xmi:id="_X_g1Z3g0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_g1Zng0EfC21uGxCw163w" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_X_tpsHg0EfC21uGxCw163w" sourceAnchor="441.0,36.0" targetAnchor="0.0,79.0" target="_X_lt4Hg0EfC21uGxCw163w" source="_X_wF8Hg0EfC21uGxCw163w">
+    <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt9LU3g0EfC21uGxCw163w"/>
+    <stereotypes xmi:id="_X_uQw3g0EfC21uGxCw163w" name="Reference">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt9yYHg0EfC21uGxCw163w"/>
+    </stereotypes>
+    <nameVisual xmi:id="_X_uQwHg0EfC21uGxCw163w" text="">
+      <visualProperties xmi:id="_YQ9KsXg0EfC21uGxCw163w" position="-10.0,2.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_X_uQwXg0EfC21uGxCw163w" aggregationKind="NONE" name="">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt9LVHg0EfC21uGxCw163w"/>
+      <visualProperties xmi:id="_YQ9KsHg0EfC21uGxCw163w" position="6.0,-18.0"/>
+      <visibility xmi:id="_X_ve4Xg0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X_ve4Hg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_X_uQwng0EfC21uGxCw163w" aggregationKind="NONE" name="orderRepository" navigable="true">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XteDIHg0EfC21uGxCw163w"/>
+      <visualProperties xmi:id="_YQ9Ksng0EfC21uGxCw163w" position="-88.0,46.0"/>
+      <visibility xmi:id="_X_ve43g0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_ve4ng0EfC21uGxCw163w" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:GeneralizationVisual" xmi:id="_X_tpsXg0EfC21uGxCw163w" sourceAnchor="0.0,88.0" targetAnchor="418.0,110.0" dashed="true" superClass="_X_p_UHg0EfC21uGxCw163w" subClass="_X_wF8Hg0EfC21uGxCw163w">
+    <modelElement href="Orders-Micro-Service-PMS2.uml#_XssAAHg0EfC21uGxCw163w"/>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_X_2MkHg0EfC21uGxCw163w" sourceAnchor="321.0,68.0" targetAnchor="0.0,110.0" target="_X_p_UHg0EfC21uGxCw163w" source="_X_4o2Xg0EfC21uGxCw163w">
+    <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt_nkXg0EfC21uGxCw163w"/>
+    <stereotypes xmi:id="_X_2MlHg0EfC21uGxCw163w" name="Reference">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XuAOoHg0EfC21uGxCw163w"/>
+    </stereotypes>
+    <nameVisual xmi:id="_X_2MkXg0EfC21uGxCw163w" text="">
+      <visualProperties xmi:id="_YQ9KtHg0EfC21uGxCw163w" position="-4.0,-19.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_X_2Mkng0EfC21uGxCw163w" aggregationKind="NONE" name="">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt_nkng0EfC21uGxCw163w"/>
+      <visualProperties xmi:id="_YQ9Ks3g0EfC21uGxCw163w" position="14.0,2.0"/>
+      <visibility xmi:id="_X_3asXg0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X_3asHg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_X_2Mk3g0EfC21uGxCw163w" aggregationKind="NONE" name="orderService" navigable="true">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtfRRXg0EfC21uGxCw163w"/>
+      <visualProperties xmi:id="_YQ9xwHg0EfC21uGxCw163w" position="-81.0,-22.0"/>
+      <visibility xmi:id="_X_3as3g0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_3asng0EfC21uGxCw163w" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_X_4BwHg0EfC21uGxCw163w" source="_X_4o2Xg0EfC21uGxCw163w">
+    <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt9yYXg0EfC21uGxCw163w"/>
+    <stereotypes xmi:id="_X_4BwXg0EfC21uGxCw163w" name="Reference">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt-ZcHg0EfC21uGxCw163w"/>
+    </stereotypes>
+    <nameVisual xmi:id="_X_4Bwng0EfC21uGxCw163w" text=""/>
+    <sourceRole xmi:id="_X_4Bw3g0EfC21uGxCw163w" aggregationKind="NONE" name="">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt9yYng0EfC21uGxCw163w"/>
+      <visibility xmi:id="_X_4BxHg0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X_4BxXg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_X_4Bxng0EfC21uGxCw163w" aggregationKind="NONE" name="mockMvc" navigable="true">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XteqMng0EfC21uGxCw163w"/>
+      <visibility xmi:id="_X_4Bx3g0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_4ByHg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_X_4o0Hg0EfC21uGxCw163w" source="_X_4o2Xg0EfC21uGxCw163w">
+    <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt-ZcXg0EfC21uGxCw163w"/>
+    <stereotypes xmi:id="_X_4o0Xg0EfC21uGxCw163w" name="Reference">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt_nkHg0EfC21uGxCw163w"/>
+    </stereotypes>
+    <nameVisual xmi:id="_X_4o0ng0EfC21uGxCw163w" text=""/>
+    <sourceRole xmi:id="_X_4o03g0EfC21uGxCw163w" aggregationKind="NONE" name="">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_Xt-Zcng0EfC21uGxCw163w"/>
+      <visibility xmi:id="_X_4o1Hg0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X_4o1Xg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_X_4o1ng0EfC21uGxCw163w" aggregationKind="NONE" name="objectMapper" navigable="true">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtfRQng0EfC21uGxCw163w"/>
+      <visibility xmi:id="_X_4o13g0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_4o2Hg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_X_-vcHg0EfC21uGxCw163w" name="Exception">
+    <modelElement href="Orders-Micro-Service-PMS2.uml#_XtFBkHg0EfC21uGxCw163w"/>
+    <visualProperties xmi:id="_X_-vcXg0EfC21uGxCw163w" position="592.0,1758.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_X_-vcng0EfC21uGxCw163w" name="Reference">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtFBkXg0EfC21uGxCw163w"/>
+    </stereotypes>
+    <visibility xmi:id="_X_-vc3g0EfC21uGxCw163w" label="+"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_X_0XYHg0EfC21uGxCw163w" name="OrdersMicroServicePmsApplicationTests">
+    <modelElement href="Orders-Micro-Service-PMS2.uml#_XEf-oHg0EfC21uGxCw163w"/>
+    <visualProperties xmi:id="_X_0XYXg0EfC21uGxCw163w" position="14.0,1757.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_X_0XYng0EfC21uGxCw163w" name="LegacyStyledElement">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XEglsHg0EfC21uGxCw163w"/>
+    </stereotypes>
+    <stereotypes xmi:id="_X_0XY3g0EfC21uGxCw163w" name="Annotations">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XEhMwng0EfC21uGxCw163w"/>
+    </stereotypes>
+    <visibility xmi:id="_X_0XZHg0EfC21uGxCw163w" label="~"/>
+    <operations xmi:id="_X_0XZXg0EfC21uGxCw163w" name="contextLoads">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XEglsXg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_0XZng0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XEhMwHg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_0XZ3g0EfC21uGxCw163w" label="~"/>
+      <cardinality xmi:id="_X_0XaHg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_X-rH4Hg0EfC21uGxCw163w" name="OrdersMicroServicePmsApplication">
+    <modelElement href="Orders-Micro-Service-PMS2.uml#_XC3m8Hg0EfC21uGxCw163w"/>
+    <visualProperties xmi:id="_X-rH4Xg0EfC21uGxCw163w" position="313.0,1757.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_X-rH4ng0EfC21uGxCw163w" name="LegacyStyledElement">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XC41EHg0EfC21uGxCw163w"/>
+    </stereotypes>
+    <stereotypes xmi:id="_X-rH43g0EfC21uGxCw163w" name="Annotations">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XC6DMXg0EfC21uGxCw163w"/>
+    </stereotypes>
+    <visibility xmi:id="_X-rH5Hg0EfC21uGxCw163w" label="+"/>
+    <operations xmi:id="_X-rH5Xg0EfC21uGxCw163w" name="main" staticOperation="true">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XC5cIHg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X-rH5ng0EfC21uGxCw163w" name="StyledElement">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XC5cIng0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X-rH53g0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X-rH6Hg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <parameters xmi:id="_X-rH6Xg0EfC21uGxCw163w" name="args">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XC5cIXg0EfC21uGxCw163w"/>
+        <cardinality xmi:id="_X-rH6ng0EfC21uGxCw163w" label="1..*" max="-1" min="1"/>
+        <type xmi:id="_X-rH63g0EfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_X-wAaXg0EfC21uGxCw163w" name="OrderController" associationsOut="_X-wAYHg0EfC21uGxCw163w">
+    <modelElement href="Orders-Micro-Service-PMS2.uml#_XC6qQ3g0EfC21uGxCw163w"/>
+    <visualProperties xmi:id="_X-wAang0EfC21uGxCw163w" position="1902.0,3.0" size="419.0,223.0"/>
+    <stereotypes xmi:id="_X-wAa3g0EfC21uGxCw163w" name="LegacyStyledElement">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XC74YHg0EfC21uGxCw163w"/>
+    </stereotypes>
+    <stereotypes xmi:id="_X-wAbHg0EfC21uGxCw163w" name="Annotations">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XDMXEHg0EfC21uGxCw163w"/>
+    </stereotypes>
+    <visibility xmi:id="_X-wAbXg0EfC21uGxCw163w" label="+"/>
+    <attributes xmi:id="_X-wAbng0EfC21uGxCw163w" name="orderService">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtHd0Hg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X-wAb3g0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtHd0Xg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X-wAcHg0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X-wAcXg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X-wAcng0EfC21uGxCw163w" name="OrderService">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XEA2cHg0EfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_X-wAc3g0EfC21uGxCw163w" name="getAllOrders">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XC8fcHg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X-wAdHg0EfC21uGxCw163w" name="Generics">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XC9GgHg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <stereotypes xmi:id="_X-wAdXg0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XC9tkHg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X-wAdng0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X-wAd3g0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_X-wAeHg0EfC21uGxCw163w">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_Xs73oHg0EfC21uGxCw163w"/>
+        <type xmi:id="_X-wAeXg0EfC21uGxCw163w" name="ResponseEntity">
+          <modelElement href="Orders-Micro-Service-PMS2.uml#_XsS-cXg0EfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_X-wAeng0EfC21uGxCw163w" name="getOrderById">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XC9tk3g0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X-wAe3g0EfC21uGxCw163w" name="Generics">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XC-UoHg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <stereotypes xmi:id="_X-wAfHg0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XC_iwHg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X-wAfXg0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X-wAfng0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_X-wAf3g0EfC21uGxCw163w">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_Xs8esHg0EfC21uGxCw163w"/>
+        <type xmi:id="_X-wAgHg0EfC21uGxCw163w" name="ResponseEntity">
+          <modelElement href="Orders-Micro-Service-PMS2.uml#_XsS-cXg0EfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_X-wAgXg0EfC21uGxCw163w" name="id">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XC9tlHg0EfC21uGxCw163w"/>
+        <cardinality xmi:id="_X-wAgng0EfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_X-wAg3g0EfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_X-wAhHg0EfC21uGxCw163w" name="getOrdersByUserId">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XDAJ0Hg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X-wAhXg0EfC21uGxCw163w" name="Generics">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XDAw4Hg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <stereotypes xmi:id="_X-wAhng0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XDBX8Hg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X-wAh3g0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X-wAiHg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_X-wAiXg0EfC21uGxCw163w">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_Xs8esXg0EfC21uGxCw163w"/>
+        <type xmi:id="_X-wAing0EfC21uGxCw163w" name="ResponseEntity">
+          <modelElement href="Orders-Micro-Service-PMS2.uml#_XsS-cXg0EfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_X-wAi3g0EfC21uGxCw163w" name="userId">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XDAJ0Xg0EfC21uGxCw163w"/>
+        <cardinality xmi:id="_X-wAjHg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_X-wAjXg0EfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_X-wAjng0EfC21uGxCw163w" name="getOrdersByStatus">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XDB_AHg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X-wAj3g0EfC21uGxCw163w" name="Generics">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XDCmEHg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <stereotypes xmi:id="_X-wAkHg0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XDEbQng0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X-wAkXg0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X-wAkng0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_X-wAk3g0EfC21uGxCw163w">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_Xs8esng0EfC21uGxCw163w"/>
+        <type xmi:id="_X-wAlHg0EfC21uGxCw163w" name="ResponseEntity">
+          <modelElement href="Orders-Micro-Service-PMS2.uml#_XsS-cXg0EfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_X-wAlXg0EfC21uGxCw163w" name="status">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XDB_AXg0EfC21uGxCw163w"/>
+        <cardinality xmi:id="_X-wAlng0EfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_X-wAl3g0EfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_X-wAmHg0EfC21uGxCw163w" name="getOrdersByPaymentStatus">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XDFCUHg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X-wAmXg0EfC21uGxCw163w" name="Generics">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XDFpYHg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <stereotypes xmi:id="_X-wAmng0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XDGQcng0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X-wAm3g0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X-wAnHg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_X-wAnXg0EfC21uGxCw163w">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_Xs8es3g0EfC21uGxCw163w"/>
+        <type xmi:id="_X-wAnng0EfC21uGxCw163w" name="ResponseEntity">
+          <modelElement href="Orders-Micro-Service-PMS2.uml#_XsS-cXg0EfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_X-wAn3g0EfC21uGxCw163w" name="paymentStatus">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XDFCUXg0EfC21uGxCw163w"/>
+        <cardinality xmi:id="_X-wAoHg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_X-wAoXg0EfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_X-wAong0EfC21uGxCw163w" name="getOrdersByApprovalStatus">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XDG3gHg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X-wAo3g0EfC21uGxCw163w" name="Generics">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XDIFoHg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <stereotypes xmi:id="_X-wApHg0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XDJTwHg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X-wApXg0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X-wApng0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_X-wAp3g0EfC21uGxCw163w">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_Xs8etHg0EfC21uGxCw163w"/>
+        <type xmi:id="_X-wAqHg0EfC21uGxCw163w" name="ResponseEntity">
+          <modelElement href="Orders-Micro-Service-PMS2.uml#_XsS-cXg0EfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_X-wAqXg0EfC21uGxCw163w" name="approvalStatus">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XDG3gXg0EfC21uGxCw163w"/>
+        <cardinality xmi:id="_X-wAqng0EfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_X-wAq3g0EfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_X-wArHg0EfC21uGxCw163w" name="countOrdersByUserId">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XDJ60Hg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X-wArXg0EfC21uGxCw163w" name="Generics">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XDKh4Hg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <stereotypes xmi:id="_X-wArng0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XDLwAXg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X-wAr3g0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X-wAsHg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_X-wAsXg0EfC21uGxCw163w">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_Xs9FwHg0EfC21uGxCw163w"/>
+        <type xmi:id="_X-wAsng0EfC21uGxCw163w" name="ResponseEntity">
+          <modelElement href="Orders-Micro-Service-PMS2.uml#_XsS-cXg0EfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_X-wAs3g0EfC21uGxCw163w" name="userId">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XDJ60Xg0EfC21uGxCw163w"/>
+        <cardinality xmi:id="_X-wAtHg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_X-wAtXg0EfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_X-wAtng0EfC21uGxCw163w" name="createOrder">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XsWBwHg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X-wAt3g0EfC21uGxCw163w" name="Generics">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XsWo0Hg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <stereotypes xmi:id="_X-wAuHg0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XsXP43g0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X-wAuXg0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X-wAung0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_X-wAu3g0EfC21uGxCw163w">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_Xs8etXg0EfC21uGxCw163w"/>
+        <type xmi:id="_X-wAvHg0EfC21uGxCw163w" name="ResponseEntity">
+          <modelElement href="Orders-Micro-Service-PMS2.uml#_XsS-cXg0EfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_X-wAvXg0EfC21uGxCw163w" name="order">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XsWBwXg0EfC21uGxCw163w"/>
+        <cardinality xmi:id="_X-wAvng0EfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_X-wAv3g0EfC21uGxCw163w" name="OrderEO">
+          <modelElement href="Orders-Micro-Service-PMS2.uml#_XDQBcHg0EfC21uGxCw163w"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_X-wAwHg0EfC21uGxCw163w" name="updateOrder">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XsX28ng0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X-wAwXg0EfC21uGxCw163w" name="Generics">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XsYeAHg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <stereotypes xmi:id="_X-wAwng0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XsZsIXg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X-wAw3g0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X-wAxHg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_X-wAxXg0EfC21uGxCw163w">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_Xs8etng0EfC21uGxCw163w"/>
+        <type xmi:id="_X-wAxng0EfC21uGxCw163w" name="ResponseEntity">
+          <modelElement href="Orders-Micro-Service-PMS2.uml#_XsS-cXg0EfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_X-wAx3g0EfC21uGxCw163w" name="id">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XsX283g0EfC21uGxCw163w"/>
+        <cardinality xmi:id="_X-wAyHg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_X-wAyXg0EfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_X-wAyng0EfC21uGxCw163w" name="order">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XsX29Hg0EfC21uGxCw163w"/>
+        <cardinality xmi:id="_X-wAy3g0EfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_X-wAzHg0EfC21uGxCw163w" name="OrderEO">
+          <modelElement href="Orders-Micro-Service-PMS2.uml#_XDQBcHg0EfC21uGxCw163w"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_X_b84Hg0EfC21uGxCw163w" name="Document" associationsIn="_X_QWsHg0EfC21uGxCw163w">
+    <modelElement href="Orders-Micro-Service-PMS2.uml#_XDggIHg0EfC21uGxCw163w"/>
+    <visualProperties xmi:id="_X_b84Xg0EfC21uGxCw163w" position="1750.0,33.0" size="-1.0,-1.0"/>
+    <keywords xmi:id="_X_b84ng0EfC21uGxCw163w" keyword="static"/>
+    <stereotypes xmi:id="_X_b843g0EfC21uGxCw163w" name="Annotations">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XDhHMHg0EfC21uGxCw163w"/>
+    </stereotypes>
+    <visibility xmi:id="_X_b85Hg0EfC21uGxCw163w" label="+"/>
+    <attributes xmi:id="_X_b85Xg0EfC21uGxCw163w" name="name">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtZKpXg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_b85ng0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtZKpng0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_b853g0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_b86Hg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X_b86Xg0EfC21uGxCw163w" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_X_b86ng0EfC21uGxCw163w" name="type">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtZxtHg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_b863g0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtZxtXg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_b87Hg0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_b87Xg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X_b87ng0EfC21uGxCw163w" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_X_b873g0EfC21uGxCw163w" name="size">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtZxung0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_b88Hg0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtaYwHg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_b88Xg0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_b88ng0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X_b883g0EfC21uGxCw163w" name="Long">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_Xs9s0Xg0EfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_X_b89Hg0EfC21uGxCw163w" name="data">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtaYxXg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_b89Xg0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtaYxng0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_b89ng0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_b893g0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X_b8-Hg0EfC21uGxCw163w" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_X_AfEHg0EfC21uGxCw163w" name="OrderItem" associationsIn="_X-5xYHg0EfC21uGxCw163w">
+    <modelElement href="Orders-Micro-Service-PMS2.uml#_XDSdsHg0EfC21uGxCw163w"/>
+    <visualProperties xmi:id="_X_AfEXg0EfC21uGxCw163w" position="1483.0,76.0" size="-1.0,-1.0"/>
+    <keywords xmi:id="_X_AfEng0EfC21uGxCw163w" keyword="static"/>
+    <stereotypes xmi:id="_X_AfE3g0EfC21uGxCw163w" name="Annotations">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XDUS4Hg0EfC21uGxCw163w"/>
+    </stereotypes>
+    <visibility xmi:id="_X_AfFHg0EfC21uGxCw163w" label="+"/>
+    <attributes xmi:id="_X_AfFXg0EfC21uGxCw163w" name="medicine_id">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtLINHg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_AfFng0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtLINXg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_AfF3g0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_AfGHg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X_AfGXg0EfC21uGxCw163w" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_X_AfGng0EfC21uGxCw163w" name="requested_quantity">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtLvQ3g0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_AfG3g0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtLvRHg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_AfHHg0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_AfHXg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X_AfHng0EfC21uGxCw163w" name="Integer">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_X_AfH3g0EfC21uGxCw163w" name="approved_quantity">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtMWUng0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_AfIHg0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtMWU3g0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_AfIXg0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_AfIng0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X_AfI3g0EfC21uGxCw163w" name="Integer">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_X_AfJHg0EfC21uGxCw163w" name="unit_price">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtMWWHg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_AfJXg0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtM9YHg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_AfJng0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_AfJ3g0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X_AfKHg0EfC21uGxCw163w" name="BigDecimal">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_Xsd9kXg0EfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_X_AfKXg0EfC21uGxCw163w" name="total_requested_price">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtM9ZXg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_AfKng0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtOLgHg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_AfK3g0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_AfLHg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X_AfLXg0EfC21uGxCw163w" name="BigDecimal">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_Xsd9kXg0EfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_X_AfLng0EfC21uGxCw163w" name="total_approved_price">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtOLhXg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_AfL3g0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtOLhng0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_AfMHg0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_AfMXg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X_AfMng0EfC21uGxCw163w" name="BigDecimal">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_Xsd9kXg0EfC21uGxCw163w"/>
+      </type>
+    </attributes>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:InterfaceVisual" xmi:id="_X_lt4Hg0EfC21uGxCw163w" name="OrderRepository" associationsIn="_X_tpsHg0EfC21uGxCw163w">
+    <modelElement href="Orders-Micro-Service-PMS2.uml#_XD3sgHg0EfC21uGxCw163w"/>
+    <visualProperties xmi:id="_X_lt4Xg0EfC21uGxCw163w" position="1888.0,245.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_X_lt4ng0EfC21uGxCw163w" name="LegacyStyledElement">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XD4TkHg0EfC21uGxCw163w"/>
+    </stereotypes>
+    <stereotypes xmi:id="_X_lt43g0EfC21uGxCw163w" name="Annotations">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XD_oUHg0EfC21uGxCw163w"/>
+    </stereotypes>
+    <visibility xmi:id="_X_lt5Hg0EfC21uGxCw163w" label="+"/>
+    <operations xmi:id="_X_lt5Xg0EfC21uGxCw163w" name="findByOrderedBy">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XD46oHg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_lt5ng0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XD5hsHg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_lt53g0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X_lt6Hg0EfC21uGxCw163w" label="1..*" max="-1" min="1"/>
+      <outParameters xmi:id="_X_lt6Xg0EfC21uGxCw163w">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XD46ong0EfC21uGxCw163w"/>
+        <type xmi:id="_X_lt6ng0EfC21uGxCw163w" name="OrderEO">
+          <modelElement href="Orders-Micro-Service-PMS2.uml#_XDQBcHg0EfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_X_lt63g0EfC21uGxCw163w" name="userId">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XD46oXg0EfC21uGxCw163w"/>
+        <cardinality xmi:id="_X_lt7Hg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_X_lt7Xg0EfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_X_lt7ng0EfC21uGxCw163w" name="findByOrderStatus">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XD5hs3g0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_lt73g0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XD6Iwng0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_lt8Hg0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X_lt8Xg0EfC21uGxCw163w" label="1..*" max="-1" min="1"/>
+      <outParameters xmi:id="_X_lt8ng0EfC21uGxCw163w">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XD6IwHg0EfC21uGxCw163w"/>
+        <type xmi:id="_X_lt83g0EfC21uGxCw163w" name="OrderEO">
+          <modelElement href="Orders-Micro-Service-PMS2.uml#_XDQBcHg0EfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_X_lt9Hg0EfC21uGxCw163w" name="orderStatus">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XD5htHg0EfC21uGxCw163w"/>
+        <cardinality xmi:id="_X_lt9Xg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_X_lt9ng0EfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_X_lt93g0EfC21uGxCw163w" name="findByPaymentStatus">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XD6v0ng0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_lt-Hg0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XD8lAHg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_lt-Xg0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X_lt-ng0EfC21uGxCw163w" label="1..*" max="-1" min="1"/>
+      <outParameters xmi:id="_X_lt-3g0EfC21uGxCw163w">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XD7W4Xg0EfC21uGxCw163w"/>
+        <type xmi:id="_X_lt_Hg0EfC21uGxCw163w" name="OrderEO">
+          <modelElement href="Orders-Micro-Service-PMS2.uml#_XDQBcHg0EfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_X_lt_Xg0EfC21uGxCw163w" name="paymentStatus">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XD7W4Hg0EfC21uGxCw163w"/>
+        <cardinality xmi:id="_X_lt_ng0EfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_X_lt_3g0EfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_X_luAHg0EfC21uGxCw163w" name="findByApprovalStatus">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XD8lA3g0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_luAXg0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XD9zIng0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_luAng0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X_luA3g0EfC21uGxCw163w" label="1..*" max="-1" min="1"/>
+      <outParameters xmi:id="_X_luBHg0EfC21uGxCw163w">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XD9zIHg0EfC21uGxCw163w"/>
+        <type xmi:id="_X_luBXg0EfC21uGxCw163w" name="OrderEO">
+          <modelElement href="Orders-Micro-Service-PMS2.uml#_XDQBcHg0EfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_X_luBng0EfC21uGxCw163w" name="approvalStatus">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XD8lBHg0EfC21uGxCw163w"/>
+        <cardinality xmi:id="_X_luB3g0EfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_X_luCHg0EfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_X_luCXg0EfC21uGxCw163w" name="countByOrderedBy">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XD-aMHg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_luCng0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XD_BQXg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_luC3g0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X_luDHg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_X_luDXg0EfC21uGxCw163w">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XD_BQHg0EfC21uGxCw163w"/>
+        <type xmi:id="_X_luDng0EfC21uGxCw163w" name="long">
+          <modelElement href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#long"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_X_luD3g0EfC21uGxCw163w" name="userId">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XD-aMXg0EfC21uGxCw163w"/>
+        <cardinality xmi:id="_X_luEHg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_X_luEXg0EfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_X_wF8Hg0EfC21uGxCw163w" name="OrderServiceImpl" associationsOut="_X_tpsHg0EfC21uGxCw163w" generalizations="_X_tpsXg0EfC21uGxCw163w">
+    <modelElement href="Orders-Micro-Service-PMS2.uml#_XEHkIHg0EfC21uGxCw163w"/>
+    <visualProperties xmi:id="_X_wF8Xg0EfC21uGxCw163w" position="1360.0,288.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_X_wF8ng0EfC21uGxCw163w" name="LegacyStyledElement">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XEILMHg0EfC21uGxCw163w"/>
+    </stereotypes>
+    <stereotypes xmi:id="_X_wF83g0EfC21uGxCw163w" name="Annotations">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XERVIHg0EfC21uGxCw163w"/>
+    </stereotypes>
+    <visibility xmi:id="_X_wF9Hg0EfC21uGxCw163w" label="+"/>
+    <attributes xmi:id="_X_wF9Xg0EfC21uGxCw163w" name="orderRepository">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XteDIHg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_wF9ng0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XteqMHg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_wF93g0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_wF-Hg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X_wF-Xg0EfC21uGxCw163w" name="OrderRepository">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XD3sgHg0EfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_X_wF-ng0EfC21uGxCw163w" name="getAllOrders">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XEILMXg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_wF-3g0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XEJZUHg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_wF_Hg0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X_wF_Xg0EfC21uGxCw163w" label="1..*" max="-1" min="1"/>
+      <outParameters xmi:id="_X_wF_ng0EfC21uGxCw163w">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XEILMng0EfC21uGxCw163w"/>
+        <type xmi:id="_X_wF_3g0EfC21uGxCw163w" name="OrderEO">
+          <modelElement href="Orders-Micro-Service-PMS2.uml#_XDQBcHg0EfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_X_wGAHg0EfC21uGxCw163w" name="getOrderById">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XEKAYHg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_wGAXg0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XEKAYng0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_wGAng0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X_wGA3g0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_X_wGBHg0EfC21uGxCw163w">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XssnE3g0EfC21uGxCw163w"/>
+        <type xmi:id="_X_wGBXg0EfC21uGxCw163w" name="OrderEO">
+          <modelElement href="Orders-Micro-Service-PMS2.uml#_XDQBcHg0EfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_X_wGBng0EfC21uGxCw163w" name="id">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XEKAYXg0EfC21uGxCw163w"/>
+        <cardinality xmi:id="_X_wGB3g0EfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_X_wGCHg0EfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_X_wGCXg0EfC21uGxCw163w" name="deleteOrder">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XEKncHg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_wGCng0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XELOgHg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_wGC3g0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X_wGDHg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <parameters xmi:id="_X_wGDXg0EfC21uGxCw163w" name="id">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XEKncXg0EfC21uGxCw163w"/>
+        <cardinality xmi:id="_X_wGDng0EfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_X_wGD3g0EfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_X_wGEHg0EfC21uGxCw163w" name="getOrdersByUserId">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XELOgng0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_wGEXg0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XEMcoHg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_wGEng0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X_wGE3g0EfC21uGxCw163w" label="1..*" max="-1" min="1"/>
+      <outParameters xmi:id="_X_wGFHg0EfC21uGxCw163w">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XEL1kHg0EfC21uGxCw163w"/>
+        <type xmi:id="_X_wGFXg0EfC21uGxCw163w" name="OrderEO">
+          <modelElement href="Orders-Micro-Service-PMS2.uml#_XDQBcHg0EfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_X_wGGXg0EfC21uGxCw163w" name="getOrdersByStatus">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XEMcong0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_wGGng0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XENDsng0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_wGG3g0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X_wGHHg0EfC21uGxCw163w" label="1..*" max="-1" min="1"/>
+      <outParameters xmi:id="_X_wGHXg0EfC21uGxCw163w">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XENDsHg0EfC21uGxCw163w"/>
+        <type xmi:id="_X_wGHng0EfC21uGxCw163w" name="OrderEO">
+          <modelElement href="Orders-Micro-Service-PMS2.uml#_XDQBcHg0EfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_X_wGH3g0EfC21uGxCw163w" name="orderStatus">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XEMco3g0EfC21uGxCw163w"/>
+        <cardinality xmi:id="_X_wGIHg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_X_wGIXg0EfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_X_wGIng0EfC21uGxCw163w" name="getOrdersByPaymentStatus">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XENqwHg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_wGI3g0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XEOR0Hg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_wGJHg0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X_wGJXg0EfC21uGxCw163w" label="1..*" max="-1" min="1"/>
+      <outParameters xmi:id="_X_wGJng0EfC21uGxCw163w">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XENqwng0EfC21uGxCw163w"/>
+        <type xmi:id="_X_wGJ3g0EfC21uGxCw163w" name="OrderEO">
+          <modelElement href="Orders-Micro-Service-PMS2.uml#_XDQBcHg0EfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_X_wGKHg0EfC21uGxCw163w" name="paymentStatus">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XENqwXg0EfC21uGxCw163w"/>
+        <cardinality xmi:id="_X_wGKXg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_X_wGKng0EfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_X_wGK3g0EfC21uGxCw163w" name="getOrdersByApprovalStatus">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XEOR0ng0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_wGLHg0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XEO44ng0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_wGLXg0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X_wGLng0EfC21uGxCw163w" label="1..*" max="-1" min="1"/>
+      <outParameters xmi:id="_X_wGL3g0EfC21uGxCw163w">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XEO44Hg0EfC21uGxCw163w"/>
+        <type xmi:id="_X_wGMHg0EfC21uGxCw163w" name="OrderEO">
+          <modelElement href="Orders-Micro-Service-PMS2.uml#_XDQBcHg0EfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_X_wGMXg0EfC21uGxCw163w" name="approvalStatus">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XEOR03g0EfC21uGxCw163w"/>
+        <cardinality xmi:id="_X_wGMng0EfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_X_wGM3g0EfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_X_wGNHg0EfC21uGxCw163w" name="countOrdersByUserId">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XEPf8Xg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_wGNXg0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XEQuEXg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_wGNng0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X_wGN3g0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_X_wGOHg0EfC21uGxCw163w">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XEQuEHg0EfC21uGxCw163w"/>
+        <type xmi:id="_X_wGOXg0EfC21uGxCw163w" name="long">
+          <modelElement href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#long"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_X_wGOng0EfC21uGxCw163w" name="userId">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XEPf8ng0EfC21uGxCw163w"/>
+        <cardinality xmi:id="_X_wGO3g0EfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_X_wGPHg0EfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_X_wGPXg0EfC21uGxCw163w" name="createOrder">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XssAAXg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_wGPng0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XssnEXg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_wGP3g0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X_wGQHg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_X_wGQXg0EfC21uGxCw163w">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XssnEHg0EfC21uGxCw163w"/>
+        <type xmi:id="_X_wGQng0EfC21uGxCw163w" name="OrderEO">
+          <modelElement href="Orders-Micro-Service-PMS2.uml#_XDQBcHg0EfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_X_wGQ3g0EfC21uGxCw163w" name="order">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XssAAng0EfC21uGxCw163w"/>
+        <cardinality xmi:id="_X_wGRHg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_X_wGRXg0EfC21uGxCw163w" name="OrderEO">
+          <modelElement href="Orders-Micro-Service-PMS2.uml#_XDQBcHg0EfC21uGxCw163w"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_X_wGRng0EfC21uGxCw163w" name="updateOrder">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XstOIHg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_wGR3g0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XstOJHg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_wGSHg0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X_wGSXg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_X_wGSng0EfC21uGxCw163w">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XstOI3g0EfC21uGxCw163w"/>
+        <type xmi:id="_X_wGS3g0EfC21uGxCw163w" name="OrderEO">
+          <modelElement href="Orders-Micro-Service-PMS2.uml#_XDQBcHg0EfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_X_wGTHg0EfC21uGxCw163w" name="id">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XstOIXg0EfC21uGxCw163w"/>
+        <cardinality xmi:id="_X_wGTXg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_X_wGTng0EfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_X_wGT3g0EfC21uGxCw163w" name="updatedOrder">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XstOIng0EfC21uGxCw163w"/>
+        <cardinality xmi:id="_X_wGUHg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_X_wGUXg0EfC21uGxCw163w" name="OrderEO">
+          <modelElement href="Orders-Micro-Service-PMS2.uml#_XDQBcHg0EfC21uGxCw163w"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:InterfaceVisual" xmi:id="_X_p_UHg0EfC21uGxCw163w" name="OrderService" associationsIn="_X-3VIHg0EfC21uGxCw163w _X-wAYHg0EfC21uGxCw163w _X_2MkHg0EfC21uGxCw163w" subclassedBy="_X_tpsXg0EfC21uGxCw163w">
+    <modelElement href="Orders-Micro-Service-PMS2.uml#_XEA2cHg0EfC21uGxCw163w"/>
+    <visualProperties xmi:id="_X_p_UXg0EfC21uGxCw163w" position="632.0,266.0" size="-1.0,-1.0"/>
+    <visibility xmi:id="_X_p_Ung0EfC21uGxCw163w" label="+"/>
+    <attributes xmi:id="_X_p_U3g0EfC21uGxCw163w" name="allOrders">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XEBdgHg0EfC21uGxCw163w"/>
+      <visibility xmi:id="_X_p_VHg0EfC21uGxCw163w" label="~"/>
+      <cardinality xmi:id="_X_p_VXg0EfC21uGxCw163w" label="1..*" max="-1" min="1"/>
+      <type xmi:id="_X_p_Vng0EfC21uGxCw163w" name="OrderEO">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XDQBcHg0EfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_X_p_V3g0EfC21uGxCw163w" name="getOrderById">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XECEkXg0EfC21uGxCw163w"/>
+      <visibility xmi:id="_X_p_WHg0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X_p_WXg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_X_p_Wng0EfC21uGxCw163w">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_Xsqx43g0EfC21uGxCw163w"/>
+        <type xmi:id="_X_p_W3g0EfC21uGxCw163w" name="OrderEO">
+          <modelElement href="Orders-Micro-Service-PMS2.uml#_XDQBcHg0EfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_X_p_XHg0EfC21uGxCw163w" name="id">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XECEkng0EfC21uGxCw163w"/>
+        <cardinality xmi:id="_X_p_XXg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_X_p_Xng0EfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_X_p_X3g0EfC21uGxCw163w" name="deleteOrder">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XECroHg0EfC21uGxCw163w"/>
+      <visibility xmi:id="_X_p_YHg0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X_p_YXg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <parameters xmi:id="_X_p_Yng0EfC21uGxCw163w" name="id">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XEDSsHg0EfC21uGxCw163w"/>
+        <cardinality xmi:id="_X_p_Y3g0EfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_X_p_ZHg0EfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_X_p_ZXg0EfC21uGxCw163w" name="getOrdersByUserId">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XEDSsXg0EfC21uGxCw163w"/>
+      <visibility xmi:id="_X_p_Zng0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X_p_Z3g0EfC21uGxCw163w" label="1..*" max="-1" min="1"/>
+      <outParameters xmi:id="_X_p_aHg0EfC21uGxCw163w">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XEDSs3g0EfC21uGxCw163w"/>
+        <type xmi:id="_X_p_aXg0EfC21uGxCw163w" name="OrderEO">
+          <modelElement href="Orders-Micro-Service-PMS2.uml#_XDQBcHg0EfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_X_p_ang0EfC21uGxCw163w" name="userId">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XEDSsng0EfC21uGxCw163w"/>
+        <cardinality xmi:id="_X_p_a3g0EfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_X_p_bHg0EfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_X_p_bXg0EfC21uGxCw163w" name="getOrdersByStatus">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XED5wHg0EfC21uGxCw163w"/>
+      <visibility xmi:id="_X_p_bng0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X_p_b3g0EfC21uGxCw163w" label="1..*" max="-1" min="1"/>
+      <outParameters xmi:id="_X_p_cHg0EfC21uGxCw163w">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XED5wng0EfC21uGxCw163w"/>
+        <type xmi:id="_X_p_cXg0EfC21uGxCw163w" name="OrderEO">
+          <modelElement href="Orders-Micro-Service-PMS2.uml#_XDQBcHg0EfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_X_p_cng0EfC21uGxCw163w" name="orderStatus">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XED5wXg0EfC21uGxCw163w"/>
+        <cardinality xmi:id="_X_p_c3g0EfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_X_p_dHg0EfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_X_p_dXg0EfC21uGxCw163w" name="getOrdersByPaymentStatus">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XED5xHg0EfC21uGxCw163w"/>
+      <visibility xmi:id="_X_p_dng0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X_p_d3g0EfC21uGxCw163w" label="1..*" max="-1" min="1"/>
+      <outParameters xmi:id="_X_p_eHg0EfC21uGxCw163w">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XEEg0Hg0EfC21uGxCw163w"/>
+        <type xmi:id="_X_p_eXg0EfC21uGxCw163w" name="OrderEO">
+          <modelElement href="Orders-Micro-Service-PMS2.uml#_XDQBcHg0EfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_X_p_eng0EfC21uGxCw163w" name="paymentStatus">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XED5xXg0EfC21uGxCw163w"/>
+        <cardinality xmi:id="_X_p_e3g0EfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_X_p_fHg0EfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_X_p_fXg0EfC21uGxCw163w" name="getOrdersByApprovalStatus">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XEEg0ng0EfC21uGxCw163w"/>
+      <visibility xmi:id="_X_p_fng0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X_p_f3g0EfC21uGxCw163w" label="1..*" max="-1" min="1"/>
+      <outParameters xmi:id="_X_p_gHg0EfC21uGxCw163w">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XEFH4Hg0EfC21uGxCw163w"/>
+        <type xmi:id="_X_p_gXg0EfC21uGxCw163w" name="OrderEO">
+          <modelElement href="Orders-Micro-Service-PMS2.uml#_XDQBcHg0EfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_X_p_gng0EfC21uGxCw163w" name="approvalStatus">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XEEg03g0EfC21uGxCw163w"/>
+        <cardinality xmi:id="_X_p_g3g0EfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_X_p_hHg0EfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_X_p_hXg0EfC21uGxCw163w" name="countOrdersByUserId">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XEFu8Hg0EfC21uGxCw163w"/>
+      <visibility xmi:id="_X_p_hng0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X_p_h3g0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_X_p_iHg0EfC21uGxCw163w">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XEFu8ng0EfC21uGxCw163w"/>
+        <type xmi:id="_X_p_iXg0EfC21uGxCw163w" name="long">
+          <modelElement href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#long"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_X_p_ing0EfC21uGxCw163w" name="userId">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XEFu8Xg0EfC21uGxCw163w"/>
+        <cardinality xmi:id="_X_p_i3g0EfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_X_p_jHg0EfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_X_p_jXg0EfC21uGxCw163w" name="createOrder">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_Xsqx4Hg0EfC21uGxCw163w"/>
+      <visibility xmi:id="_X_p_jng0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X_p_j3g0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_X_p_kHg0EfC21uGxCw163w">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_Xsqx4ng0EfC21uGxCw163w"/>
+        <type xmi:id="_X_p_kXg0EfC21uGxCw163w" name="OrderEO">
+          <modelElement href="Orders-Micro-Service-PMS2.uml#_XDQBcHg0EfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_X_p_kng0EfC21uGxCw163w" name="order">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_Xsqx4Xg0EfC21uGxCw163w"/>
+        <cardinality xmi:id="_X_p_k3g0EfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_X_p_lHg0EfC21uGxCw163w" name="OrderEO">
+          <modelElement href="Orders-Micro-Service-PMS2.uml#_XDQBcHg0EfC21uGxCw163w"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_X_p_lXg0EfC21uGxCw163w" name="updateOrder">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_Xsqx5Hg0EfC21uGxCw163w"/>
+      <visibility xmi:id="_X_p_lng0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X_p_l3g0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_X_p_mHg0EfC21uGxCw163w">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_Xsqx53g0EfC21uGxCw163w"/>
+        <type xmi:id="_X_p_mXg0EfC21uGxCw163w" name="OrderEO">
+          <modelElement href="Orders-Micro-Service-PMS2.uml#_XDQBcHg0EfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_X_p_mng0EfC21uGxCw163w" name="id">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_Xsqx5Xg0EfC21uGxCw163w"/>
+        <cardinality xmi:id="_X_p_m3g0EfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_X_p_nHg0EfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_X_p_nXg0EfC21uGxCw163w" name="order">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_Xsqx5ng0EfC21uGxCw163w"/>
+        <cardinality xmi:id="_X_p_nng0EfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_X_p_n3g0EfC21uGxCw163w" name="OrderEO">
+          <modelElement href="Orders-Micro-Service-PMS2.uml#_XDQBcHg0EfC21uGxCw163w"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_X_WdUHg0EfC21uGxCw163w" name="GstCalculation" associationsIn="_X_PvoHg0EfC21uGxCw163w">
+    <modelElement href="Orders-Micro-Service-PMS2.uml#_XDc1wHg0EfC21uGxCw163w"/>
+    <visualProperties xmi:id="_X_WdUXg0EfC21uGxCw163w" position="736.0,488.0" size="-1.0,-1.0"/>
+    <keywords xmi:id="_X_WdUng0EfC21uGxCw163w" keyword="static"/>
+    <stereotypes xmi:id="_X_WdU3g0EfC21uGxCw163w" name="Annotations">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XDdc0Hg0EfC21uGxCw163w"/>
+    </stereotypes>
+    <visibility xmi:id="_X_WdVHg0EfC21uGxCw163w" label="+"/>
+    <attributes xmi:id="_X_WdVXg0EfC21uGxCw163w" name="gst_rate">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtVgQ3g0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_WdVng0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtVgRHg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_WdV3g0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_WdWHg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X_WdWXg0EfC21uGxCw163w" name="BigDecimal">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_Xsd9kXg0EfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_X_WdWng0EfC21uGxCw163w" name="gst_type">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtWHUHg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_WdW3g0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtWHUXg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_WdXHg0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_WdXXg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X_WdXng0EfC21uGxCw163w" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_X_WdX3g0EfC21uGxCw163w" name="cgst_amount">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtWHVng0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_WdYHg0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtWuYHg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_WdYXg0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_WdYng0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X_WdY3g0EfC21uGxCw163w" name="BigDecimal">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_Xsd9kXg0EfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_X_WdZHg0EfC21uGxCw163w" name="sgst_amount">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtWuZXg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_WdZXg0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtWuZng0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_WdZng0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_WdZ3g0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X_WdaHg0EfC21uGxCw163w" name="BigDecimal">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_Xsd9kXg0EfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_X_WdaXg0EfC21uGxCw163w" name="total_gst_amount">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtWua3g0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_Wdang0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtXVcHg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_Wda3g0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_WdbHg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X_WdbXg0EfC21uGxCw163w" name="BigDecimal">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_Xsd9kXg0EfC21uGxCw163w"/>
+      </type>
+    </attributes>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_X_UBEHg0EfC21uGxCw163w" name="AppliedOffer" associationsIn="_X_JB8Hg0EfC21uGxCw163w">
+    <modelElement href="Orders-Micro-Service-PMS2.uml#_XDbAkHg0EfC21uGxCw163w"/>
+    <visualProperties xmi:id="_X_UBEXg0EfC21uGxCw163w" position="1337.0,65.0" size="-1.0,-1.0"/>
+    <keywords xmi:id="_X_UBEng0EfC21uGxCw163w" keyword="static"/>
+    <stereotypes xmi:id="_X_UBE3g0EfC21uGxCw163w" name="Annotations">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XDbnoHg0EfC21uGxCw163w"/>
+    </stereotypes>
+    <visibility xmi:id="_X_UBFHg0EfC21uGxCw163w" label="+"/>
+    <attributes xmi:id="_X_UBFXg0EfC21uGxCw163w" name="offer_id">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtTrF3g0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_UBFng0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtUSIHg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_UBF3g0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_UBGHg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X_UBGXg0EfC21uGxCw163w" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_X_UBGng0EfC21uGxCw163w" name="discount_amount">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtUSJXg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_UBG3g0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtUSJng0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_UBHHg0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_UBHXg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X_UBHng0EfC21uGxCw163w" name="BigDecimal">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_Xsd9kXg0EfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_X_UBH3g0EfC21uGxCw163w" name="discount_type">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtUSK3g0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_UBIHg0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtU5MHg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_UBIXg0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_UBIng0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X_UBI3g0EfC21uGxCw163w" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_X_UBJHg0EfC21uGxCw163w" name="discount_percentage">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtU5NXg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_UBJXg0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtU5Nng0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_UBJng0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_UBJ3g0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X_UBKHg0EfC21uGxCw163w" name="BigDecimal">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_Xsd9kXg0EfC21uGxCw163w"/>
+      </type>
+    </attributes>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_X_DiaXg0EfC21uGxCw163w" name="Prescription" associationsIn="_X-6YcHg0EfC21uGxCw163w" associationsOut="_X_DiYHg0EfC21uGxCw163w">
+    <modelElement href="Orders-Micro-Service-PMS2.uml#_XDVhAHg0EfC21uGxCw163w"/>
+    <visualProperties xmi:id="_X_Diang0EfC21uGxCw163w" position="620.0,542.0" size="-1.0,-1.0"/>
+    <keywords xmi:id="_X_Dia3g0EfC21uGxCw163w" keyword="static"/>
+    <stereotypes xmi:id="_X_DibHg0EfC21uGxCw163w" name="Annotations">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XDX9QHg0EfC21uGxCw163w"/>
+    </stereotypes>
+    <visibility xmi:id="_X_DibXg0EfC21uGxCw163w" label="+"/>
+    <attributes xmi:id="_X_Dibng0EfC21uGxCw163w" name="document">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtOylHg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_Dib3g0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtPZoHg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_DicHg0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_DicXg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X_Dicng0EfC21uGxCw163w" name="Document">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XDWIEXg0EfC21uGxCw163w"/>
+      </type>
+    </attributes>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_X_QWuXg0EfC21uGxCw163w" name="BillingDetails" associationsIn="_X-6YeXg0EfC21uGxCw163w" associationsOut="_X_JB8Hg0EfC21uGxCw163w _X_PvoHg0EfC21uGxCw163w _X_PvqXg0EfC21uGxCw163w _X_QWsHg0EfC21uGxCw163w">
+    <modelElement href="Orders-Micro-Service-PMS2.uml#_XDZycHg0EfC21uGxCw163w"/>
+    <visualProperties xmi:id="_X_QWung0EfC21uGxCw163w" position="532.0,99.0" size="-1.0,-1.0"/>
+    <keywords xmi:id="_X_QWu3g0EfC21uGxCw163w" keyword="static"/>
+    <stereotypes xmi:id="_X_QWvHg0EfC21uGxCw163w" name="Annotations">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XDiVUHg0EfC21uGxCw163w"/>
+    </stereotypes>
+    <visibility xmi:id="_X_QWvXg0EfC21uGxCw163w" label="+"/>
+    <attributes xmi:id="_X_QWvng0EfC21uGxCw163w" name="subtotal_requested">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtRO0Hg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_QWv3g0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtRO0Xg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_QWwHg0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_QWwXg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X_QWwng0EfC21uGxCw163w" name="BigDecimal">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_Xsd9kXg0EfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_X_QWw3g0EfC21uGxCw163w" name="subtotal_approved">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtRO1ng0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_QWxHg0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtRO13g0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_QWxXg0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_QWxng0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X_QWx3g0EfC21uGxCw163w" name="BigDecimal">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_Xsd9kXg0EfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_X_QWyHg0EfC21uGxCw163w" name="applied_offers">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtR15Hg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_QWyXg0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtR15ng0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_QWyng0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_QWy3g0EfC21uGxCw163w" label="1..*" max="-1" min="1"/>
+      <type xmi:id="_X_QWzHg0EfC21uGxCw163w" name="AppliedOffer">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XDbAkHg0EfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_X_QWzXg0EfC21uGxCw163w" name="total_amount_approved">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtR16ng0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_QWzng0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtR163g0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_QWz3g0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_QW0Hg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X_QW0Xg0EfC21uGxCw163w" name="BigDecimal">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_Xsd9kXg0EfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_X_QW0ng0EfC21uGxCw163w" name="gst_calculation">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtSc8ng0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_QW03g0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtSc83g0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_QW1Hg0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_QW1Xg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X_QW1ng0EfC21uGxCw163w" name="GstCalculation">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XDc1wHg0EfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_X_QW13g0EfC21uGxCw163w" name="final_total">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtSc-Xg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_QW2Hg0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtTEAHg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_QW2Xg0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_QW2ng0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X_QW23g0EfC21uGxCw163w" name="FinalTotal">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XDeq8Hg0EfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_X_QW3Hg0EfC21uGxCw163w" name="approval_status">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtTEBng0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_QW3Xg0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtTEB3g0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_QW3ng0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_QW33g0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X_QW4Hg0EfC21uGxCw163w" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_X_QW4Xg0EfC21uGxCw163w" name="payment_status">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtTrEHg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_QW4ng0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtTrEXg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_QW43g0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_QW5Hg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X_QW5Xg0EfC21uGxCw163w" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_X_QW5ng0EfC21uGxCw163w" name="doc">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtTrFng0EfC21uGxCw163w"/>
+      <visibility xmi:id="_X_QW53g0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_QW6Hg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X_QW6Xg0EfC21uGxCw163w" name="Document">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XDggIHg0EfC21uGxCw163w"/>
+      </type>
+    </attributes>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_X_iDgHg0EfC21uGxCw163w" name="StageHistory" associationsIn="_X_fAMHg0EfC21uGxCw163w" associationsOut="_X_gOUHg0EfC21uGxCw163w">
+    <modelElement href="Orders-Micro-Service-PMS2.uml#_XDn04Hg0EfC21uGxCw163w"/>
+    <visualProperties xmi:id="_X_iDgXg0EfC21uGxCw163w" position="902.0,140.0" size="-1.0,-1.0"/>
+    <keywords xmi:id="_X_iDgng0EfC21uGxCw163w" keyword="static"/>
+    <stereotypes xmi:id="_X_iDg3g0EfC21uGxCw163w" name="Annotations">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XDob8Hg0EfC21uGxCw163w"/>
+    </stereotypes>
+    <visibility xmi:id="_X_iDhHg0EfC21uGxCw163w" label="+"/>
+    <attributes xmi:id="_X_iDhXg0EfC21uGxCw163w" name="stage">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_Xtbm5ng0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_iDhng0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_Xtbm53g0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_iDh3g0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_iDiHg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X_iDiXg0EfC21uGxCw163w" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_X_iDing0EfC21uGxCw163w" name="timestamp">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_Xtbm7Hg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_iDi3g0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtcN8Hg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_iDjHg0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_iDjXg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X_iDjng0EfC21uGxCw163w" name="Instant">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XsekoXg0EfC21uGxCw163w"/>
+      </type>
+    </attributes>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_X_fAOXg0EfC21uGxCw163w" name="OrderTracking" associationsIn="_X-6_gHg0EfC21uGxCw163w" associationsOut="_X_fAMHg0EfC21uGxCw163w">
+    <modelElement href="Orders-Micro-Service-PMS2.uml#_XDnN0Hg0EfC21uGxCw163w"/>
+    <visualProperties xmi:id="_X_fAOng0EfC21uGxCw163w" position="1089.0,356.0" size="-1.0,-1.0"/>
+    <keywords xmi:id="_X_fAO3g0EfC21uGxCw163w" keyword="static"/>
+    <stereotypes xmi:id="_X_fAPHg0EfC21uGxCw163w" name="Annotations">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XDpDAHg0EfC21uGxCw163w"/>
+    </stereotypes>
+    <visibility xmi:id="_X_fAPXg0EfC21uGxCw163w" label="+"/>
+    <attributes xmi:id="_X_fAPng0EfC21uGxCw163w" name="stage_history">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_Xta_0Hg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_fAP3g0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_Xtbm4Hg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_fAQHg0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_fAQXg0EfC21uGxCw163w" label="1..*" max="-1" min="1"/>
+      <type xmi:id="_X_fAQng0EfC21uGxCw163w" name="StageHistory">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XDn04Hg0EfC21uGxCw163w"/>
+      </type>
+    </attributes>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_X_ZgoHg0EfC21uGxCw163w" name="FinalTotal" associationsIn="_X_PvqXg0EfC21uGxCw163w">
+    <modelElement href="Orders-Micro-Service-PMS2.uml#_XDeq8Hg0EfC21uGxCw163w"/>
+    <visualProperties xmi:id="_X_ZgoXg0EfC21uGxCw163w" position="77.0,181.0" size="-1.0,-1.0"/>
+    <keywords xmi:id="_X_Zgong0EfC21uGxCw163w" keyword="static"/>
+    <stereotypes xmi:id="_X_Zgo3g0EfC21uGxCw163w" name="Annotations">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XDfSAHg0EfC21uGxCw163w"/>
+    </stereotypes>
+    <visibility xmi:id="_X_ZgpHg0EfC21uGxCw163w" label="+"/>
+    <attributes xmi:id="_X_ZgpXg0EfC21uGxCw163w" name="subtotal_after_discount">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtXVdXg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_Zgpng0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtX8gHg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_Zgp3g0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_ZgqHg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X_ZgqXg0EfC21uGxCw163w" name="BigDecimal">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_Xsd9kXg0EfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_X_Zgqng0EfC21uGxCw163w" name="gst_total">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtX8hXg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_Zgq3g0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtX8hng0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_ZgrHg0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_ZgrXg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X_Zgrng0EfC21uGxCw163w" name="BigDecimal">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_Xsd9kXg0EfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_X_Zgr3g0EfC21uGxCw163w" name="grand_total">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtX8i3g0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_ZgsHg0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtZKoHg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_ZgsXg0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_Zgsng0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X_Zgs3g0EfC21uGxCw163w" name="BigDecimal">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_Xsd9kXg0EfC21uGxCw163w"/>
+      </type>
+    </attributes>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_X_4o2Xg0EfC21uGxCw163w" name="OrderControllerTest" associationsOut="_X_2MkHg0EfC21uGxCw163w _X_4BwHg0EfC21uGxCw163w _X_4o0Hg0EfC21uGxCw163w">
+    <modelElement href="Orders-Micro-Service-PMS2.uml#_XETxYHg0EfC21uGxCw163w"/>
+    <visualProperties xmi:id="_X_4o2ng0EfC21uGxCw163w" position="63.0,308.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_X_4o23g0EfC21uGxCw163w" name="LegacyStyledElement">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XEU_g3g0EfC21uGxCw163w"/>
+    </stereotypes>
+    <stereotypes xmi:id="_X_4o3Hg0EfC21uGxCw163w" name="Annotations">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XEc7UHg0EfC21uGxCw163w"/>
+    </stereotypes>
+    <visibility xmi:id="_X_4o3Xg0EfC21uGxCw163w" label="+"/>
+    <attributes xmi:id="_X_4o3ng0EfC21uGxCw163w" name="mockMvc">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XteqMng0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_4o33g0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtfRQHg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_4o4Hg0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_4o4Xg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X_4o4ng0EfC21uGxCw163w" name="MockMvc">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XsytsXg0EfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_X_4o43g0EfC21uGxCw163w" name="objectMapper">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtfRQng0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_4o5Hg0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtfRQ3g0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_4o5Xg0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_4o5ng0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X_4o53g0EfC21uGxCw163w" name="ObjectMapper">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XszUwHg0EfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_X_4o6Hg0EfC21uGxCw163w" name="orderService">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtfRRXg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_4o6Xg0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtfRRng0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_4o6ng0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_4o63g0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X_4o7Hg0EfC21uGxCw163w" name="OrderService">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XEA2cHg0EfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_X_4o7Xg0EfC21uGxCw163w" name="createSampleOrder">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XEVmkHg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_4o7ng0EfC21uGxCw163w" name="StyledElement">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XEWNoHg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_4o73g0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_4o8Hg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_X_4o8Xg0EfC21uGxCw163w">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_Xsz70Hg0EfC21uGxCw163w"/>
+        <type xmi:id="_X_4o8ng0EfC21uGxCw163w" name="OrderEO">
+          <modelElement href="Orders-Micro-Service-PMS2.uml#_XDQBcHg0EfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_X_4o83g0EfC21uGxCw163w" name="createSampleOrderItems">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XEWNoXg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_4o9Hg0EfC21uGxCw163w" name="StyledElement">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XEW0sHg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_4o9Xg0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_4o9ng0EfC21uGxCw163w" label="1..*" max="-1" min="1"/>
+      <outParameters xmi:id="_X_4o93g0EfC21uGxCw163w">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XEWNong0EfC21uGxCw163w"/>
+        <type xmi:id="_X_4o-Hg0EfC21uGxCw163w" name="OrderItem">
+          <modelElement href="Orders-Micro-Service-PMS2.uml#_Xsz70Xg0EfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_X_4o-Xg0EfC21uGxCw163w" name="createSamplePrescription">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XEW0sXg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_4o-ng0EfC21uGxCw163w" name="StyledElement">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XEW0sng0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_4o-3g0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_4o_Hg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_X_4o_Xg0EfC21uGxCw163w">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_Xs0i43g0EfC21uGxCw163w"/>
+        <type xmi:id="_X_4o_ng0EfC21uGxCw163w" name="Prescription">
+          <modelElement href="Orders-Micro-Service-PMS2.uml#_Xs0i4Xg0EfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_X_4o_3g0EfC21uGxCw163w" name="createSampleBillingDetails">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XEW0s3g0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_4pAHg0EfC21uGxCw163w" name="StyledElement">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XEW0tHg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_4pAXg0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_4pAng0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_X_4pA3g0EfC21uGxCw163w">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_Xs1J8ng0EfC21uGxCw163w"/>
+        <type xmi:id="_X_4pBHg0EfC21uGxCw163w" name="BillingDetails">
+          <modelElement href="Orders-Micro-Service-PMS2.uml#_Xs1J8Hg0EfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_X_4pBXg0EfC21uGxCw163w" name="createSampleAppliedOffers">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XEW0tXg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_4pBng0EfC21uGxCw163w" name="StyledElement">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XEXbwng0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_4pB3g0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_4pCHg0EfC21uGxCw163w" label="1..*" max="-1" min="1"/>
+      <outParameters xmi:id="_X_4pCXg0EfC21uGxCw163w">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XEXbwHg0EfC21uGxCw163w"/>
+        <type xmi:id="_X_4pCng0EfC21uGxCw163w" name="AppliedOffer">
+          <modelElement href="Orders-Micro-Service-PMS2.uml#_Xs1J83g0EfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_X_4pC3g0EfC21uGxCw163w" name="createSampleOrderTracking">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XEXbw3g0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_4pDHg0EfC21uGxCw163w" name="StyledElement">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XEXbxHg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_4pDXg0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_4pDng0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_X_4pD3g0EfC21uGxCw163w">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_Xs2YEXg0EfC21uGxCw163w"/>
+        <type xmi:id="_X_4pEHg0EfC21uGxCw163w" name="OrderTracking">
+          <modelElement href="Orders-Micro-Service-PMS2.uml#_Xs1xAXg0EfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_X_4pEXg0EfC21uGxCw163w" name="testGetAllOrders">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XEXbxXg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_4pEng0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XEYC0Hg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_4pE3g0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X_4pFHg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_X_4pFXg0EfC21uGxCw163w" name="testGetOrderById">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XEYC0ng0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_4pFng0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XEYC03g0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_4pF3g0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X_4pGHg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_X_4pGXg0EfC21uGxCw163w" name="testGetOrdersByUserId">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XEYp4Hg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_4pGng0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XEYp4Xg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_4pG3g0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X_4pHHg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_X_4pHXg0EfC21uGxCw163w" name="testGetOrdersByStatus">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XEYp43g0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_4pHng0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XEZQ8Hg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_4pH3g0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X_4pIHg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_X_4pIXg0EfC21uGxCw163w" name="testGetOrdersByPaymentStatus">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XEZQ8ng0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_4pIng0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XEafEHg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_4pI3g0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X_4pJHg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_X_4pJXg0EfC21uGxCw163w" name="testGetOrdersByApprovalStatus">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XEafEng0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_4pJng0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XEbGIHg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_4pJ3g0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X_4pKHg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_X_4pKXg0EfC21uGxCw163w" name="testCreateOrder">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XEbGIng0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_4pKng0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XEbtMHg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_4pK3g0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X_4pLHg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_X_4pLXg0EfC21uGxCw163w" name="testUpdateOrder">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XEbtMng0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_4pLng0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XEbtM3g0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_4pL3g0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X_4pMHg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_X_4pMXg0EfC21uGxCw163w" name="testCountOrdersByUserId">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XEcUQHg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_4pMng0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XEcUQXg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_4pM3g0EfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_X_4pNHg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_X_F-oHg0EfC21uGxCw163w" name="Document" associationsIn="_X_DiYHg0EfC21uGxCw163w">
+    <modelElement href="Orders-Micro-Service-PMS2.uml#_XDWIEXg0EfC21uGxCw163w"/>
+    <visualProperties xmi:id="_X_F-oXg0EfC21uGxCw163w" position="416.0,390.0" size="-1.0,-1.0"/>
+    <keywords xmi:id="_X_F-ong0EfC21uGxCw163w" keyword="static"/>
+    <stereotypes xmi:id="_X_F-o3g0EfC21uGxCw163w" name="Annotations">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XDXWMHg0EfC21uGxCw163w"/>
+    </stereotypes>
+    <visibility xmi:id="_X_F-pHg0EfC21uGxCw163w" label="+"/>
+    <attributes xmi:id="_X_F-pXg0EfC21uGxCw163w" name="name">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtPZpHg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_F-png0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtQAsHg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_F-p3g0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_F-qHg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X_F-qXg0EfC21uGxCw163w" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_X_F-qng0EfC21uGxCw163w" name="type">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtQAtXg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_F-q3g0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtQAtng0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_F-rHg0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_F-rXg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X_F-rng0EfC21uGxCw163w" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_X_F-r3g0EfC21uGxCw163w" name="size">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtQAu3g0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_F-sHg0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtQnwHg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_F-sXg0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_F-sng0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X_F-s3g0EfC21uGxCw163w" name="Long">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_Xs9s0Xg0EfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_X_F-tHg0EfC21uGxCw163w" name="data">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtQnxXg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X_F-tXg0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtQnxng0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X_F-tng0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X_F-t3g0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X_F-uHg0EfC21uGxCw163w" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_X-6_iXg0EfC21uGxCw163w" name="OrderEO" associationsOut="_X-3VIHg0EfC21uGxCw163w _X-5KUHg0EfC21uGxCw163w _X-5xYHg0EfC21uGxCw163w _X-6YcHg0EfC21uGxCw163w _X-6YeXg0EfC21uGxCw163w _X-6_gHg0EfC21uGxCw163w">
+    <modelElement href="Orders-Micro-Service-PMS2.uml#_XDQBcHg0EfC21uGxCw163w"/>
+    <visualProperties xmi:id="_X-6_ing0EfC21uGxCw163w" position="423.0,579.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_X-6_i3g0EfC21uGxCw163w" name="LegacyStyledElement">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XDQogHg0EfC21uGxCw163w"/>
+    </stereotypes>
+    <stereotypes xmi:id="_X-6_jHg0EfC21uGxCw163w" name="Annotations">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XDq4MHg0EfC21uGxCw163w"/>
+    </stereotypes>
+    <visibility xmi:id="_X-6_jXg0EfC21uGxCw163w" label="+"/>
+    <attributes xmi:id="_X-6_jng0EfC21uGxCw163w" name="_id">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtIE4Hg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X-6_j3g0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtIE4Xg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X-6_kHg0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X-6_kXg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X-6_kng0EfC21uGxCw163w" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_X-6_k3g0EfC21uGxCw163w" name="ordered_by">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtIE43g0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X-6_lHg0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtIr8Hg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X-6_lXg0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X-6_lng0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X-6_l3g0EfC21uGxCw163w" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_X-6_mHg0EfC21uGxCw163w" name="order_date">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtIr9Xg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X-6_mXg0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtIr9ng0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X-6_mng0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X-6_m3g0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X-6_nHg0EfC21uGxCw163w" name="Instant">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XsekoXg0EfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_X-6_nXg0EfC21uGxCw163w" name="order_items">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtJTAng0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X-6_nng0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtJTBHg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X-6_n3g0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X-6_oHg0EfC21uGxCw163w" label="1..*" max="-1" min="1"/>
+      <type xmi:id="_X-6_oXg0EfC21uGxCw163w" name="OrderItem">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XDSdsHg0EfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_X-6_ong0EfC21uGxCw163w" name="prescription">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtJ6E3g0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X-6_o3g0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtJ6FHg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X-6_pHg0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X-6_pXg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X-6_png0EfC21uGxCw163w" name="Prescription">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XDVhAHg0EfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_X-6_p3g0EfC21uGxCw163w" name="billing_details">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtJ6GHg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X-6_qHg0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtKhIHg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X-6_qXg0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X-6_qng0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X-6_q3g0EfC21uGxCw163w" name="BillingDetails">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XDZycHg0EfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_X-6_rHg0EfC21uGxCw163w" name="order_status">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtKhJng0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X-6_rXg0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtKhJ3g0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X-6_rng0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X-6_r3g0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X-6_sHg0EfC21uGxCw163w" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_X-6_sXg0EfC21uGxCw163w" name="order_tracking">
+      <modelElement href="Orders-Micro-Service-PMS2.uml#_XtKhLHg0EfC21uGxCw163w"/>
+      <stereotypes xmi:id="_X-6_sng0EfC21uGxCw163w" name="Annotations">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XtLIMHg0EfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_X-6_s3g0EfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_X-6_tHg0EfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_X-6_tXg0EfC21uGxCw163w" name="OrderTracking">
+        <modelElement href="Orders-Micro-Service-PMS2.uml#_XDnN0Hg0EfC21uGxCw163w"/>
+      </type>
+    </attributes>
+  </nodes>
+</com.yattasolutions.uml.diagrams.classifier:ClassDiagram>

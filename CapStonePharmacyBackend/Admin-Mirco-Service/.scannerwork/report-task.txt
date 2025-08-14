@@ -1,0 +1,6 @@
+projectKey=PMS
+serverUrl=http://localhost:9000
+serverVersion=25.1.0.102122
+dashboardUrl=http://localhost:9000/dashboard?id=PMS
+ceTaskId=2e566627-6dec-4bf0-abda-4dd21b468948
+ceTaskUrl=http://localhost:9000/api/ce/task?id=2e566627-6dec-4bf0-abda-4dd21b468948

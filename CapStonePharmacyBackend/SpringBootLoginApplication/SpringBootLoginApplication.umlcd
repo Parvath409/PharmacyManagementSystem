@@ -1,0 +1,1646 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<com.yattasolutions.uml.diagrams.classifier:ClassDiagram xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:com.yattasolutions.uml.diagrams.classifier="http://ns.yatta-solutions.com/umllab/diagrams/classifier/1.1.0" xmi:id="_rJWw4HgwEfC21uGxCw163w">
+  <modelElement href="SpringBootLoginApplication.uml#_r6_pMHgwEfC21uGxCw163w"/>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_vzHxUHgwEfC21uGxCw163w" sourceAnchor="0.0,72.0" targetAnchor="94.0,71.0" target="_vz7poHgwEfC21uGxCw163w" source="_vzKNkHgwEfC21uGxCw163w">
+    <modelElement href="SpringBootLoginApplication.uml#_sIvxUXgwEfC21uGxCw163w"/>
+    <bendpoints xmi:id="_C1Jwcng0EfC21uGxCw163w" sourceX="-332" targetX="1" targetY="108"/>
+    <stereotypes xmi:id="_vzHxUXgwEfC21uGxCw163w" name="Reference">
+      <modelElement href="SpringBootLoginApplication.uml#_sI138HgwEfC21uGxCw163w"/>
+    </stereotypes>
+    <nameVisual xmi:id="_vzHxUngwEfC21uGxCw163w" text="">
+      <visualProperties xmi:id="_wZLEs3gwEfC21uGxCw163w" position="-44.0,-56.99999999999994"/>
+    </nameVisual>
+    <sourceRole xmi:id="_vzHxU3gwEfC21uGxCw163w" aggregationKind="NONE" name="">
+      <modelElement href="SpringBootLoginApplication.uml#_sIvxUngwEfC21uGxCw163w"/>
+      <visualProperties xmi:id="_wZLEsngwEfC21uGxCw163w" position="-36.0,-47.0"/>
+      <visibility xmi:id="_vzIYYHgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_vzIYYXgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_vzIYYngwEfC21uGxCw163w" aggregationKind="NONE" name="loginService" navigable="true">
+      <modelElement href="SpringBootLoginApplication.uml#_sHl6wHgwEfC21uGxCw163w"/>
+      <visualProperties xmi:id="_wZLrwHgwEfC21uGxCw163w" position="1.0,22.999999999999915"/>
+      <visibility xmi:id="_vzIYY3gwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_vzIYZHgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_vzI_cHgwEfC21uGxCw163w" sourceAnchor="0.0,131.0" targetAnchor="259.0,8.0" target="_vz3YMHgwEfC21uGxCw163w" source="_vzKNkHgwEfC21uGxCw163w">
+    <modelElement href="SpringBootLoginApplication.uml#_sI138XgwEfC21uGxCw163w"/>
+    <stereotypes xmi:id="_vzI_cXgwEfC21uGxCw163w" name="Reference">
+      <modelElement href="SpringBootLoginApplication.uml#_sI5iUHgwEfC21uGxCw163w"/>
+    </stereotypes>
+    <nameVisual xmi:id="_vzI_cngwEfC21uGxCw163w" text="">
+      <visualProperties xmi:id="_wZLrwngwEfC21uGxCw163w" position="15.999999999999943,-18.999999999999886"/>
+    </nameVisual>
+    <sourceRole xmi:id="_vzI_c3gwEfC21uGxCw163w" aggregationKind="NONE" name="">
+      <modelElement href="SpringBootLoginApplication.uml#_sI138ngwEfC21uGxCw163w"/>
+      <visualProperties xmi:id="_wZLrwXgwEfC21uGxCw163w" position="-37.0,2.0"/>
+      <visibility xmi:id="_vzI_dHgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_vzI_dXgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_vzI_dngwEfC21uGxCw163w" aggregationKind="NONE" name="patientRepo" navigable="true">
+      <modelElement href="SpringBootLoginApplication.uml#_sHmh0HgwEfC21uGxCw163w"/>
+      <visualProperties xmi:id="_wZLrw3gwEfC21uGxCw163w" position="6.0,-12.999999999999886"/>
+      <visibility xmi:id="_vzI_d3gwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_vzI_eHgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_vzJmgHgwEfC21uGxCw163w" sourceAnchor="414.0,71.0" targetAnchor="215.0,0.0" target="_v0C-ZHgwEfC21uGxCw163w" source="_vzKNkHgwEfC21uGxCw163w">
+    <modelElement href="SpringBootLoginApplication.uml#_sI5iUXgwEfC21uGxCw163w"/>
+    <bendpoints xmi:id="_C1Jwc3g0EfC21uGxCw163w" sourceX="63" sourceY="1" targetX="1621" targetY="-130"/>
+    <bendpoints xmi:id="_C1JwdHg0EfC21uGxCw163w" sourceX="63" sourceY="-323" targetX="1621" targetY="-454"/>
+    <bendpoints xmi:id="_C1JwdXg0EfC21uGxCw163w" sourceX="-1558" sourceY="-323" targetY="-454"/>
+    <stereotypes xmi:id="_vzJmgXgwEfC21uGxCw163w" name="Reference">
+      <modelElement href="SpringBootLoginApplication.uml#_sI9MsHgwEfC21uGxCw163w"/>
+    </stereotypes>
+    <nameVisual xmi:id="_vzJmgngwEfC21uGxCw163w" text="">
+      <visualProperties xmi:id="_wZMS0HgwEfC21uGxCw163w" position="-1027.0,-19.000000000000114"/>
+    </nameVisual>
+    <sourceRole xmi:id="_vzJmg3gwEfC21uGxCw163w" aggregationKind="NONE" name="">
+      <modelElement href="SpringBootLoginApplication.uml#_sI5iUngwEfC21uGxCw163w"/>
+      <visualProperties xmi:id="_wZLrxHgwEfC21uGxCw163w" position="8.0,-46.0"/>
+      <visibility xmi:id="_vzJmhHgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_vzJmhXgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_vzJmhngwEfC21uGxCw163w" aggregationKind="NONE" name="emailService" navigable="true">
+      <modelElement href="SpringBootLoginApplication.uml#_sHmh03gwEfC21uGxCw163w"/>
+      <visualProperties xmi:id="_wZMS0XgwEfC21uGxCw163w" position="2.0,-97.0"/>
+      <visibility xmi:id="_vzJmh3gwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_vzJmiHgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_vzeWoHgwEfC21uGxCw163w" source="_vze9sHgwEfC21uGxCw163w">
+    <modelElement href="SpringBootLoginApplication.uml#_sILwoXgwEfC21uGxCw163w"/>
+    <stereotypes xmi:id="_vzeWoXgwEfC21uGxCw163w" name="Reference">
+      <modelElement href="SpringBootLoginApplication.uml#_sIQpIHgwEfC21uGxCw163w"/>
+    </stereotypes>
+    <nameVisual xmi:id="_vzeWongwEfC21uGxCw163w" text=""/>
+    <sourceRole xmi:id="_vzeWo3gwEfC21uGxCw163w" aggregationKind="NONE" name="">
+      <modelElement href="SpringBootLoginApplication.uml#_sILwongwEfC21uGxCw163w"/>
+      <visibility xmi:id="_vzeWpHgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_vzeWpXgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_vzeWpngwEfC21uGxCw163w" aggregationKind="NONE" name="id" navigable="true">
+      <modelElement href="SpringBootLoginApplication.uml#_sHUN8HgwEfC21uGxCw163w"/>
+      <visibility xmi:id="_vzeWp3gwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_vzeWqHgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_vzj2MHgwEfC21uGxCw163w" source="_vzlEWXgwEfC21uGxCw163w">
+    <modelElement href="SpringBootLoginApplication.uml#_sIQpIXgwEfC21uGxCw163w"/>
+    <stereotypes xmi:id="_vzj2MXgwEfC21uGxCw163w" name="Reference">
+      <modelElement href="SpringBootLoginApplication.uml#_sIU6kHgwEfC21uGxCw163w"/>
+    </stereotypes>
+    <nameVisual xmi:id="_vzj2MngwEfC21uGxCw163w" text=""/>
+    <sourceRole xmi:id="_vzj2M3gwEfC21uGxCw163w" aggregationKind="NONE" name="">
+      <modelElement href="SpringBootLoginApplication.uml#_sIQpIngwEfC21uGxCw163w"/>
+      <visibility xmi:id="_vzj2NHgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_vzj2NXgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_vzj2NngwEfC21uGxCw163w" aggregationKind="NONE" name="address" navigable="true">
+      <modelElement href="SpringBootLoginApplication.uml#_sHcw0HgwEfC21uGxCw163w"/>
+      <visibility xmi:id="_vzj2N3gwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_vzj2OHgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_vzlEUHgwEfC21uGxCw163w" source="_vzlEWXgwEfC21uGxCw163w">
+    <modelElement href="SpringBootLoginApplication.uml#_sIU6kXgwEfC21uGxCw163w"/>
+    <stereotypes xmi:id="_vzlEUXgwEfC21uGxCw163w" name="Reference">
+      <modelElement href="SpringBootLoginApplication.uml#_sIbBMHgwEfC21uGxCw163w"/>
+    </stereotypes>
+    <nameVisual xmi:id="_vzlEUngwEfC21uGxCw163w" text=""/>
+    <sourceRole xmi:id="_vzlEU3gwEfC21uGxCw163w" aggregationKind="NONE" name="">
+      <modelElement href="SpringBootLoginApplication.uml#_sIU6kngwEfC21uGxCw163w"/>
+      <visibility xmi:id="_vzlEVHgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_vzlEVXgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_vzlEVngwEfC21uGxCw163w" aggregationKind="NONE" name="dateOfBirth" navigable="true">
+      <modelElement href="SpringBootLoginApplication.uml#_sHcw0XgwEfC21uGxCw163w"/>
+      <visibility xmi:id="_vzlEV3gwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_vzlEWHgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_vzp80HgwEfC21uGxCw163w" source="_vztnMHgwEfC21uGxCw163w">
+    <modelElement href="SpringBootLoginApplication.uml#_sIbBMXgwEfC21uGxCw163w"/>
+    <stereotypes xmi:id="_vzryAHgwEfC21uGxCw163w" name="Reference">
+      <modelElement href="SpringBootLoginApplication.uml#_sIf5sHgwEfC21uGxCw163w"/>
+    </stereotypes>
+    <nameVisual xmi:id="_vzrK8HgwEfC21uGxCw163w" text=""/>
+    <sourceRole xmi:id="_vzrK8XgwEfC21uGxCw163w" aggregationKind="NONE" name="">
+      <modelElement href="SpringBootLoginApplication.uml#_sIbBMngwEfC21uGxCw163w"/>
+      <visibility xmi:id="_vzryAngwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_vzryAXgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_vzrK8ngwEfC21uGxCw163w" aggregationKind="NONE" name="id" navigable="true">
+      <modelElement href="SpringBootLoginApplication.uml#_sHfNEHgwEfC21uGxCw163w"/>
+      <visibility xmi:id="_vzryBHgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_vzryA3gwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_vz_UAHgwEfC21uGxCw163w" source="_vz_UCXgwEfC21uGxCw163w">
+    <modelElement href="SpringBootLoginApplication.uml#_sH8gEHgwEfC21uGxCw163w"/>
+    <stereotypes xmi:id="_vz_UAXgwEfC21uGxCw163w" name="Reference">
+      <modelElement href="SpringBootLoginApplication.uml#_sID00HgwEfC21uGxCw163w"/>
+    </stereotypes>
+    <nameVisual xmi:id="_vz_UAngwEfC21uGxCw163w" text=""/>
+    <sourceRole xmi:id="_vz_UA3gwEfC21uGxCw163w" aggregationKind="NONE" name="">
+      <modelElement href="SpringBootLoginApplication.uml#_sH8gEXgwEfC21uGxCw163w"/>
+      <visibility xmi:id="_vz_UBHgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_vz_UBXgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_vz_UBngwEfC21uGxCw163w" aggregationKind="NONE" name="random" navigable="true">
+      <modelElement href="SpringBootLoginApplication.uml#_sHRxsHgwEfC21uGxCw163w"/>
+      <visibility xmi:id="_vz_UB3gwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_vz_UCHgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_v0CXUHgwEfC21uGxCw163w" source="_v0C-ZHgwEfC21uGxCw163w">
+    <modelElement href="SpringBootLoginApplication.uml#_sIEb4HgwEfC21uGxCw163w"/>
+    <stereotypes xmi:id="_v0CXUXgwEfC21uGxCw163w" name="Reference">
+      <modelElement href="SpringBootLoginApplication.uml#_sILwoHgwEfC21uGxCw163w"/>
+    </stereotypes>
+    <nameVisual xmi:id="_v0CXUngwEfC21uGxCw163w" text=""/>
+    <sourceRole xmi:id="_v0CXU3gwEfC21uGxCw163w" aggregationKind="NONE" name="">
+      <modelElement href="SpringBootLoginApplication.uml#_sIEb4XgwEfC21uGxCw163w"/>
+      <visibility xmi:id="_v0CXVHgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_v0C-YHgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_v0C-YXgwEfC21uGxCw163w" aggregationKind="NONE" name="mailSender" navigable="true">
+      <modelElement href="SpringBootLoginApplication.uml#_sHSYwXgwEfC21uGxCw163w"/>
+      <visibility xmi:id="_v0C-YngwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_v0C-Y3gwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_v0GBsHgwEfC21uGxCw163w" sourceAnchor="209.0,0.0" targetAnchor="169.0,0.0" target="_vz078HgwEfC21uGxCw163w" source="_v0LhQHgwEfC21uGxCw163w">
+    <modelElement href="SpringBootLoginApplication.uml#_sIggwHgwEfC21uGxCw163w"/>
+    <bendpoints xmi:id="_C1Jwdng0EfC21uGxCw163w" sourceY="-396" targetX="478" targetY="-22"/>
+    <bendpoints xmi:id="_C1Jwd3g0EfC21uGxCw163w" sourceX="-478" sourceY="-396" targetY="-22"/>
+    <stereotypes xmi:id="_v0HP03gwEfC21uGxCw163w" name="Reference">
+      <modelElement href="SpringBootLoginApplication.uml#_sIkyMHgwEfC21uGxCw163w"/>
+    </stereotypes>
+    <nameVisual xmi:id="_v0HP0HgwEfC21uGxCw163w" text="">
+      <visualProperties xmi:id="_wZMS03gwEfC21uGxCw163w" position="-78.68181818181824,-19.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_v0HP0XgwEfC21uGxCw163w" aggregationKind="NONE" name="">
+      <modelElement href="SpringBootLoginApplication.uml#_sIggwXgwEfC21uGxCw163w"/>
+      <visualProperties xmi:id="_wZMS0ngwEfC21uGxCw163w" position="-17.0,-84.77777777777783"/>
+      <visibility xmi:id="_v0JFAXgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_v0JFAHgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_v0HP0ngwEfC21uGxCw163w" aggregationKind="NONE" name="employeeRepository" navigable="true">
+      <modelElement href="SpringBootLoginApplication.uml#_sHksoHgwEfC21uGxCw163w"/>
+      <visualProperties xmi:id="_wZMS1HgwEfC21uGxCw163w" position="25.499999999999943,-49.5"/>
+      <visibility xmi:id="_v0JFA3gwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_v0JFAngwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_v0GowHgwEfC21uGxCw163w" sourceAnchor="0.0,96.0" targetAnchor="222.0,71.0" target="_vz3YMHgwEfC21uGxCw163w" source="_v0LhQHgwEfC21uGxCw163w">
+    <modelElement href="SpringBootLoginApplication.uml#_sIkyMXgwEfC21uGxCw163w"/>
+    <bendpoints xmi:id="_C1JweHg0EfC21uGxCw163w" sourceX="-134" targetY="283"/>
+    <stereotypes xmi:id="_v0H24XgwEfC21uGxCw163w" name="Reference">
+      <modelElement href="SpringBootLoginApplication.uml#_sIqRwHgwEfC21uGxCw163w"/>
+    </stereotypes>
+    <nameVisual xmi:id="_v0HP1HgwEfC21uGxCw163w" text="">
+      <visualProperties xmi:id="_wZM54XgwEfC21uGxCw163w" position="2.0000000000000284,-150.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_v0HP1XgwEfC21uGxCw163w" aggregationKind="NONE" name="">
+      <modelElement href="SpringBootLoginApplication.uml#_sIkyMngwEfC21uGxCw163w"/>
+      <visualProperties xmi:id="_wZM54HgwEfC21uGxCw163w" position="-29.0,2.0"/>
+      <visibility xmi:id="_v0JFBXgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_v0JFBHgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_v0H24HgwEfC21uGxCw163w" aggregationKind="NONE" name="patientRepository" navigable="true">
+      <modelElement href="SpringBootLoginApplication.uml#_sHlTsHgwEfC21uGxCw163w"/>
+      <visualProperties xmi:id="_wZM54ngwEfC21uGxCw163w" position="1.9999999999999432,34.71428571428572"/>
+      <visibility xmi:id="_v0JFB3gwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_v0JFBngwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:GeneralizationVisual" xmi:id="_v0GowXgwEfC21uGxCw163w" sourceAnchor="239.0,0.0" targetAnchor="102.0,71.0" dashed="true" superClass="_vz7poHgwEfC21uGxCw163w" subClass="_v0LhQHgwEfC21uGxCw163w">
+    <modelElement href="SpringBootLoginApplication.uml#_sGkAAHgwEfC21uGxCw163w"/>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_v0H24ngwEfC21uGxCw163w" source="_v0LhQHgwEfC21uGxCw163w">
+    <modelElement href="SpringBootLoginApplication.uml#_sIqRwXgwEfC21uGxCw163w"/>
+    <stereotypes xmi:id="_v0JsEHgwEfC21uGxCw163w" name="Reference">
+      <modelElement href="SpringBootLoginApplication.uml#_sIvxUHgwEfC21uGxCw163w"/>
+    </stereotypes>
+    <nameVisual xmi:id="_v0JFCHgwEfC21uGxCw163w" text=""/>
+    <sourceRole xmi:id="_v0JFCXgwEfC21uGxCw163w" aggregationKind="NONE" name="">
+      <modelElement href="SpringBootLoginApplication.uml#_sIqRwngwEfC21uGxCw163w"/>
+      <visibility xmi:id="_v0KTIXgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_v0KTIHgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_v0JFCngwEfC21uGxCw163w" aggregationKind="NONE" name="passwordEncoder" navigable="true">
+      <modelElement href="SpringBootLoginApplication.uml#_sHlTsXgwEfC21uGxCw163w"/>
+      <visibility xmi:id="_v0KTI3gwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_v0KTIngwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_v0QZwHgwEfC21uGxCw163w" sourceAnchor="324.0,96.0" targetAnchor="22.0,71.0" target="_vz7poHgwEfC21uGxCw163w" source="_v0b_8HgwEfC21uGxCw163w">
+    <modelElement href="SpringBootLoginApplication.uml#_sJFvkXgwEfC21uGxCw163w"/>
+    <bendpoints xmi:id="_C1JJYHg0EfC21uGxCw163w" sourceX="309" sourceY="1" targetX="1" targetY="404"/>
+    <stereotypes xmi:id="_v0TdE3gwEfC21uGxCw163w" name="Reference">
+      <modelElement href="SpringBootLoginApplication.uml#_sJIy4HgwEfC21uGxCw163w"/>
+    </stereotypes>
+    <nameVisual xmi:id="_v0TdEHgwEfC21uGxCw163w" text="">
+      <visualProperties xmi:id="_wZNg8XgwEfC21uGxCw163w" position="-39.0,-224.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_v0TdEXgwEfC21uGxCw163w" aggregationKind="NONE" name="">
+      <modelElement href="SpringBootLoginApplication.uml#_sJFvkngwEfC21uGxCw163w"/>
+      <visualProperties xmi:id="_wZNg8HgwEfC21uGxCw163w" position="20.0,2.0"/>
+      <visibility xmi:id="_v0XHcHgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_v0WgYHgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_v0TdEngwEfC21uGxCw163w" aggregationKind="NONE" name="loginService" navigable="true">
+      <modelElement href="SpringBootLoginApplication.uml#_sHoXAngwEfC21uGxCw163w"/>
+      <visualProperties xmi:id="_wZNg8ngwEfC21uGxCw163w" position="-80.99999999999994,39.0"/>
+      <visibility xmi:id="_v0XHcngwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_v0XHcXgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_v0RA0HgwEfC21uGxCw163w" sourceAnchor="161.0,0.0" targetAnchor="44.0,71.0" target="_vz3YMHgwEfC21uGxCw163w" source="_v0b_8HgwEfC21uGxCw163w">
+    <modelElement href="SpringBootLoginApplication.uml#_sJJZ8HgwEfC21uGxCw163w"/>
+    <stereotypes xmi:id="_v0TdF3gwEfC21uGxCw163w" name="Reference">
+      <modelElement href="SpringBootLoginApplication.uml#_sJMdQHgwEfC21uGxCw163w"/>
+    </stereotypes>
+    <nameVisual xmi:id="_v0TdFHgwEfC21uGxCw163w" text="">
+      <visualProperties xmi:id="_wZNg9HgwEfC21uGxCw163w" position="-44.0,-3.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_v0TdFXgwEfC21uGxCw163w" aggregationKind="NONE" name="">
+      <modelElement href="SpringBootLoginApplication.uml#_sJJZ8XgwEfC21uGxCw163w"/>
+      <visualProperties xmi:id="_wZNg83gwEfC21uGxCw163w" position="2.0,-56.0"/>
+      <visibility xmi:id="_v0XHdXgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_v0XHdHgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_v0TdFngwEfC21uGxCw163w" aggregationKind="NONE" name="patientRepository" navigable="true">
+      <modelElement href="SpringBootLoginApplication.uml#_sHoXBXgwEfC21uGxCw163w"/>
+      <visualProperties xmi:id="_wZNg9XgwEfC21uGxCw163w" position="41.0,1.0"/>
+      <visibility xmi:id="_v0XHd3gwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_v0XHdngwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_v0Rn4HgwEfC21uGxCw163w" sourceAnchor="0.0,150.0" targetAnchor="202.0,116.0" target="_v0C-ZHgwEfC21uGxCw163w" source="_v0b_8HgwEfC21uGxCw163w">
+    <modelElement href="SpringBootLoginApplication.uml#_sJMdQXgwEfC21uGxCw163w"/>
+    <bendpoints xmi:id="_C1JJYXg0EfC21uGxCw163w" sourceX="-116" sourceY="-19" targetX="2" targetY="83"/>
+    <stereotypes xmi:id="_v0UEIHgwEfC21uGxCw163w" name="Reference">
+      <modelElement href="SpringBootLoginApplication.uml#_sJQHoHgwEfC21uGxCw163w"/>
+    </stereotypes>
+    <nameVisual xmi:id="_v0TdGHgwEfC21uGxCw163w" text="">
+      <visualProperties xmi:id="_wZOvEXgwEfC21uGxCw163w" position="2.0,-90.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_v0TdGXgwEfC21uGxCw163w" aggregationKind="NONE" name="">
+      <modelElement href="SpringBootLoginApplication.uml#_sJMdQngwEfC21uGxCw163w"/>
+      <visualProperties xmi:id="_wZOvEHgwEfC21uGxCw163w" position="-29.0,2.0"/>
+      <visibility xmi:id="_v0XHengwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_v0XHeXgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_v0TdGngwEfC21uGxCw163w" aggregationKind="NONE" name="emailService" navigable="true">
+      <modelElement href="SpringBootLoginApplication.uml#_sHo-EngwEfC21uGxCw163w"/>
+      <visualProperties xmi:id="_wZOvEngwEfC21uGxCw163w" position="2.0,37.0"/>
+      <visibility xmi:id="_v0XHfHgwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_v0XHe3gwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_v0Rn4XgwEfC21uGxCw163w" sourceAnchor="101.0,0.0" targetAnchor="24.0,81.0" target="_vz_UCXgwEfC21uGxCw163w" source="_v0b_8HgwEfC21uGxCw163w">
+    <modelElement href="SpringBootLoginApplication.uml#_sJQHoXgwEfC21uGxCw163w"/>
+    <bendpoints xmi:id="_C1JJYng0EfC21uGxCw163w" sourceY="-112" targetX="155" targetY="198"/>
+    <bendpoints xmi:id="_C1JJY3g0EfC21uGxCw163w" sourceX="-155" sourceY="-197" targetY="113"/>
+    <stereotypes xmi:id="_v0UEJHgwEfC21uGxCw163w" name="Reference">
+      <modelElement href="SpringBootLoginApplication.uml#_sJTyAHgwEfC21uGxCw163w"/>
+    </stereotypes>
+    <nameVisual xmi:id="_v0UEIXgwEfC21uGxCw163w" text="">
+      <visualProperties xmi:id="_wZPWIHgwEfC21uGxCw163w" position="-31.0,2.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_v0UEIngwEfC21uGxCw163w" aggregationKind="NONE" name="">
+      <modelElement href="SpringBootLoginApplication.uml#_sJQHongwEfC21uGxCw163w"/>
+      <visualProperties xmi:id="_wZOvE3gwEfC21uGxCw163w" position="-56.0,-111.0"/>
+      <visibility xmi:id="_v0XugngwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_v0XugXgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_v0UEI3gwEfC21uGxCw163w" aggregationKind="NONE" name="otpUtil" navigable="true">
+      <modelElement href="SpringBootLoginApplication.uml#_sHplIHgwEfC21uGxCw163w"/>
+      <visualProperties xmi:id="_wZPWIXgwEfC21uGxCw163w" position="-53.0,30.999999999999943"/>
+      <visibility xmi:id="_v0XuhHgwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_v0Xug3gwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_v0SO8HgwEfC21uGxCw163w" sourceAnchor="0.0,90.0" targetAnchor="158.0,5.0" target="_vzyfsHgwEfC21uGxCw163w" source="_v0b_8HgwEfC21uGxCw163w">
+    <modelElement href="SpringBootLoginApplication.uml#_sJTyAXgwEfC21uGxCw163w"/>
+    <stereotypes xmi:id="_v0UEKHgwEfC21uGxCw163w" name="Reference">
+      <modelElement href="SpringBootLoginApplication.uml#_sJYDcHgwEfC21uGxCw163w"/>
+    </stereotypes>
+    <nameVisual xmi:id="_v0UEJXgwEfC21uGxCw163w" text="">
+      <visualProperties xmi:id="_wZPWI3gwEfC21uGxCw163w" position="42.0,41.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_v0UEJngwEfC21uGxCw163w" aggregationKind="NONE" name="">
+      <modelElement href="SpringBootLoginApplication.uml#_sJTyAngwEfC21uGxCw163w"/>
+      <visualProperties xmi:id="_wZPWIngwEfC21uGxCw163w" position="-32.0,-23.0"/>
+      <visibility xmi:id="_v0Xuh3gwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_v0XuhngwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_v0UEJ3gwEfC21uGxCw163w" aggregationKind="NONE" name="loginRequest" navigable="true">
+      <modelElement href="SpringBootLoginApplication.uml#_sHplI3gwEfC21uGxCw163w"/>
+      <visualProperties xmi:id="_wZPWJHgwEfC21uGxCw163w" position="1.0,46.0"/>
+      <visibility xmi:id="_v0XuiXgwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_v0XuiHgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_v0SO8XgwEfC21uGxCw163w" sourceAnchor="0.0,190.0" targetAnchor="0.0,126.0" target="_vzlEWXgwEfC21uGxCw163w" source="_v0b_8HgwEfC21uGxCw163w">
+    <modelElement href="SpringBootLoginApplication.uml#_sJYDcXgwEfC21uGxCw163w"/>
+    <bendpoints xmi:id="_C1JwcHg0EfC21uGxCw163w" sourceX="-349" targetX="-16" targetY="540"/>
+    <bendpoints xmi:id="_C1JwcXg0EfC21uGxCw163w" sourceX="-348" sourceY="-540" targetX="-15"/>
+    <stereotypes xmi:id="_v0UELHgwEfC21uGxCw163w" name="Reference">
+      <modelElement href="SpringBootLoginApplication.uml#_sJcU4HgwEfC21uGxCw163w"/>
+    </stereotypes>
+    <nameVisual xmi:id="_v0UEKXgwEfC21uGxCw163w" text="">
+      <visualProperties xmi:id="_wZP9MXgwEfC21uGxCw163w" position="-43.999999999999886,14.999999999999886"/>
+    </nameVisual>
+    <sourceRole xmi:id="_v0UEKngwEfC21uGxCw163w" aggregationKind="NONE" name="">
+      <modelElement href="SpringBootLoginApplication.uml#_sJYDcngwEfC21uGxCw163w"/>
+      <visualProperties xmi:id="_wZP9MHgwEfC21uGxCw163w" position="-47.0,2.0"/>
+      <visibility xmi:id="_v0Xui3gwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_v0XuingwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_v0UEK3gwEfC21uGxCw163w" aggregationKind="NONE" name="patient" navigable="true">
+      <modelElement href="SpringBootLoginApplication.uml#_sHplJHgwEfC21uGxCw163w"/>
+      <visualProperties xmi:id="_wZP9MngwEfC21uGxCw163w" position="-13.0,135.00000000000006"/>
+      <visibility xmi:id="_v0XujXgwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_v0XujHgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_v0ax0HgwEfC21uGxCw163w" source="_v0b_8HgwEfC21uGxCw163w">
+    <modelElement href="SpringBootLoginApplication.uml#_sI9MsXgwEfC21uGxCw163w"/>
+    <stereotypes xmi:id="_v0ax0XgwEfC21uGxCw163w" name="Reference">
+      <modelElement href="SpringBootLoginApplication.uml#_sJAQAHgwEfC21uGxCw163w"/>
+    </stereotypes>
+    <nameVisual xmi:id="_v0ax0ngwEfC21uGxCw163w" text=""/>
+    <sourceRole xmi:id="_v0ax03gwEfC21uGxCw163w" aggregationKind="NONE" name="">
+      <modelElement href="SpringBootLoginApplication.uml#_sI9MsngwEfC21uGxCw163w"/>
+      <visibility xmi:id="_v0ax1HgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_v0ax1XgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_v0ax1ngwEfC21uGxCw163w" aggregationKind="NONE" name="mockMvc" navigable="true">
+      <modelElement href="SpringBootLoginApplication.uml#_sHnv8HgwEfC21uGxCw163w"/>
+      <visibility xmi:id="_v0ax13gwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_v0ax2HgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_v0bY4HgwEfC21uGxCw163w" source="_v0b_8HgwEfC21uGxCw163w">
+    <modelElement href="SpringBootLoginApplication.uml#_sJA3EHgwEfC21uGxCw163w"/>
+    <stereotypes xmi:id="_v0bY4XgwEfC21uGxCw163w" name="Reference">
+      <modelElement href="SpringBootLoginApplication.uml#_sJFvkHgwEfC21uGxCw163w"/>
+    </stereotypes>
+    <nameVisual xmi:id="_v0bY4ngwEfC21uGxCw163w" text=""/>
+    <sourceRole xmi:id="_v0bY43gwEfC21uGxCw163w" aggregationKind="NONE" name="">
+      <modelElement href="SpringBootLoginApplication.uml#_sJA3EXgwEfC21uGxCw163w"/>
+      <visibility xmi:id="_v0bY5HgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_v0bY5XgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_v0bY5ngwEfC21uGxCw163w" aggregationKind="NONE" name="objectMapper" navigable="true">
+      <modelElement href="SpringBootLoginApplication.uml#_sHnv83gwEfC21uGxCw163w"/>
+      <visibility xmi:id="_v0bY53gwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_v0bY6HgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_v0b_8HgwEfC21uGxCw163w" name="LoginControllerTest" associationsOut="_v0QZwHgwEfC21uGxCw163w _v0RA0HgwEfC21uGxCw163w _v0Rn4HgwEfC21uGxCw163w _v0Rn4XgwEfC21uGxCw163w _v0SO8HgwEfC21uGxCw163w _v0SO8XgwEfC21uGxCw163w _v0ax0HgwEfC21uGxCw163w _v0bY4HgwEfC21uGxCw163w">
+    <modelElement href="SpringBootLoginApplication.uml#_r-S00HgwEfC21uGxCw163w"/>
+    <visualProperties xmi:id="_v0b_8XgwEfC21uGxCw163w" position="-571.0,480.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_v0b_8ngwEfC21uGxCw163w" name="LegacyStyledElement">
+      <modelElement href="SpringBootLoginApplication.uml#_r-UC8HgwEfC21uGxCw163w"/>
+    </stereotypes>
+    <stereotypes xmi:id="_v0b_83gwEfC21uGxCw163w" name="Annotations">
+      <modelElement href="SpringBootLoginApplication.uml#_r-aJkXgwEfC21uGxCw163w"/>
+    </stereotypes>
+    <visibility xmi:id="_v0b_9HgwEfC21uGxCw163w" label="+"/>
+    <attributes xmi:id="_v0b_9XgwEfC21uGxCw163w" name="mockMvc">
+      <modelElement href="SpringBootLoginApplication.uml#_sHnv8HgwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_v0b_9ngwEfC21uGxCw163w" name="Annotations">
+        <modelElement href="SpringBootLoginApplication.uml#_sHnv8XgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_v0b_93gwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_v0b_-HgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_v0b_-XgwEfC21uGxCw163w" name="MockMvc">
+        <modelElement href="SpringBootLoginApplication.uml#_sG1s0XgwEfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_v0b_-ngwEfC21uGxCw163w" name="objectMapper">
+      <modelElement href="SpringBootLoginApplication.uml#_sHnv83gwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_v0b_-3gwEfC21uGxCw163w" name="Annotations">
+        <modelElement href="SpringBootLoginApplication.uml#_sHoXAHgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_v0b__HgwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_v0b__XgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_v0b__ngwEfC21uGxCw163w" name="ObjectMapper">
+        <modelElement href="SpringBootLoginApplication.uml#_sG1s03gwEfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_v0b__3gwEfC21uGxCw163w" name="loginService">
+      <modelElement href="SpringBootLoginApplication.uml#_sHoXAngwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_v0cAAHgwEfC21uGxCw163w" name="Annotations">
+        <modelElement href="SpringBootLoginApplication.uml#_sHoXA3gwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_v0cAAXgwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_v0cAAngwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_v0cAA3gwEfC21uGxCw163w" name="LoginService">
+        <modelElement href="SpringBootLoginApplication.uml#_r9hYwHgwEfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_v0cABHgwEfC21uGxCw163w" name="patientRepository">
+      <modelElement href="SpringBootLoginApplication.uml#_sHoXBXgwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_v0cABXgwEfC21uGxCw163w" name="Annotations">
+        <modelElement href="SpringBootLoginApplication.uml#_sHo-EHgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_v0cABngwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_v0cAB3gwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_v0cACHgwEfC21uGxCw163w" name="PatientRepository">
+        <modelElement href="SpringBootLoginApplication.uml#_r9j1AngwEfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_v0cACXgwEfC21uGxCw163w" name="emailService">
+      <modelElement href="SpringBootLoginApplication.uml#_sHo-EngwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_v0cACngwEfC21uGxCw163w" name="Annotations">
+        <modelElement href="SpringBootLoginApplication.uml#_sHo-E3gwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_v0cAC3gwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_v0cADHgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_v0cADXgwEfC21uGxCw163w" name="EmailService">
+        <modelElement href="SpringBootLoginApplication.uml#_r9arEHgwEfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_v0cADngwEfC21uGxCw163w" name="otpUtil">
+      <modelElement href="SpringBootLoginApplication.uml#_sHplIHgwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_v0cAD3gwEfC21uGxCw163w" name="Annotations">
+        <modelElement href="SpringBootLoginApplication.uml#_sHplIXgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_v0cAEHgwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_v0cAEXgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_v0cAEngwEfC21uGxCw163w" name="OtpUtil">
+        <modelElement href="SpringBootLoginApplication.uml#_r9YO0HgwEfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_v0cAE3gwEfC21uGxCw163w" name="loginRequest">
+      <modelElement href="SpringBootLoginApplication.uml#_sHplI3gwEfC21uGxCw163w"/>
+      <visibility xmi:id="_v0cAFHgwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_v0cAFXgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_v0cAFngwEfC21uGxCw163w" name="LoginRequest">
+        <modelElement href="SpringBootLoginApplication.uml#_r9fjkHgwEfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_v0cAF3gwEfC21uGxCw163w" name="patient">
+      <modelElement href="SpringBootLoginApplication.uml#_sHplJHgwEfC21uGxCw163w"/>
+      <visibility xmi:id="_v0cAGHgwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_v0cAGXgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_v0cAGngwEfC21uGxCw163w" name="Patients">
+        <modelElement href="SpringBootLoginApplication.uml#_r9s-8HgwEfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_v0cAG3gwEfC21uGxCw163w" name="setup">
+      <modelElement href="SpringBootLoginApplication.uml#_r-UqAHgwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_v0cAHHgwEfC21uGxCw163w" name="Annotations">
+        <modelElement href="SpringBootLoginApplication.uml#_r-VREHgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_v0cAHXgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_v0cAHngwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_v0cAH3gwEfC21uGxCw163w" name="testLogin_Success">
+      <modelElement href="SpringBootLoginApplication.uml#_r-VREngwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_v0cAIHgwEfC21uGxCw163w" name="Annotations">
+        <modelElement href="SpringBootLoginApplication.uml#_r-V4IHgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_v0cAIXgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_v0cAIngwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_v0cAI3gwEfC21uGxCw163w" name="testLogin_Unauthorized">
+      <modelElement href="SpringBootLoginApplication.uml#_r-V4IngwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_v0cAJHgwEfC21uGxCw163w" name="Annotations">
+        <modelElement href="SpringBootLoginApplication.uml#_r-WfMHgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_v0cAJXgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_v0cAJngwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_v0cAJ3gwEfC21uGxCw163w" name="testForgotPasswordInitiate_EmailNotFound">
+      <modelElement href="SpringBootLoginApplication.uml#_r-WfMngwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_v0cAKHgwEfC21uGxCw163w" name="Annotations">
+        <modelElement href="SpringBootLoginApplication.uml#_r-XGQHgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_v0cAKXgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_v0cAKngwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_v0cAK3gwEfC21uGxCw163w" name="testForgotPasswordVerify_Success">
+      <modelElement href="SpringBootLoginApplication.uml#_r-XtUHgwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_v0cALHgwEfC21uGxCw163w" name="Annotations">
+        <modelElement href="SpringBootLoginApplication.uml#_r-XtUXgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_v0cALXgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_v0cALngwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_v0cAL3gwEfC21uGxCw163w" name="testForgotPasswordVerify_InvalidOTP">
+      <modelElement href="SpringBootLoginApplication.uml#_r-YUYXgwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_v0cAMHgwEfC21uGxCw163w" name="Annotations">
+        <modelElement href="SpringBootLoginApplication.uml#_r-YUYngwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_v0cAMXgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_v0cAMngwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_v0cAM3gwEfC21uGxCw163w" name="testResetPassword_Success">
+      <modelElement href="SpringBootLoginApplication.uml#_r-Y7cHgwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_v0cANHgwEfC21uGxCw163w" name="Annotations">
+        <modelElement href="SpringBootLoginApplication.uml#_r-Y7cXgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_v0cANXgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_v0cANngwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_v0cAN3gwEfC21uGxCw163w" name="testResetPassword_InvalidOTP">
+      <modelElement href="SpringBootLoginApplication.uml#_r-ZigHgwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_v0cAOHgwEfC21uGxCw163w" name="Annotations">
+        <modelElement href="SpringBootLoginApplication.uml#_r-ZigXgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_v0cAOXgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_v0cAOngwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:InterfaceVisual" xmi:id="_vz3YMHgwEfC21uGxCw163w" name="PatientRepository" associationsIn="_vzI_cHgwEfC21uGxCw163w _v0GowHgwEfC21uGxCw163w _v0RA0HgwEfC21uGxCw163w">
+    <modelElement href="SpringBootLoginApplication.uml#_r9j1AngwEfC21uGxCw163w"/>
+    <visualProperties xmi:id="_vz3YMXgwEfC21uGxCw163w" position="-454.0,332.0" size="-1.0,-1.0"/>
+    <visibility xmi:id="_vz3YMngwEfC21uGxCw163w" label="+"/>
+    <operations xmi:id="_vz3YM3gwEfC21uGxCw163w" name="findByEmail">
+      <modelElement href="SpringBootLoginApplication.uml#_r9lDIHgwEfC21uGxCw163w"/>
+      <visibility xmi:id="_vz3YNHgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_vz3YNXgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_vz3YNngwEfC21uGxCw163w">
+        <modelElement href="SpringBootLoginApplication.uml#_sGS6QXgwEfC21uGxCw163w"/>
+        <type xmi:id="_vz3YN3gwEfC21uGxCw163w" name="Patients">
+          <modelElement href="SpringBootLoginApplication.uml#_r9s-8HgwEfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_vz3YOHgwEfC21uGxCw163w" name="email">
+        <modelElement href="SpringBootLoginApplication.uml#_r9lDIXgwEfC21uGxCw163w"/>
+        <cardinality xmi:id="_vz3YOXgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_vz3YOngwEfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_v0C-ZHgwEfC21uGxCw163w" name="EmailService" associationsIn="_vzJmgHgwEfC21uGxCw163w _v0Rn4HgwEfC21uGxCw163w" associationsOut="_v0CXUHgwEfC21uGxCw163w">
+    <modelElement href="SpringBootLoginApplication.uml#_r9arEHgwEfC21uGxCw163w"/>
+    <visualProperties xmi:id="_v0C-ZXgwEfC21uGxCw163w" position="-892.0,412.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_v0C-ZngwEfC21uGxCw163w" name="LegacyStyledElement">
+      <modelElement href="SpringBootLoginApplication.uml#_r9bSIHgwEfC21uGxCw163w"/>
+    </stereotypes>
+    <stereotypes xmi:id="_v0C-Z3gwEfC21uGxCw163w" name="Annotations">
+      <modelElement href="SpringBootLoginApplication.uml#_r9dHU3gwEfC21uGxCw163w"/>
+    </stereotypes>
+    <visibility xmi:id="_v0C-aHgwEfC21uGxCw163w" label="+"/>
+    <attributes xmi:id="_v0C-aXgwEfC21uGxCw163w" name="mailSender">
+      <modelElement href="SpringBootLoginApplication.uml#_sHSYwXgwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_v0C-angwEfC21uGxCw163w" name="Annotations">
+        <modelElement href="SpringBootLoginApplication.uml#_sHS_0HgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_v0C-a3gwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_v0C-bHgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_v0C-bXgwEfC21uGxCw163w" name="JavaMailSender">
+        <modelElement href="SpringBootLoginApplication.uml#_sGOo0XgwEfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_v0C-bngwEfC21uGxCw163w" name="sendMail">
+      <modelElement href="SpringBootLoginApplication.uml#_r9b5MHgwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_v0C-b3gwEfC21uGxCw163w" name="StyledElement">
+        <modelElement href="SpringBootLoginApplication.uml#_r9cgQHgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_v0C-cHgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_v0C-cXgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <parameters xmi:id="_v0C-cngwEfC21uGxCw163w" name="to">
+        <modelElement href="SpringBootLoginApplication.uml#_r9b5MXgwEfC21uGxCw163w"/>
+        <cardinality xmi:id="_v0C-c3gwEfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_v0C-dHgwEfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_v0C-dXgwEfC21uGxCw163w" name="subject">
+        <modelElement href="SpringBootLoginApplication.uml#_r9b5MngwEfC21uGxCw163w"/>
+        <cardinality xmi:id="_v0C-dngwEfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_v0C-d3gwEfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_v0C-eHgwEfC21uGxCw163w" name="content">
+        <modelElement href="SpringBootLoginApplication.uml#_r9b5M3gwEfC21uGxCw163w"/>
+        <cardinality xmi:id="_v0C-eXgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_v0C-engwEfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_v0C-e3gwEfC21uGxCw163w" name="sendOtp">
+      <modelElement href="SpringBootLoginApplication.uml#_r9cgQXgwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_v0C-fHgwEfC21uGxCw163w" name="StyledElement">
+        <modelElement href="SpringBootLoginApplication.uml#_r9dHUngwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_v0C-fXgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_v0C-fngwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <parameters xmi:id="_v0C-f3gwEfC21uGxCw163w" name="to">
+        <modelElement href="SpringBootLoginApplication.uml#_r9dHUHgwEfC21uGxCw163w"/>
+        <cardinality xmi:id="_v0C-gHgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_v0C-gXgwEfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_v0C-gngwEfC21uGxCw163w" name="otp">
+        <modelElement href="SpringBootLoginApplication.uml#_r9dHUXgwEfC21uGxCw163w"/>
+        <cardinality xmi:id="_v0C-g3gwEfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_v0C-hHgwEfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_vzyfsHgwEfC21uGxCw163w" name="LoginRequest" associationsIn="_v0SO8HgwEfC21uGxCw163w">
+    <modelElement href="SpringBootLoginApplication.uml#_r9fjkHgwEfC21uGxCw163w"/>
+    <visualProperties xmi:id="_vzyfsXgwEfC21uGxCw163w" position="-888.0,565.0" size="-1.0,-1.0"/>
+    <visibility xmi:id="_vzyfsngwEfC21uGxCw163w" label="+"/>
+    <attributes xmi:id="_vzyfs3gwEfC21uGxCw163w" name="employeeId">
+      <modelElement href="SpringBootLoginApplication.uml#_sHTm4HgwEfC21uGxCw163w"/>
+      <visibility xmi:id="_vzyftHgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_vzyftXgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_vzyftngwEfC21uGxCw163w" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_vzyft3gwEfC21uGxCw163w" name="email">
+      <modelElement href="SpringBootLoginApplication.uml#_sHTm4XgwEfC21uGxCw163w"/>
+      <visibility xmi:id="_vzyfuHgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_vzyfuXgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_vzyfungwEfC21uGxCw163w" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_vzyfu3gwEfC21uGxCw163w" name="password">
+      <modelElement href="SpringBootLoginApplication.uml#_sHTm4ngwEfC21uGxCw163w"/>
+      <visibility xmi:id="_vzyfvHgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_vzyfvXgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_vzyfvngwEfC21uGxCw163w" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_v0jUsHgwEfC21uGxCw163w" name="SpringBootLoginApplicationTests">
+    <modelElement href="SpringBootLoginApplication.uml#_r-fpIHgwEfC21uGxCw163w"/>
+    <visualProperties xmi:id="_v0jUsXgwEfC21uGxCw163w" position="-131.0,361.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_v0jUsngwEfC21uGxCw163w" name="LegacyStyledElement">
+      <modelElement href="SpringBootLoginApplication.uml#_r-gQMHgwEfC21uGxCw163w"/>
+    </stereotypes>
+    <stereotypes xmi:id="_v0jUs3gwEfC21uGxCw163w" name="Annotations">
+      <modelElement href="SpringBootLoginApplication.uml#_r-g3QngwEfC21uGxCw163w"/>
+    </stereotypes>
+    <visibility xmi:id="_v0jUtHgwEfC21uGxCw163w" label="~"/>
+    <operations xmi:id="_v0jUtXgwEfC21uGxCw163w" name="contextLoads">
+      <modelElement href="SpringBootLoginApplication.uml#_r-gQMXgwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_v0jUtngwEfC21uGxCw163w" name="Annotations">
+        <modelElement href="SpringBootLoginApplication.uml#_r-g3QHgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_v0jUt3gwEfC21uGxCw163w" label="~"/>
+      <cardinality xmi:id="_v0jUuHgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_vz_UCXgwEfC21uGxCw163w" name="OtpUtil" associationsIn="_v0Rn4XgwEfC21uGxCw163w" associationsOut="_vz_UAHgwEfC21uGxCw163w">
+    <modelElement href="SpringBootLoginApplication.uml#_r9YO0HgwEfC21uGxCw163w"/>
+    <visualProperties xmi:id="_vz_UCngwEfC21uGxCw163w" position="-649.0,89.0" size="-1.0,-1.0"/>
+    <visibility xmi:id="_vz_UC3gwEfC21uGxCw163w" label="+"/>
+    <attributes xmi:id="_vz_UDHgwEfC21uGxCw163w" defaultValue="new SecureRandom()" name="random" staticAttribute="true">
+      <modelElement href="SpringBootLoginApplication.uml#_sHRxsHgwEfC21uGxCw163w"/>
+      <visibility xmi:id="_vz_UDXgwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_vz_UDngwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_vz_UD3gwEfC21uGxCw163w" name="SecureRandom">
+        <modelElement href="SpringBootLoginApplication.uml#_sGMzoHgwEfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_vz_UEHgwEfC21uGxCw163w" name="generateOtp" staticOperation="true">
+      <modelElement href="SpringBootLoginApplication.uml#_r9Zc8HgwEfC21uGxCw163w"/>
+      <visibility xmi:id="_vz_UEXgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_vz_UEngwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_vz_UE3gwEfC21uGxCw163w">
+        <modelElement href="SpringBootLoginApplication.uml#_r9Zc8ngwEfC21uGxCw163w"/>
+        <type xmi:id="_vz_UFHgwEfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_vz_UFXgwEfC21uGxCw163w" name="length">
+        <modelElement href="SpringBootLoginApplication.uml#_r9Zc8XgwEfC21uGxCw163w"/>
+        <cardinality xmi:id="_vz_UFngwEfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_vz_UF3gwEfC21uGxCw163w" name="int">
+          <modelElement href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_vze9sHgwEfC21uGxCw163w" name="Role" associationsOut="_vzeWoHgwEfC21uGxCw163w">
+    <modelElement href="SpringBootLoginApplication.uml#_r9otgHgwEfC21uGxCw163w"/>
+    <visualProperties xmi:id="_vze9sXgwEfC21uGxCw163w" position="-175.0,212.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_vze9sngwEfC21uGxCw163w" name="LegacyStyledElement">
+      <modelElement href="SpringBootLoginApplication.uml#_r9pUkHgwEfC21uGxCw163w"/>
+    </stereotypes>
+    <stereotypes xmi:id="_vze9s3gwEfC21uGxCw163w" name="Annotations">
+      <modelElement href="SpringBootLoginApplication.uml#_r9qisHgwEfC21uGxCw163w"/>
+    </stereotypes>
+    <visibility xmi:id="_vze9tHgwEfC21uGxCw163w" label="+"/>
+    <attributes xmi:id="_vze9tXgwEfC21uGxCw163w" name="id">
+      <modelElement href="SpringBootLoginApplication.uml#_sHUN8HgwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_vze9tngwEfC21uGxCw163w" name="PrimaryKey">
+        <modelElement href="SpringBootLoginApplication.uml#_sHWDIHgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <stereotypes xmi:id="_vze9t3gwEfC21uGxCw163w" name="JPA1StyledElement">
+        <modelElement href="SpringBootLoginApplication.uml#_sHWqMHgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_vze9uHgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_vze9uXgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_vze9ungwEfC21uGxCw163w" name="ObjectId">
+        <modelElement href="SpringBootLoginApplication.uml#_sGRFEHgwEfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_vze9u3gwEfC21uGxCw163w" name="name">
+      <modelElement href="SpringBootLoginApplication.uml#_sHWqMXgwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_vze9vHgwEfC21uGxCw163w" name="LegacyStyledElement">
+        <modelElement href="SpringBootLoginApplication.uml#_sHX4UHgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <stereotypes xmi:id="_vze9vXgwEfC21uGxCw163w" name="Annotations">
+        <modelElement href="SpringBootLoginApplication.uml#_sHZGcHgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_vze9vngwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_vze9v3gwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_vze9wHgwEfC21uGxCw163w" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_vze9wXgwEfC21uGxCw163w" name="description">
+      <modelElement href="SpringBootLoginApplication.uml#_sHZGc3gwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_vze9wngwEfC21uGxCw163w" name="StyledElement">
+        <modelElement href="SpringBootLoginApplication.uml#_sHZtgHgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_vze9w3gwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_vze9xHgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_vze9xXgwEfC21uGxCw163w" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:InterfaceVisual" xmi:id="_vz7poHgwEfC21uGxCw163w" name="LoginService" associationsIn="_vzHxUHgwEfC21uGxCw163w _v0QZwHgwEfC21uGxCw163w" subclassedBy="_v0GowXgwEfC21uGxCw163w">
+    <modelElement href="SpringBootLoginApplication.uml#_r9hYwHgwEfC21uGxCw163w"/>
+    <visualProperties xmi:id="_vz7poXgwEfC21uGxCw163w" position="39.0,102.0" size="-1.0,-1.0"/>
+    <visibility xmi:id="_vz7pongwEfC21uGxCw163w" label="+"/>
+    <operations xmi:id="_vz7po3gwEfC21uGxCw163w" name="login">
+      <modelElement href="SpringBootLoginApplication.uml#_sGQeAHgwEfC21uGxCw163w"/>
+      <visibility xmi:id="_vz7ppHgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_vz7ppXgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_vz7ppngwEfC21uGxCw163w">
+        <modelElement href="SpringBootLoginApplication.uml#_sGQeAngwEfC21uGxCw163w"/>
+        <type xmi:id="_vz7pp3gwEfC21uGxCw163w" name="LoginResponse">
+          <modelElement href="SpringBootLoginApplication.uml#_r9zFkHgwEfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_vz7pqHgwEfC21uGxCw163w" name="loginRequest">
+        <modelElement href="SpringBootLoginApplication.uml#_sGQeAXgwEfC21uGxCw163w"/>
+        <cardinality xmi:id="_vz7pqXgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_vz7pqngwEfC21uGxCw163w" name="LoginRequest">
+          <modelElement href="SpringBootLoginApplication.uml#_r9fjkHgwEfC21uGxCw163w"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:InterfaceVisual" xmi:id="_vz5NYHgwEfC21uGxCw163w" name="RoleRepository">
+    <modelElement href="SpringBootLoginApplication.uml#_r9im4HgwEfC21uGxCw163w"/>
+    <visualProperties xmi:id="_vz5NYXgwEfC21uGxCw163w" position="-470.0,14.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_vz5NYngwEfC21uGxCw163w" name="LegacyStyledElement">
+      <modelElement href="SpringBootLoginApplication.uml#_r9jN8HgwEfC21uGxCw163w"/>
+    </stereotypes>
+    <stereotypes xmi:id="_vz5NY3gwEfC21uGxCw163w" name="Annotations">
+      <modelElement href="SpringBootLoginApplication.uml#_r9j1AHgwEfC21uGxCw163w"/>
+    </stereotypes>
+    <visibility xmi:id="_vz5NZHgwEfC21uGxCw163w" label="+"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_vzBqsHgwEfC21uGxCw163w" name="SpringBootLoginApplication">
+    <modelElement href="SpringBootLoginApplication.uml#_r9QTAHgwEfC21uGxCw163w"/>
+    <visualProperties xmi:id="_vzBqsXgwEfC21uGxCw163w" position="-285.0,65.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_vzBqsngwEfC21uGxCw163w" name="LegacyStyledElement">
+      <modelElement href="SpringBootLoginApplication.uml#_r9SIMHgwEfC21uGxCw163w"/>
+    </stereotypes>
+    <stereotypes xmi:id="_vzBqs3gwEfC21uGxCw163w" name="Annotations">
+      <modelElement href="SpringBootLoginApplication.uml#_r9XAsHgwEfC21uGxCw163w"/>
+    </stereotypes>
+    <visibility xmi:id="_vzBqtHgwEfC21uGxCw163w" label="+"/>
+    <operations xmi:id="_vzBqtXgwEfC21uGxCw163w" name="main" staticOperation="true">
+      <modelElement href="SpringBootLoginApplication.uml#_r9UkcHgwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_vzBqtngwEfC21uGxCw163w" name="StyledElement">
+        <modelElement href="SpringBootLoginApplication.uml#_r9VLgHgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_vzBqt3gwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_vzBquHgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <parameters xmi:id="_vzBquXgwEfC21uGxCw163w" name="args">
+        <modelElement href="SpringBootLoginApplication.uml#_r9UkcXgwEfC21uGxCw163w"/>
+        <cardinality xmi:id="_vzBqungwEfC21uGxCw163w" label="1..*" max="-1" min="1"/>
+        <type xmi:id="_vzBqu3gwEfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_vzBqvHgwEfC21uGxCw163w" name="passwordEncoder">
+      <modelElement href="SpringBootLoginApplication.uml#_r9VykHgwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_vzBqvXgwEfC21uGxCw163w" name="Annotations">
+        <modelElement href="SpringBootLoginApplication.uml#_r9WZoHgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_vzBqvngwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_vzBqv3gwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_vzBqwHgwEfC21uGxCw163w">
+        <modelElement href="SpringBootLoginApplication.uml#_sG9ooHgwEfC21uGxCw163w"/>
+        <type xmi:id="_vzBqwXgwEfC21uGxCw163w" name="PasswordEncoder">
+          <modelElement href="SpringBootLoginApplication.uml#_sGLlg3gwEfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_vzlEWXgwEfC21uGxCw163w" name="Patients" associationsIn="_v0SO8XgwEfC21uGxCw163w" associationsOut="_vzj2MHgwEfC21uGxCw163w _vzlEUHgwEfC21uGxCw163w">
+    <modelElement href="SpringBootLoginApplication.uml#_r9s-8HgwEfC21uGxCw163w"/>
+    <visualProperties xmi:id="_vzlEWngwEfC21uGxCw163w" position="-905.0,4.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_vzlEW3gwEfC21uGxCw163w" name="LegacyStyledElement">
+      <modelElement href="SpringBootLoginApplication.uml#_r9tmAHgwEfC21uGxCw163w"/>
+    </stereotypes>
+    <stereotypes xmi:id="_vzlEXHgwEfC21uGxCw163w" name="Annotations">
+      <modelElement href="SpringBootLoginApplication.uml#_r9vbMHgwEfC21uGxCw163w"/>
+    </stereotypes>
+    <visibility xmi:id="_vzlEXXgwEfC21uGxCw163w" label="+"/>
+    <attributes xmi:id="_vzlEXngwEfC21uGxCw163w" name="id">
+      <modelElement href="SpringBootLoginApplication.uml#_sHZtgXgwEfC21uGxCw163w"/>
+      <visibility xmi:id="_vzlEX3gwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_vzlEYHgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_vzlEYXgwEfC21uGxCw163w" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_vzlEYngwEfC21uGxCw163w" name="firstName">
+      <modelElement href="SpringBootLoginApplication.uml#_sHa7oHgwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_vzlEY3gwEfC21uGxCw163w" name="Annotations">
+        <modelElement href="SpringBootLoginApplication.uml#_sHa7oXgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_vzlEZHgwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_vzlEZXgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_vzlEZngwEfC21uGxCw163w" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_vzlEZ3gwEfC21uGxCw163w" name="lastName">
+      <modelElement href="SpringBootLoginApplication.uml#_sHa7pHgwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_vzlEaHgwEfC21uGxCw163w" name="Annotations">
+        <modelElement href="SpringBootLoginApplication.uml#_sHbisHgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_vzlEaXgwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_vzlEangwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_vzlEa3gwEfC21uGxCw163w" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_vzlEbHgwEfC21uGxCw163w" name="email">
+      <modelElement href="SpringBootLoginApplication.uml#_sHbis3gwEfC21uGxCw163w"/>
+      <visibility xmi:id="_vzlEbXgwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_vzlEbngwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_vzlEb3gwEfC21uGxCw163w" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_vzlEcHgwEfC21uGxCw163w" name="phoneNumber">
+      <modelElement href="SpringBootLoginApplication.uml#_sHbitHgwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_vzlEcXgwEfC21uGxCw163w" name="Annotations">
+        <modelElement href="SpringBootLoginApplication.uml#_sHcJwHgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_vzlEcngwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_vzlEc3gwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_vzlEdHgwEfC21uGxCw163w" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_vzlEdXgwEfC21uGxCw163w" name="gender">
+      <modelElement href="SpringBootLoginApplication.uml#_sHcJw3gwEfC21uGxCw163w"/>
+      <visibility xmi:id="_vzlEdngwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_vzlEd3gwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_vzlEeHgwEfC21uGxCw163w" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_vzlEeXgwEfC21uGxCw163w" name="address">
+      <modelElement href="SpringBootLoginApplication.uml#_sHcw0HgwEfC21uGxCw163w"/>
+      <visibility xmi:id="_vzlEengwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_vzlEe3gwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_vzlEfHgwEfC21uGxCw163w" name="Object">
+        <modelElement href="SpringBootLoginApplication.uml#_sHBTAHgwEfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_vzlEfXgwEfC21uGxCw163w" name="dateOfBirth">
+      <modelElement href="SpringBootLoginApplication.uml#_sHcw0XgwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_vzlEfngwEfC21uGxCw163w" name="Annotations">
+        <modelElement href="SpringBootLoginApplication.uml#_sHdX4HgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_vzlEf3gwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_vzlEgHgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_vzlEgXgwEfC21uGxCw163w" name="LocalDate">
+        <modelElement href="SpringBootLoginApplication.uml#_sGa2EHgwEfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_vzlEgngwEfC21uGxCw163w" name="password">
+      <modelElement href="SpringBootLoginApplication.uml#_sHdX43gwEfC21uGxCw163w"/>
+      <visibility xmi:id="_vzlEg3gwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_vzlEhHgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_vzlEhXgwEfC21uGxCw163w" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_vzlEhngwEfC21uGxCw163w" name="resetPasswordOtp">
+      <modelElement href="SpringBootLoginApplication.uml#_sHdX5HgwEfC21uGxCw163w"/>
+      <visibility xmi:id="_vzlEh3gwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_vzlEiHgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_vzlEiXgwEfC21uGxCw163w" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_vzlEingwEfC21uGxCw163w" name="resetPasswordOtpExpiry">
+      <modelElement href="SpringBootLoginApplication.uml#_sHd-8HgwEfC21uGxCw163w"/>
+      <visibility xmi:id="_vzlEi3gwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_vzlEjHgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_vzlEjXgwEfC21uGxCw163w" name="Date">
+        <modelElement href="SpringBootLoginApplication.uml#_sGbdIHgwEfC21uGxCw163w"/>
+      </type>
+    </attributes>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:InterfaceVisual" xmi:id="_vz078HgwEfC21uGxCw163w" name="EmployeeRepository" associationsIn="_v0GBsHgwEfC21uGxCw163w">
+    <modelElement href="SpringBootLoginApplication.uml#_r9mRQHgwEfC21uGxCw163w"/>
+    <visualProperties xmi:id="_vz078XgwEfC21uGxCw163w" position="-536.0,216.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_vz078ngwEfC21uGxCw163w" name="LegacyStyledElement">
+      <modelElement href="SpringBootLoginApplication.uml#_r9m4UHgwEfC21uGxCw163w"/>
+    </stereotypes>
+    <stereotypes xmi:id="_vz0783gwEfC21uGxCw163w" name="Annotations">
+      <modelElement href="SpringBootLoginApplication.uml#_r9oGcHgwEfC21uGxCw163w"/>
+    </stereotypes>
+    <visibility xmi:id="_vz079HgwEfC21uGxCw163w" label="+"/>
+    <operations xmi:id="_vz079XgwEfC21uGxCw163w" name="findByEmployeeId">
+      <modelElement href="SpringBootLoginApplication.uml#_r9m4UXgwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_vz079ngwEfC21uGxCw163w" name="StyledElement">
+        <modelElement href="SpringBootLoginApplication.uml#_r9nfYXgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_vz0793gwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_vz07-HgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_vz07-XgwEfC21uGxCw163w">
+        <modelElement href="SpringBootLoginApplication.uml#_sGUvcXgwEfC21uGxCw163w"/>
+        <type xmi:id="_vz07-ngwEfC21uGxCw163w" name="Employee">
+          <modelElement href="SpringBootLoginApplication.uml#_r96aUHgwEfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_vz07-3gwEfC21uGxCw163w" name="employeeId">
+        <modelElement href="SpringBootLoginApplication.uml#_r9nfYHgwEfC21uGxCw163w"/>
+        <cardinality xmi:id="_vz07_HgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_vz07_XgwEfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_vztnMHgwEfC21uGxCw163w" name="Employee" associationsOut="_vzp80HgwEfC21uGxCw163w">
+    <modelElement href="SpringBootLoginApplication.uml#_r96aUHgwEfC21uGxCw163w"/>
+    <visualProperties xmi:id="_vztnMXgwEfC21uGxCw163w" position="413.0,-2.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_vztnMngwEfC21uGxCw163w" name="LegacyStyledElement">
+      <modelElement href="SpringBootLoginApplication.uml#_r98PgHgwEfC21uGxCw163w"/>
+    </stereotypes>
+    <stereotypes xmi:id="_vztnM3gwEfC21uGxCw163w" name="Annotations">
+      <modelElement href="SpringBootLoginApplication.uml#_r9-EsHgwEfC21uGxCw163w"/>
+    </stereotypes>
+    <visibility xmi:id="_vztnNHgwEfC21uGxCw163w" label="+"/>
+    <attributes xmi:id="_vztnNXgwEfC21uGxCw163w" name="id">
+      <modelElement href="SpringBootLoginApplication.uml#_sHfNEHgwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_vztnNngwEfC21uGxCw163w" name="PrimaryKey">
+        <modelElement href="SpringBootLoginApplication.uml#_sHfNEXgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <stereotypes xmi:id="_vztnN3gwEfC21uGxCw163w" name="JPA1StyledElement">
+        <modelElement href="SpringBootLoginApplication.uml#_sHgbMHgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_vztnOHgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_vztnOXgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_vztnOngwEfC21uGxCw163w" name="ObjectId">
+        <modelElement href="SpringBootLoginApplication.uml#_sGRFEHgwEfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_vztnO3gwEfC21uGxCw163w" name="employeeId">
+      <modelElement href="SpringBootLoginApplication.uml#_sHgbMXgwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_vztnPHgwEfC21uGxCw163w" name="LegacyStyledElement">
+        <modelElement href="SpringBootLoginApplication.uml#_sHgbMngwEfC21uGxCw163w"/>
+      </stereotypes>
+      <stereotypes xmi:id="_vztnPXgwEfC21uGxCw163w" name="Annotations">
+        <modelElement href="SpringBootLoginApplication.uml#_sHhCQ3gwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_vztnPngwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_vztnP3gwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_vztnQHgwEfC21uGxCw163w" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_vztnQXgwEfC21uGxCw163w" name="firstname">
+      <modelElement href="SpringBootLoginApplication.uml#_sHhpUHgwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_vztnQngwEfC21uGxCw163w" name="StyledElement">
+        <modelElement href="SpringBootLoginApplication.uml#_sHhpUXgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_vztnQ3gwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_vztnRHgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_vztnRXgwEfC21uGxCw163w" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_vztnRngwEfC21uGxCw163w" name="lastname">
+      <modelElement href="SpringBootLoginApplication.uml#_sHhpUngwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_vztnR3gwEfC21uGxCw163w" name="StyledElement">
+        <modelElement href="SpringBootLoginApplication.uml#_sHhpU3gwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_vztnSHgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_vztnSXgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_vztnSngwEfC21uGxCw163w" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_vztnS3gwEfC21uGxCw163w" name="password">
+      <modelElement href="SpringBootLoginApplication.uml#_sHhpVHgwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_vztnTHgwEfC21uGxCw163w" name="StyledElement">
+        <modelElement href="SpringBootLoginApplication.uml#_sHhpVXgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_vztnTXgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_vztnTngwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_vztnT3gwEfC21uGxCw163w" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_vztnUHgwEfC21uGxCw163w" name="email">
+      <modelElement href="SpringBootLoginApplication.uml#_sHi3cHgwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_vztnUXgwEfC21uGxCw163w" name="LegacyStyledElement">
+        <modelElement href="SpringBootLoginApplication.uml#_sHi3cXgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <stereotypes xmi:id="_vztnUngwEfC21uGxCw163w" name="Annotations">
+        <modelElement href="SpringBootLoginApplication.uml#_sHjegXgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_vztnU3gwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_vztnVHgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_vztnVXgwEfC21uGxCw163w" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_vztnVngwEfC21uGxCw163w" name="roleName">
+      <modelElement href="SpringBootLoginApplication.uml#_sHkFkHgwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_vztnV3gwEfC21uGxCw163w" name="StyledElement">
+        <modelElement href="SpringBootLoginApplication.uml#_sHkFkXgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_vztnWHgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_vztnWXgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_vztnWngwEfC21uGxCw163w" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_vzKNkHgwEfC21uGxCw163w" name="LoginController" associationsOut="_vzHxUHgwEfC21uGxCw163w _vzI_cHgwEfC21uGxCw163w _vzJmgHgwEfC21uGxCw163w">
+    <modelElement href="SpringBootLoginApplication.uml#_r-LgEHgwEfC21uGxCw163w"/>
+    <visualProperties xmi:id="_vzKNkXgwEfC21uGxCw163w" position="467.0,209.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_vzKNkngwEfC21uGxCw163w" name="LegacyStyledElement">
+      <modelElement href="SpringBootLoginApplication.uml#_r-MuMHgwEfC21uGxCw163w"/>
+    </stereotypes>
+    <stereotypes xmi:id="_vzKNk3gwEfC21uGxCw163w" name="Annotations">
+      <modelElement href="SpringBootLoginApplication.uml#_r-OjYHgwEfC21uGxCw163w"/>
+    </stereotypes>
+    <visibility xmi:id="_vzKNlHgwEfC21uGxCw163w" label="+"/>
+    <attributes xmi:id="_vzKNlXgwEfC21uGxCw163w" name="loginService">
+      <modelElement href="SpringBootLoginApplication.uml#_sHl6wHgwEfC21uGxCw163w"/>
+      <visibility xmi:id="_vzKNlngwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_vzKNl3gwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_vzKNmHgwEfC21uGxCw163w" name="LoginService">
+        <modelElement href="SpringBootLoginApplication.uml#_r9hYwHgwEfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_vzKNmXgwEfC21uGxCw163w" name="patientRepo">
+      <modelElement href="SpringBootLoginApplication.uml#_sHmh0HgwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_vzKNmngwEfC21uGxCw163w" name="Annotations">
+        <modelElement href="SpringBootLoginApplication.uml#_sHmh0XgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_vzKNm3gwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_vzKNnHgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_vzKNnXgwEfC21uGxCw163w" name="PatientRepository">
+        <modelElement href="SpringBootLoginApplication.uml#_r9j1AngwEfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_vzKNnngwEfC21uGxCw163w" name="emailService">
+      <modelElement href="SpringBootLoginApplication.uml#_sHmh03gwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_vzKNn3gwEfC21uGxCw163w" name="Annotations">
+        <modelElement href="SpringBootLoginApplication.uml#_sHnI4HgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_vzKNoHgwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_vzKNoXgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_vzKNongwEfC21uGxCw163w" name="EmailService">
+        <modelElement href="SpringBootLoginApplication.uml#_r9arEHgwEfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_vzKNo3gwEfC21uGxCw163w" name="LoginController">
+      <modelElement href="SpringBootLoginApplication.uml#_sGsi4HgwEfC21uGxCw163w"/>
+      <keywords xmi:id="_vzKNpHgwEfC21uGxCw163w" keyword="create"/>
+      <stereotypes xmi:id="_vzKNpXgwEfC21uGxCw163w" name="Annotations">
+        <modelElement href="SpringBootLoginApplication.uml#_sGtJ8HgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_vzKNpngwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_vzKNp3gwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_vzKNqHgwEfC21uGxCw163w">
+        <modelElement href="SpringBootLoginApplication.uml#_sGsi5HgwEfC21uGxCw163w"/>
+        <type xmi:id="_vzKNqXgwEfC21uGxCw163w" name="LoginController">
+          <modelElement href="SpringBootLoginApplication.uml#_r-LgEHgwEfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_vzKNqngwEfC21uGxCw163w" name="loginService">
+        <modelElement href="SpringBootLoginApplication.uml#_sGsi4XgwEfC21uGxCw163w"/>
+        <cardinality xmi:id="_vzKNq3gwEfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_vzKNrHgwEfC21uGxCw163w" name="LoginService">
+          <modelElement href="SpringBootLoginApplication.uml#_r9hYwHgwEfC21uGxCw163w"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_vzKNrXgwEfC21uGxCw163w" name="login">
+      <modelElement href="SpringBootLoginApplication.uml#_sGtJ8ngwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_vzKNrngwEfC21uGxCw163w" name="Generics">
+        <modelElement href="SpringBootLoginApplication.uml#_sGtxAHgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <stereotypes xmi:id="_vzKNr3gwEfC21uGxCw163w" name="Annotations">
+        <modelElement href="SpringBootLoginApplication.uml#_sGuYEngwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_vzKNsHgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_vzKNsXgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_vzKNsngwEfC21uGxCw163w">
+        <modelElement href="SpringBootLoginApplication.uml#_sHHZoHgwEfC21uGxCw163w"/>
+        <type xmi:id="_vzKNs3gwEfC21uGxCw163w" name="ResponseEntity">
+          <modelElement href="SpringBootLoginApplication.uml#_sGpfkXgwEfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_vzKNtHgwEfC21uGxCw163w" name="loginRequest">
+        <modelElement href="SpringBootLoginApplication.uml#_sGtJ83gwEfC21uGxCw163w"/>
+        <cardinality xmi:id="_vzKNtXgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_vzKNtngwEfC21uGxCw163w" name="LoginRequest">
+          <modelElement href="SpringBootLoginApplication.uml#_r9fjkHgwEfC21uGxCw163w"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_vzKNt3gwEfC21uGxCw163w" name="forgotPasswordInitiate">
+      <modelElement href="SpringBootLoginApplication.uml#_sHHZoXgwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_vzKNuHgwEfC21uGxCw163w" name="Generics">
+        <modelElement href="SpringBootLoginApplication.uml#_sHInwHgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <stereotypes xmi:id="_vzKNuXgwEfC21uGxCw163w" name="Annotations">
+        <modelElement href="SpringBootLoginApplication.uml#_sHJO03gwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_vzKNungwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_vzKNu3gwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_vzKNvHgwEfC21uGxCw163w">
+        <modelElement href="SpringBootLoginApplication.uml#_sHInwXgwEfC21uGxCw163w"/>
+        <type xmi:id="_vzKNvXgwEfC21uGxCw163w" name="ResponseEntity">
+          <modelElement href="SpringBootLoginApplication.uml#_sGpfkXgwEfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_vzKNvngwEfC21uGxCw163w" name="req">
+        <modelElement href="SpringBootLoginApplication.uml#_sHHZongwEfC21uGxCw163w"/>
+        <cardinality xmi:id="_vzKNv3gwEfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_vzKNwHgwEfC21uGxCw163w" name="Map">
+          <modelElement href="SpringBootLoginApplication.uml#_sGoRcHgwEfC21uGxCw163w"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_vzKNwXgwEfC21uGxCw163w" name="verifyOtp">
+      <modelElement href="SpringBootLoginApplication.uml#_sHJ14HgwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_vzKNwngwEfC21uGxCw163w" name="Generics">
+        <modelElement href="SpringBootLoginApplication.uml#_sHKc8HgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <stereotypes xmi:id="_vzKNw3gwEfC21uGxCw163w" name="Annotations">
+        <modelElement href="SpringBootLoginApplication.uml#_sHLEAngwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_vzKNxHgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_vzKNxXgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_vzKNxngwEfC21uGxCw163w">
+        <modelElement href="SpringBootLoginApplication.uml#_sHKc8XgwEfC21uGxCw163w"/>
+        <type xmi:id="_vzKNx3gwEfC21uGxCw163w" name="ResponseEntity">
+          <modelElement href="SpringBootLoginApplication.uml#_sGpfkXgwEfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_vzKNyHgwEfC21uGxCw163w" name="req">
+        <modelElement href="SpringBootLoginApplication.uml#_sHJ14XgwEfC21uGxCw163w"/>
+        <cardinality xmi:id="_vzKNyXgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_vzKNyngwEfC21uGxCw163w" name="Map">
+          <modelElement href="SpringBootLoginApplication.uml#_sGoRcHgwEfC21uGxCw163w"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_vzKNy3gwEfC21uGxCw163w" name="resetPassword">
+      <modelElement href="SpringBootLoginApplication.uml#_sHLrEHgwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_vzKNzHgwEfC21uGxCw163w" name="Generics">
+        <modelElement href="SpringBootLoginApplication.uml#_sHLrEngwEfC21uGxCw163w"/>
+      </stereotypes>
+      <stereotypes xmi:id="_vzKNzXgwEfC21uGxCw163w" name="Annotations">
+        <modelElement href="SpringBootLoginApplication.uml#_sHM5MXgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_vzKNzngwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_vzKNz3gwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_vzKN0HgwEfC21uGxCw163w">
+        <modelElement href="SpringBootLoginApplication.uml#_sHLrE3gwEfC21uGxCw163w"/>
+        <type xmi:id="_vzKN0XgwEfC21uGxCw163w" name="ResponseEntity">
+          <modelElement href="SpringBootLoginApplication.uml#_sGpfkXgwEfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_vzKN0ngwEfC21uGxCw163w" name="req">
+        <modelElement href="SpringBootLoginApplication.uml#_sHLrEXgwEfC21uGxCw163w"/>
+        <cardinality xmi:id="_vzKN03gwEfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_vzKN1HgwEfC21uGxCw163w" name="Map">
+          <modelElement href="SpringBootLoginApplication.uml#_sGoRcHgwEfC21uGxCw163w"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_vzUloHgwEfC21uGxCw163w" name="LoginResponse">
+    <modelElement href="SpringBootLoginApplication.uml#_r9zFkHgwEfC21uGxCw163w"/>
+    <visualProperties xmi:id="_vzUloXgwEfC21uGxCw163w" position="156.0,371.0" size="-1.0,-1.0"/>
+    <visibility xmi:id="_vzUlongwEfC21uGxCw163w" label="+"/>
+    <attributes xmi:id="_vzUlo3gwEfC21uGxCw163w" name="id">
+      <modelElement href="SpringBootLoginApplication.uml#_sHemAHgwEfC21uGxCw163w"/>
+      <visibility xmi:id="_vzUlpHgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_vzUlpXgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_vzUlpngwEfC21uGxCw163w" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_vzUlp3gwEfC21uGxCw163w" name="firstName">
+      <modelElement href="SpringBootLoginApplication.uml#_sHemAXgwEfC21uGxCw163w"/>
+      <visibility xmi:id="_vzUlqHgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_vzUlqXgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_vzUlqngwEfC21uGxCw163w" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_vzUlq3gwEfC21uGxCw163w" name="lastName">
+      <modelElement href="SpringBootLoginApplication.uml#_sHemAngwEfC21uGxCw163w"/>
+      <visibility xmi:id="_vzUlrHgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_vzUlrXgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_vzUlrngwEfC21uGxCw163w" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_vzUlr3gwEfC21uGxCw163w" name="roleName">
+      <modelElement href="SpringBootLoginApplication.uml#_sHemA3gwEfC21uGxCw163w"/>
+      <visibility xmi:id="_vzUlsHgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_vzUlsXgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_vzUlsngwEfC21uGxCw163w" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_vzUls3gwEfC21uGxCw163w" name="email">
+      <modelElement href="SpringBootLoginApplication.uml#_sHemBHgwEfC21uGxCw163w"/>
+      <visibility xmi:id="_vzUltHgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_vzUltXgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_vzUltngwEfC21uGxCw163w" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_vzUlt3gwEfC21uGxCw163w" name="LoginResponse">
+      <modelElement href="SpringBootLoginApplication.uml#_r906wHgwEfC21uGxCw163w"/>
+      <keywords xmi:id="_vzUluHgwEfC21uGxCw163w" keyword="create"/>
+      <visibility xmi:id="_vzUluXgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_vzUlungwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_vzUlu3gwEfC21uGxCw163w">
+        <modelElement href="SpringBootLoginApplication.uml#_r91h03gwEfC21uGxCw163w"/>
+        <type xmi:id="_vzUlvHgwEfC21uGxCw163w" name="LoginResponse">
+          <modelElement href="SpringBootLoginApplication.uml#_r9zFkHgwEfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_vzUlvXgwEfC21uGxCw163w" name="id">
+        <modelElement href="SpringBootLoginApplication.uml#_r906wXgwEfC21uGxCw163w"/>
+        <cardinality xmi:id="_vzUlvngwEfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_vzUlv3gwEfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_vzUlwHgwEfC21uGxCw163w" name="firstName">
+        <modelElement href="SpringBootLoginApplication.uml#_r906wngwEfC21uGxCw163w"/>
+        <cardinality xmi:id="_vzUlwXgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_vzUlwngwEfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_vzUlw3gwEfC21uGxCw163w" name="lastName">
+        <modelElement href="SpringBootLoginApplication.uml#_r906w3gwEfC21uGxCw163w"/>
+        <cardinality xmi:id="_vzUlxHgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_vzUlxXgwEfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_vzUlxngwEfC21uGxCw163w" name="roleName">
+        <modelElement href="SpringBootLoginApplication.uml#_r906xHgwEfC21uGxCw163w"/>
+        <cardinality xmi:id="_vzUlx3gwEfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_vzUlyHgwEfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_vzUlyXgwEfC21uGxCw163w" name="dashboard">
+        <modelElement href="SpringBootLoginApplication.uml#_r906xXgwEfC21uGxCw163w"/>
+        <cardinality xmi:id="_vzUlyngwEfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_vzUly3gwEfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_vzUlzHgwEfC21uGxCw163w" name="email">
+        <modelElement href="SpringBootLoginApplication.uml#_r91h0HgwEfC21uGxCw163w"/>
+        <cardinality xmi:id="_vzUlzXgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_vzUlzngwEfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_vzUlz3gwEfC21uGxCw163w" name="toString">
+      <modelElement href="SpringBootLoginApplication.uml#_r92I4HgwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_vzUl0HgwEfC21uGxCw163w" name="LegacyStyledElement">
+        <modelElement href="SpringBootLoginApplication.uml#_r92v8HgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <stereotypes xmi:id="_vzUl0XgwEfC21uGxCw163w" name="Annotations">
+        <modelElement href="SpringBootLoginApplication.uml#_r92v8XgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_vzUl0ngwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_vzUl03gwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_vzUl1HgwEfC21uGxCw163w">
+        <modelElement href="SpringBootLoginApplication.uml#_r92I4XgwEfC21uGxCw163w"/>
+        <type xmi:id="_vzUl1XgwEfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_vzUl1ngwEfC21uGxCw163w" name="LoginResponse">
+      <modelElement href="SpringBootLoginApplication.uml#_r93XAHgwEfC21uGxCw163w"/>
+      <keywords xmi:id="_vzUl13gwEfC21uGxCw163w" keyword="create"/>
+      <visibility xmi:id="_vzUl2HgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_vzUl2XgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_vzUl2ngwEfC21uGxCw163w">
+        <modelElement href="SpringBootLoginApplication.uml#_r93-E3gwEfC21uGxCw163w"/>
+        <type xmi:id="_vzUl23gwEfC21uGxCw163w" name="LoginResponse">
+          <modelElement href="SpringBootLoginApplication.uml#_r9zFkHgwEfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_vzUl3HgwEfC21uGxCw163w" name="id">
+        <modelElement href="SpringBootLoginApplication.uml#_r93XAXgwEfC21uGxCw163w"/>
+        <cardinality xmi:id="_vzUl3XgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_vzUl3ngwEfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_vzUl33gwEfC21uGxCw163w" name="firstName">
+        <modelElement href="SpringBootLoginApplication.uml#_r93XAngwEfC21uGxCw163w"/>
+        <cardinality xmi:id="_vzUl4HgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_vzUl4XgwEfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_vzUl4ngwEfC21uGxCw163w" name="lastName">
+        <modelElement href="SpringBootLoginApplication.uml#_r93XA3gwEfC21uGxCw163w"/>
+        <cardinality xmi:id="_vzUl43gwEfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_vzUl5HgwEfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_vzUl5XgwEfC21uGxCw163w" name="roleName">
+        <modelElement href="SpringBootLoginApplication.uml#_r93XBHgwEfC21uGxCw163w"/>
+        <cardinality xmi:id="_vzUl5ngwEfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_vzUl53gwEfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_vzUl6HgwEfC21uGxCw163w" name="email">
+        <modelElement href="SpringBootLoginApplication.uml#_r93-EHgwEfC21uGxCw163w"/>
+        <cardinality xmi:id="_vzUl6XgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_vzUl6ngwEfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_vzUl63gwEfC21uGxCw163w" name="LoginResponse">
+      <modelElement href="SpringBootLoginApplication.uml#_r94lIHgwEfC21uGxCw163w"/>
+      <keywords xmi:id="_vzUl7HgwEfC21uGxCw163w" keyword="create"/>
+      <visibility xmi:id="_vzUl7XgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_vzUl7ngwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_vzUl73gwEfC21uGxCw163w">
+        <modelElement href="SpringBootLoginApplication.uml#_r95MM3gwEfC21uGxCw163w"/>
+        <type xmi:id="_vzUl8HgwEfC21uGxCw163w" name="LoginResponse">
+          <modelElement href="SpringBootLoginApplication.uml#_r9zFkHgwEfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_vzUl8XgwEfC21uGxCw163w" name="id">
+        <modelElement href="SpringBootLoginApplication.uml#_r94lIXgwEfC21uGxCw163w"/>
+        <cardinality xmi:id="_vzUl8ngwEfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_vzUl83gwEfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_vzUl9HgwEfC21uGxCw163w" name="firstName">
+        <modelElement href="SpringBootLoginApplication.uml#_r94lIngwEfC21uGxCw163w"/>
+        <cardinality xmi:id="_vzUl9XgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_vzUl9ngwEfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_vzUl93gwEfC21uGxCw163w" name="lastName">
+        <modelElement href="SpringBootLoginApplication.uml#_r94lI3gwEfC21uGxCw163w"/>
+        <cardinality xmi:id="_vzUl-HgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_vzUl-XgwEfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_vzUl-ngwEfC21uGxCw163w" name="roleName">
+        <modelElement href="SpringBootLoginApplication.uml#_r95MMHgwEfC21uGxCw163w"/>
+        <cardinality xmi:id="_vzUl-3gwEfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_vzUl_HgwEfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_v0LhQHgwEfC21uGxCw163w" name="LoginServiceImpl" associationsOut="_v0GBsHgwEfC21uGxCw163w _v0GowHgwEfC21uGxCw163w _v0H24ngwEfC21uGxCw163w" generalizations="_v0GowXgwEfC21uGxCw163w">
+    <modelElement href="SpringBootLoginApplication.uml#_r-DkQHgwEfC21uGxCw163w"/>
+    <visualProperties xmi:id="_v0LhQXgwEfC21uGxCw163w" position="-98.0,590.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_v0LhQngwEfC21uGxCw163w" name="LegacyStyledElement">
+      <modelElement href="SpringBootLoginApplication.uml#_r-ELUHgwEfC21uGxCw163w"/>
+    </stereotypes>
+    <stereotypes xmi:id="_v0LhQ3gwEfC21uGxCw163w" name="Annotations">
+      <modelElement href="SpringBootLoginApplication.uml#_r-IcwHgwEfC21uGxCw163w"/>
+    </stereotypes>
+    <visibility xmi:id="_v0LhRHgwEfC21uGxCw163w" label="+"/>
+    <attributes xmi:id="_v0LhRXgwEfC21uGxCw163w" name="employeeRepository">
+      <modelElement href="SpringBootLoginApplication.uml#_sHksoHgwEfC21uGxCw163w"/>
+      <visibility xmi:id="_v0LhRngwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_v0LhR3gwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_v0LhSHgwEfC21uGxCw163w" name="EmployeeRepository">
+        <modelElement href="SpringBootLoginApplication.uml#_r9mRQHgwEfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_v0LhSXgwEfC21uGxCw163w" name="patientRepository">
+      <modelElement href="SpringBootLoginApplication.uml#_sHlTsHgwEfC21uGxCw163w"/>
+      <visibility xmi:id="_v0LhSngwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_v0LhS3gwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_v0LhTHgwEfC21uGxCw163w" name="PatientRepository">
+        <modelElement href="SpringBootLoginApplication.uml#_r9j1AngwEfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_v0LhTXgwEfC21uGxCw163w" name="passwordEncoder">
+      <modelElement href="SpringBootLoginApplication.uml#_sHlTsXgwEfC21uGxCw163w"/>
+      <visibility xmi:id="_v0LhTngwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_v0LhT3gwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <type xmi:id="_v0LhUHgwEfC21uGxCw163w" name="PasswordEncoder">
+        <modelElement href="SpringBootLoginApplication.uml#_sGLlg3gwEfC21uGxCw163w"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_v0LhUXgwEfC21uGxCw163w" name="matchesPassword">
+      <modelElement href="SpringBootLoginApplication.uml#_r-FZcHgwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_v0LhUngwEfC21uGxCw163w" name="StyledElement">
+        <modelElement href="SpringBootLoginApplication.uml#_r-GAgHgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_v0LhU3gwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_v0LhVHgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_v0LhVXgwEfC21uGxCw163w">
+        <modelElement href="SpringBootLoginApplication.uml#_r-FZc3gwEfC21uGxCw163w"/>
+        <type xmi:id="_v0LhVngwEfC21uGxCw163w" name="boolean">
+          <modelElement href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_v0LhV3gwEfC21uGxCw163w" name="rawPassword">
+        <modelElement href="SpringBootLoginApplication.uml#_r-FZcXgwEfC21uGxCw163w"/>
+        <cardinality xmi:id="_v0LhWHgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_v0LhWXgwEfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_v0LhWngwEfC21uGxCw163w" name="storedPassword">
+        <modelElement href="SpringBootLoginApplication.uml#_r-FZcngwEfC21uGxCw163w"/>
+        <cardinality xmi:id="_v0LhW3gwEfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_v0LhXHgwEfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_v0LhXXgwEfC21uGxCw163w" name="isBCryptHash">
+      <modelElement href="SpringBootLoginApplication.uml#_r-GnkHgwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_v0LhXngwEfC21uGxCw163w" name="StyledElement">
+        <modelElement href="SpringBootLoginApplication.uml#_r-Gnk3gwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_v0LhX3gwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_v0LhYHgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_v0LhYXgwEfC21uGxCw163w">
+        <modelElement href="SpringBootLoginApplication.uml#_r-GnkngwEfC21uGxCw163w"/>
+        <type xmi:id="_v0LhYngwEfC21uGxCw163w" name="boolean">
+          <modelElement href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_v0LhY3gwEfC21uGxCw163w" name="hash">
+        <modelElement href="SpringBootLoginApplication.uml#_r-GnkXgwEfC21uGxCw163w"/>
+        <cardinality xmi:id="_v0LhZHgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_v0LhZXgwEfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_v0LhZngwEfC21uGxCw163w" name="normalizeRoleName">
+      <modelElement href="SpringBootLoginApplication.uml#_r-GnlHgwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_v0LhZ3gwEfC21uGxCw163w" name="StyledElement">
+        <modelElement href="SpringBootLoginApplication.uml#_r-H1sXgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_v0LhaHgwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_v0LhaXgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_v0LhangwEfC21uGxCw163w">
+        <modelElement href="SpringBootLoginApplication.uml#_r-H1sHgwEfC21uGxCw163w"/>
+        <type xmi:id="_v0Lha3gwEfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_v0LhbHgwEfC21uGxCw163w" name="roleName">
+        <modelElement href="SpringBootLoginApplication.uml#_r-GnlXgwEfC21uGxCw163w"/>
+        <cardinality xmi:id="_v0LhbXgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_v0LhbngwEfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_v0Lhb3gwEfC21uGxCw163w" name="login">
+      <modelElement href="SpringBootLoginApplication.uml#_sGlOIHgwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_v0LhcHgwEfC21uGxCw163w" name="Annotations">
+        <modelElement href="SpringBootLoginApplication.uml#_sGnDUHgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_v0LhcXgwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_v0LhcngwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_v0Lhc3gwEfC21uGxCw163w">
+        <modelElement href="SpringBootLoginApplication.uml#_sGl1MXgwEfC21uGxCw163w"/>
+        <type xmi:id="_v0LhdHgwEfC21uGxCw163w" name="LoginResponse">
+          <modelElement href="SpringBootLoginApplication.uml#_r9zFkHgwEfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_v0LhdXgwEfC21uGxCw163w" name="loginRequest">
+        <modelElement href="SpringBootLoginApplication.uml#_sGl1MHgwEfC21uGxCw163w"/>
+        <cardinality xmi:id="_v0LhdngwEfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_v0Lhd3gwEfC21uGxCw163w" name="LoginRequest">
+          <modelElement href="SpringBootLoginApplication.uml#_r9fjkHgwEfC21uGxCw163w"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_v0LheHgwEfC21uGxCw163w" name="LoginServiceImpl">
+      <modelElement href="SpringBootLoginApplication.uml#_sHFkcHgwEfC21uGxCw163w"/>
+      <keywords xmi:id="_v0LheXgwEfC21uGxCw163w" keyword="create"/>
+      <stereotypes xmi:id="_v0LhengwEfC21uGxCw163w" name="Annotations">
+        <modelElement href="SpringBootLoginApplication.uml#_sHGLgHgwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_v0Lhe3gwEfC21uGxCw163w" label="+"/>
+      <cardinality xmi:id="_v0LhfHgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_v0LhfXgwEfC21uGxCw163w">
+        <modelElement href="SpringBootLoginApplication.uml#_sHFkdngwEfC21uGxCw163w"/>
+        <type xmi:id="_v0LhfngwEfC21uGxCw163w" name="LoginServiceImpl">
+          <modelElement href="SpringBootLoginApplication.uml#_r-DkQHgwEfC21uGxCw163w"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_v0Lhf3gwEfC21uGxCw163w" name="employeeRepository">
+        <modelElement href="SpringBootLoginApplication.uml#_sHFkcXgwEfC21uGxCw163w"/>
+        <cardinality xmi:id="_v0LhgHgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_v0LhgXgwEfC21uGxCw163w" name="EmployeeRepository">
+          <modelElement href="SpringBootLoginApplication.uml#_r9mRQHgwEfC21uGxCw163w"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_v0LhgngwEfC21uGxCw163w" name="patientRepository">
+        <modelElement href="SpringBootLoginApplication.uml#_sHFkcngwEfC21uGxCw163w"/>
+        <cardinality xmi:id="_v0Lhg3gwEfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_v0LhhHgwEfC21uGxCw163w" name="PatientRepository">
+          <modelElement href="SpringBootLoginApplication.uml#_r9j1AngwEfC21uGxCw163w"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_v0LhhXgwEfC21uGxCw163w" name="passwordEncoder">
+        <modelElement href="SpringBootLoginApplication.uml#_sHFkc3gwEfC21uGxCw163w"/>
+        <cardinality xmi:id="_v0LhhngwEfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_v0Lhh3gwEfC21uGxCw163w" name="PasswordEncoder">
+          <modelElement href="SpringBootLoginApplication.uml#_sGLlg3gwEfC21uGxCw163w"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_v0LhiHgwEfC21uGxCw163w" name="upgradePasswordIfNecessary">
+      <modelElement href="SpringBootLoginApplication.uml#_sHGykHgwEfC21uGxCw163w"/>
+      <stereotypes xmi:id="_v0LhiXgwEfC21uGxCw163w" name="StyledElement">
+        <modelElement href="SpringBootLoginApplication.uml#_sHGyk3gwEfC21uGxCw163w"/>
+      </stereotypes>
+      <visibility xmi:id="_v0LhingwEfC21uGxCw163w" label="-"/>
+      <cardinality xmi:id="_v0Lhi3gwEfC21uGxCw163w" label="1" max="1" min="1"/>
+      <parameters xmi:id="_v0LhjHgwEfC21uGxCw163w" name="user">
+        <modelElement href="SpringBootLoginApplication.uml#_sHGykXgwEfC21uGxCw163w"/>
+        <cardinality xmi:id="_v0LhjXgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_v0LhjngwEfC21uGxCw163w" name="Object">
+          <modelElement href="SpringBootLoginApplication.uml#_sHBTAHgwEfC21uGxCw163w"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_v0Lhj3gwEfC21uGxCw163w" name="rawPassword">
+        <modelElement href="SpringBootLoginApplication.uml#_sHGykngwEfC21uGxCw163w"/>
+        <cardinality xmi:id="_v0LhkHgwEfC21uGxCw163w" label="1" max="1" min="1"/>
+        <type xmi:id="_v0LhkXgwEfC21uGxCw163w" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+</com.yattasolutions.uml.diagrams.classifier:ClassDiagram>

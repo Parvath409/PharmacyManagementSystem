@@ -1,0 +1,2031 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:UMLLabProfile="http:///schemas/UMLLabProfile/NS/0" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xsi:schemaLocation="http:///schemas/UMLLabProfile/NS/0 pathmap://UMLLAB_PROFILES/UMLLab.profile.uml#UMLLabProfile-Annotation_2-UMLLabProfile">
+  <uml:Model xmi:id="_mEyksHUYEfCgLPzscxyopw" name="Orders_Micro_Service_PMS">
+    <eAnnotations xmi:id="_mfrw8HUYEfCgLPzscxyopw" source="http://ns.yatta.de/umllab">
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_mfrw8XUYEfCgLPzscxyopw" source="codegen">
+        <details xmi:id="_mfrw8nUYEfCgLPzscxyopw" key="codegenDirectory" value="/Orders-Micro-Service-PMS/src/main/java"/>
+        <details xmi:id="_oRBLsHUYEfCgLPzscxyopw" key="AssociatedSourceCode" value="/Orders-Micro-Service-PMS/src/main/java/training/iqgateway/OrdersMicroServicePmsApplication.java;3356797299/1;/Orders-Micro-Service-PMS/src/main/java/training/iqgateway/controller/OrderController.java;2318121119/1;/Orders-Micro-Service-PMS/src/main/java/training/iqgateway/entities/OrderEO.java;2913375260/1;/Orders-Micro-Service-PMS/src/main/java/training/iqgateway/repositories/OrderRepository.java;1701109969/1;/Orders-Micro-Service-PMS/src/main/java/training/iqgateway/services/OrderService.java;205362594/1;/Orders-Micro-Service-PMS/src/main/java/training/iqgateway/servicesImpl/OrderServiceImpl.java;1385363979/1;/Orders-Micro-Service-PMS/src/test/java/training/iqgateway/OrderControllerTest.java;3730698085/1;/Orders-Micro-Service-PMS/src/test/java/training/iqgateway/OrdersMicroServicePmsApplicationTests.java;4181474542/1;"/>
+      </contents>
+    </eAnnotations>
+    <elementImport xmi:id="_nYUpIHUYEfCgLPzscxyopw">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+    </elementImport>
+    <elementImport xmi:id="_nYUpIXUYEfCgLPzscxyopw">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#byte"/>
+    </elementImport>
+    <elementImport xmi:id="_nYUpInUYEfCgLPzscxyopw">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#char"/>
+    </elementImport>
+    <elementImport xmi:id="_nYUpI3UYEfCgLPzscxyopw">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#double"/>
+    </elementImport>
+    <elementImport xmi:id="_nYUpJHUYEfCgLPzscxyopw">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+    </elementImport>
+    <elementImport xmi:id="_nYUpJXUYEfCgLPzscxyopw">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+    </elementImport>
+    <elementImport xmi:id="_nYVQMHUYEfCgLPzscxyopw">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#long"/>
+    </elementImport>
+    <elementImport xmi:id="_nYVQMXUYEfCgLPzscxyopw">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#short"/>
+    </elementImport>
+    <elementImport xmi:id="_nYVQMnUYEfCgLPzscxyopw">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </elementImport>
+    <packagedElement xmi:type="uml:Package" xmi:id="_nWHpsHUYEfCgLPzscxyopw" name="training">
+      <packagedElement xmi:type="uml:Package" xmi:id="_nWMiMHUYEfCgLPzscxyopw" name="iqgateway">
+        <packagedElement xmi:type="uml:Package" xmi:id="_nWVFEHUYEfCgLPzscxyopw" name="entities">
+          <packagedElement xmi:type="uml:Class" xmi:id="_nZvlcHUYEfCgLPzscxyopw" name="OrderEO">
+            <ownedAttribute xmi:id="_oDrTQHUYEfCgLPzscxyopw" name="_id" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+            <ownedAttribute xmi:id="_oDr6UnUYEfCgLPzscxyopw" name="ordered_by" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+            <ownedAttribute xmi:id="_oDtIc3UYEfCgLPzscxyopw" name="order_date" visibility="private" type="_oC4pEXUYEfCgLPzscxyopw" association="_oEjdAHUYEfCgLPzscxyopw"/>
+            <ownedAttribute xmi:id="_oDtvhXUYEfCgLPzscxyopw" name="order_items" visibility="private" type="_nZyowHUYEfCgLPzscxyopw" isOrdered="true" association="_oEkEEXUYEfCgLPzscxyopw">
+              <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_oDtvhnUYEfCgLPzscxyopw" value="*"/>
+            </ownedAttribute>
+            <ownedAttribute xmi:id="_oDuWlnUYEfCgLPzscxyopw" name="prescription" visibility="private" type="_nZ3hQHUYEfCgLPzscxyopw" association="_oElSMHUYEfCgLPzscxyopw"/>
+            <ownedAttribute xmi:id="_oDu9pHUYEfCgLPzscxyopw" name="billing_details" visibility="private" type="_nZ9n4HUYEfCgLPzscxyopw" association="_oEl5QXUYEfCgLPzscxyopw"/>
+            <ownedAttribute xmi:id="_oDvktnUYEfCgLPzscxyopw" name="order_status" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+            <ownedAttribute xmi:id="_oDwLxXUYEfCgLPzscxyopw" name="order_tracking" visibility="private" type="_naZFsHUYEfCgLPzscxyopw" association="_oEmgUXUYEfCgLPzscxyopw"/>
+            <nestedClassifier xmi:type="uml:Class" xmi:id="_nZyowHUYEfCgLPzscxyopw" name="OrderItem">
+              <eAnnotations xmi:id="_nZyowXUYEfCgLPzscxyopw" source="http://www.eclipse.org/uml2/2.0.0/UML">
+                <details xmi:id="_nZyownUYEfCgLPzscxyopw" key="static"/>
+              </eAnnotations>
+              <ownedAttribute xmi:id="_oDwy0XUYEfCgLPzscxyopw" name="medicine_id" visibility="private">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedAttribute>
+              <ownedAttribute xmi:id="_oDxZ4XUYEfCgLPzscxyopw" name="requested_quantity" visibility="private">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+              </ownedAttribute>
+              <ownedAttribute xmi:id="_oDxZ53UYEfCgLPzscxyopw" name="approved_quantity" visibility="private">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+              </ownedAttribute>
+              <ownedAttribute xmi:id="_oDyA9XUYEfCgLPzscxyopw" name="unit_price" visibility="private" type="_oC4CAHUYEfCgLPzscxyopw"/>
+              <ownedAttribute xmi:id="_oDyoBXUYEfCgLPzscxyopw" name="total_requested_price" visibility="private" type="_oC4CAHUYEfCgLPzscxyopw"/>
+              <ownedAttribute xmi:id="_oDzPFHUYEfCgLPzscxyopw" name="total_approved_price" visibility="private" type="_oC4CAHUYEfCgLPzscxyopw"/>
+            </nestedClassifier>
+            <nestedClassifier xmi:type="uml:Class" xmi:id="_nZ3hQHUYEfCgLPzscxyopw" name="Prescription">
+              <eAnnotations xmi:id="_nZ3hQXUYEfCgLPzscxyopw" source="http://www.eclipse.org/uml2/2.0.0/UML">
+                <details xmi:id="_nZ3hQnUYEfCgLPzscxyopw" key="static"/>
+              </eAnnotations>
+              <ownedAttribute xmi:id="_oDz2IXUYEfCgLPzscxyopw" name="document" visibility="private" type="_nZ4IUHUYEfCgLPzscxyopw" association="_oEnHYXUYEfCgLPzscxyopw"/>
+              <nestedClassifier xmi:type="uml:Class" xmi:id="_nZ4IUHUYEfCgLPzscxyopw" name="Document">
+                <eAnnotations xmi:id="_nZ4vYHUYEfCgLPzscxyopw" source="http://www.eclipse.org/uml2/2.0.0/UML">
+                  <details xmi:id="_nZ4vYXUYEfCgLPzscxyopw" key="static"/>
+                </eAnnotations>
+                <ownedAttribute xmi:id="_oD0dM3UYEfCgLPzscxyopw" name="name" visibility="private">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+                </ownedAttribute>
+                <ownedAttribute xmi:id="_oD1EQHUYEfCgLPzscxyopw" name="type" visibility="private">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+                </ownedAttribute>
+                <ownedAttribute xmi:id="_oD1ERnUYEfCgLPzscxyopw" name="size" visibility="private" type="_oDcCsXUYEfCgLPzscxyopw"/>
+                <ownedAttribute xmi:id="_oD1rVXUYEfCgLPzscxyopw" name="data" visibility="private">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+                </ownedAttribute>
+              </nestedClassifier>
+            </nestedClassifier>
+            <nestedClassifier xmi:type="uml:Class" xmi:id="_nZ9n4HUYEfCgLPzscxyopw" name="BillingDetails">
+              <eAnnotations xmi:id="_nZ-O8HUYEfCgLPzscxyopw" source="http://www.eclipse.org/uml2/2.0.0/UML">
+                <details xmi:id="_nZ-O8XUYEfCgLPzscxyopw" key="static"/>
+              </eAnnotations>
+              <ownedAttribute xmi:id="_oD2SZXUYEfCgLPzscxyopw" name="subtotal_requested" visibility="private" type="_oC4CAHUYEfCgLPzscxyopw"/>
+              <ownedAttribute xmi:id="_oD25dXUYEfCgLPzscxyopw" name="subtotal_approved" visibility="private" type="_oC4CAHUYEfCgLPzscxyopw"/>
+              <ownedAttribute xmi:id="_oD3ghXUYEfCgLPzscxyopw" name="applied_offers" visibility="private" type="_naAEIHUYEfCgLPzscxyopw" isOrdered="true" association="_oEnucXUYEfCgLPzscxyopw">
+                <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_oD3ghnUYEfCgLPzscxyopw" value="*"/>
+              </ownedAttribute>
+              <ownedAttribute xmi:id="_oD4HlHUYEfCgLPzscxyopw" name="total_amount_approved" visibility="private" type="_oC4CAHUYEfCgLPzscxyopw"/>
+              <ownedAttribute xmi:id="_oD4upHUYEfCgLPzscxyopw" name="gst_calculation" visibility="private" type="_naDugHUYEfCgLPzscxyopw" association="_oEo8kHUYEfCgLPzscxyopw"/>
+              <ownedAttribute xmi:id="_oD5VtXUYEfCgLPzscxyopw" name="final_total" visibility="private" type="_naHY4HUYEfCgLPzscxyopw" association="_oEpjoHUYEfCgLPzscxyopw"/>
+              <ownedAttribute xmi:id="_oD58xnUYEfCgLPzscxyopw" name="approval_status" visibility="private">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedAttribute>
+              <ownedAttribute xmi:id="_oD6j1HUYEfCgLPzscxyopw" name="payment_status" visibility="private">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedAttribute>
+              <ownedAttribute xmi:id="_oD7K4nUYEfCgLPzscxyopw" name="doc" visibility="private" type="_naLDQHUYEfCgLPzscxyopw" association="_oEqKsHUYEfCgLPzscxyopw"/>
+              <nestedClassifier xmi:type="uml:Class" xmi:id="_naAEIHUYEfCgLPzscxyopw" name="AppliedOffer">
+                <eAnnotations xmi:id="_naAEIXUYEfCgLPzscxyopw" source="http://www.eclipse.org/uml2/2.0.0/UML">
+                  <details xmi:id="_naAEInUYEfCgLPzscxyopw" key="static"/>
+                </eAnnotations>
+                <ownedAttribute xmi:id="_oD7K43UYEfCgLPzscxyopw" name="offer_id" visibility="private">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+                </ownedAttribute>
+                <ownedAttribute xmi:id="_oD7x9XUYEfCgLPzscxyopw" name="discount_amount" visibility="private" type="_oC4CAHUYEfCgLPzscxyopw"/>
+                <ownedAttribute xmi:id="_oD8ZBHUYEfCgLPzscxyopw" name="discount_type" visibility="private">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+                </ownedAttribute>
+                <ownedAttribute xmi:id="_oD9AEnUYEfCgLPzscxyopw" name="discount_percentage" visibility="private" type="_oC4CAHUYEfCgLPzscxyopw"/>
+              </nestedClassifier>
+              <nestedClassifier xmi:type="uml:Class" xmi:id="_naDugHUYEfCgLPzscxyopw" name="GstCalculation">
+                <eAnnotations xmi:id="_naDugXUYEfCgLPzscxyopw" source="http://www.eclipse.org/uml2/2.0.0/UML">
+                  <details xmi:id="_naDugnUYEfCgLPzscxyopw" key="static"/>
+                </eAnnotations>
+                <ownedAttribute xmi:id="_oD9nI3UYEfCgLPzscxyopw" name="gst_rate" visibility="private" type="_oC4CAHUYEfCgLPzscxyopw"/>
+                <ownedAttribute xmi:id="_oD-OOXUYEfCgLPzscxyopw" name="gst_type" visibility="private">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+                </ownedAttribute>
+                <ownedAttribute xmi:id="_oD-1RXUYEfCgLPzscxyopw" name="cgst_amount" visibility="private" type="_oC4CAHUYEfCgLPzscxyopw"/>
+                <ownedAttribute xmi:id="_oD_cU3UYEfCgLPzscxyopw" name="sgst_amount" visibility="private" type="_oC4CAHUYEfCgLPzscxyopw"/>
+                <ownedAttribute xmi:id="_oD_cWXUYEfCgLPzscxyopw" name="total_gst_amount" visibility="private" type="_oC4CAHUYEfCgLPzscxyopw"/>
+              </nestedClassifier>
+              <nestedClassifier xmi:type="uml:Class" xmi:id="_naHY4HUYEfCgLPzscxyopw" name="FinalTotal">
+                <eAnnotations xmi:id="_naHY4XUYEfCgLPzscxyopw" source="http://www.eclipse.org/uml2/2.0.0/UML">
+                  <details xmi:id="_naHY4nUYEfCgLPzscxyopw" key="static"/>
+                </eAnnotations>
+                <ownedAttribute xmi:id="_oEADZXUYEfCgLPzscxyopw" name="subtotal_after_discount" visibility="private" type="_oC4CAHUYEfCgLPzscxyopw"/>
+                <ownedAttribute xmi:id="_oEAqdXUYEfCgLPzscxyopw" name="gst_total" visibility="private" type="_oC4CAHUYEfCgLPzscxyopw"/>
+                <ownedAttribute xmi:id="_oEBRhXUYEfCgLPzscxyopw" name="grand_total" visibility="private" type="_oC4CAHUYEfCgLPzscxyopw"/>
+              </nestedClassifier>
+              <nestedClassifier xmi:type="uml:Class" xmi:id="_naLDQHUYEfCgLPzscxyopw" name="Document">
+                <eAnnotations xmi:id="_naLDQXUYEfCgLPzscxyopw" source="http://www.eclipse.org/uml2/2.0.0/UML">
+                  <details xmi:id="_naLDQnUYEfCgLPzscxyopw" key="static"/>
+                </eAnnotations>
+                <ownedAttribute xmi:id="_oEB4lXUYEfCgLPzscxyopw" name="name" visibility="private">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+                </ownedAttribute>
+                <ownedAttribute xmi:id="_oECfpXUYEfCgLPzscxyopw" name="type" visibility="private">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+                </ownedAttribute>
+                <ownedAttribute xmi:id="_oEDtwHUYEfCgLPzscxyopw" name="size" visibility="private" type="_oDcCsXUYEfCgLPzscxyopw"/>
+                <ownedAttribute xmi:id="_oEDtxnUYEfCgLPzscxyopw" name="data" visibility="private">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+                </ownedAttribute>
+              </nestedClassifier>
+            </nestedClassifier>
+            <nestedClassifier xmi:type="uml:Class" xmi:id="_naZFsHUYEfCgLPzscxyopw" name="OrderTracking">
+              <eAnnotations xmi:id="_naZFsXUYEfCgLPzscxyopw" source="http://www.eclipse.org/uml2/2.0.0/UML">
+                <details xmi:id="_naZFsnUYEfCgLPzscxyopw" key="static"/>
+              </eAnnotations>
+              <ownedAttribute xmi:id="_oEFi8HUYEfCgLPzscxyopw" name="stage_history" visibility="private" type="_naZswHUYEfCgLPzscxyopw" isOrdered="true" association="_oEqxwXUYEfCgLPzscxyopw">
+                <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_oEFi8XUYEfCgLPzscxyopw" value="*"/>
+              </ownedAttribute>
+              <nestedClassifier xmi:type="uml:Class" xmi:id="_naZswHUYEfCgLPzscxyopw" name="StageHistory">
+                <eAnnotations xmi:id="_naaT0HUYEfCgLPzscxyopw" source="http://www.eclipse.org/uml2/2.0.0/UML">
+                  <details xmi:id="_naaT0XUYEfCgLPzscxyopw" key="static"/>
+                </eAnnotations>
+                <ownedAttribute xmi:id="_oEGKBnUYEfCgLPzscxyopw" name="stage" visibility="private">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+                </ownedAttribute>
+                <ownedAttribute xmi:id="_oEGxFXUYEfCgLPzscxyopw" name="timestamp" visibility="private" type="_oC4pEXUYEfCgLPzscxyopw" association="_oEqxxHUYEfCgLPzscxyopw"/>
+              </nestedClassifier>
+            </nestedClassifier>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_oEjdAHUYEfCgLPzscxyopw" name="" memberEnd="_oEjdAXUYEfCgLPzscxyopw _oDtIc3UYEfCgLPzscxyopw">
+            <ownedEnd xmi:id="_oEjdAXUYEfCgLPzscxyopw" name="" type="_nZvlcHUYEfCgLPzscxyopw" association="_oEjdAHUYEfCgLPzscxyopw"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_oEkEEXUYEfCgLPzscxyopw" name="" memberEnd="_oEkEEnUYEfCgLPzscxyopw _oDtvhXUYEfCgLPzscxyopw">
+            <ownedEnd xmi:id="_oEkEEnUYEfCgLPzscxyopw" name="" type="_nZvlcHUYEfCgLPzscxyopw" association="_oEkEEXUYEfCgLPzscxyopw"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_oElSMHUYEfCgLPzscxyopw" name="" memberEnd="_oElSMXUYEfCgLPzscxyopw _oDuWlnUYEfCgLPzscxyopw">
+            <ownedEnd xmi:id="_oElSMXUYEfCgLPzscxyopw" name="" type="_nZvlcHUYEfCgLPzscxyopw" association="_oElSMHUYEfCgLPzscxyopw"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_oEl5QXUYEfCgLPzscxyopw" name="" memberEnd="_oEl5QnUYEfCgLPzscxyopw _oDu9pHUYEfCgLPzscxyopw">
+            <ownedEnd xmi:id="_oEl5QnUYEfCgLPzscxyopw" name="" type="_nZvlcHUYEfCgLPzscxyopw" association="_oEl5QXUYEfCgLPzscxyopw"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_oEmgUXUYEfCgLPzscxyopw" name="" memberEnd="_oEmgUnUYEfCgLPzscxyopw _oDwLxXUYEfCgLPzscxyopw">
+            <ownedEnd xmi:id="_oEmgUnUYEfCgLPzscxyopw" name="" type="_nZvlcHUYEfCgLPzscxyopw" association="_oEmgUXUYEfCgLPzscxyopw"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_oEnHYXUYEfCgLPzscxyopw" name="" memberEnd="_oEnHYnUYEfCgLPzscxyopw _oDz2IXUYEfCgLPzscxyopw">
+            <ownedEnd xmi:id="_oEnHYnUYEfCgLPzscxyopw" name="" type="_nZ3hQHUYEfCgLPzscxyopw" association="_oEnHYXUYEfCgLPzscxyopw"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_oEnucXUYEfCgLPzscxyopw" name="" memberEnd="_oEnucnUYEfCgLPzscxyopw _oD3ghXUYEfCgLPzscxyopw">
+            <ownedEnd xmi:id="_oEnucnUYEfCgLPzscxyopw" name="" type="_nZ9n4HUYEfCgLPzscxyopw" association="_oEnucXUYEfCgLPzscxyopw"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_oEo8kHUYEfCgLPzscxyopw" name="" memberEnd="_oEo8kXUYEfCgLPzscxyopw _oD4upHUYEfCgLPzscxyopw">
+            <ownedEnd xmi:id="_oEo8kXUYEfCgLPzscxyopw" name="" type="_nZ9n4HUYEfCgLPzscxyopw" association="_oEo8kHUYEfCgLPzscxyopw"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_oEpjoHUYEfCgLPzscxyopw" name="" memberEnd="_oEpjoXUYEfCgLPzscxyopw _oD5VtXUYEfCgLPzscxyopw">
+            <ownedEnd xmi:id="_oEpjoXUYEfCgLPzscxyopw" name="" type="_nZ9n4HUYEfCgLPzscxyopw" association="_oEpjoHUYEfCgLPzscxyopw"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_oEqKsHUYEfCgLPzscxyopw" name="" memberEnd="_oEqKsXUYEfCgLPzscxyopw _oD7K4nUYEfCgLPzscxyopw">
+            <ownedEnd xmi:id="_oEqKsXUYEfCgLPzscxyopw" name="" type="_nZ9n4HUYEfCgLPzscxyopw" association="_oEqKsHUYEfCgLPzscxyopw"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_oEqxwXUYEfCgLPzscxyopw" name="" memberEnd="_oEqxwnUYEfCgLPzscxyopw _oEFi8HUYEfCgLPzscxyopw">
+            <ownedEnd xmi:id="_oEqxwnUYEfCgLPzscxyopw" name="" type="_naZFsHUYEfCgLPzscxyopw" association="_oEqxwXUYEfCgLPzscxyopw"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_oEqxxHUYEfCgLPzscxyopw" name="" memberEnd="_oEqxxXUYEfCgLPzscxyopw _oEGxFXUYEfCgLPzscxyopw">
+            <ownedEnd xmi:id="_oEqxxXUYEfCgLPzscxyopw" name="" type="_naZswHUYEfCgLPzscxyopw" association="_oEqxxHUYEfCgLPzscxyopw"/>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_nWVFEXUYEfCgLPzscxyopw" name="services">
+          <packagedElement xmi:type="uml:Interface" xmi:id="_nbB-4HUYEfCgLPzscxyopw" name="OrderService">
+            <ownedAttribute xmi:id="_nbDNAHUYEfCgLPzscxyopw" name="allOrders" visibility="package" type="_nZvlcHUYEfCgLPzscxyopw" isOrdered="true" association="_oEZE8HUYEfCgLPzscxyopw">
+              <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_nbD0EHUYEfCgLPzscxyopw" value="*"/>
+            </ownedAttribute>
+            <ownedOperation xmi:id="_nbEbIHUYEfCgLPzscxyopw" name="getOrderById">
+              <ownedParameter xmi:id="_nbEbIXUYEfCgLPzscxyopw" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_oDGrg3UYEfCgLPzscxyopw" type="_nZvlcHUYEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_nbFCMHUYEfCgLPzscxyopw" name="deleteOrder">
+              <ownedParameter xmi:id="_nbFCMXUYEfCgLPzscxyopw" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+            </ownedOperation>
+            <ownedOperation xmi:id="_nbFpQHUYEfCgLPzscxyopw" name="getOrdersByUserId">
+              <ownedParameter xmi:id="_nbFpQXUYEfCgLPzscxyopw" name="userId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_nbFpQnUYEfCgLPzscxyopw" type="_nZvlcHUYEfCgLPzscxyopw" isOrdered="true" direction="return">
+                <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_nbFpQ3UYEfCgLPzscxyopw" value="*"/>
+              </ownedParameter>
+            </ownedOperation>
+            <ownedOperation xmi:id="_nbGQUHUYEfCgLPzscxyopw" name="getOrdersByStatus">
+              <ownedParameter xmi:id="_nbGQUXUYEfCgLPzscxyopw" name="orderStatus">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_nbGQUnUYEfCgLPzscxyopw" type="_nZvlcHUYEfCgLPzscxyopw" isOrdered="true" direction="return">
+                <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_nbGQU3UYEfCgLPzscxyopw" value="*"/>
+              </ownedParameter>
+            </ownedOperation>
+            <ownedOperation xmi:id="_nbG3YHUYEfCgLPzscxyopw" name="getOrdersByPaymentStatus">
+              <ownedParameter xmi:id="_nbG3YXUYEfCgLPzscxyopw" name="paymentStatus">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_nbHecHUYEfCgLPzscxyopw" type="_nZvlcHUYEfCgLPzscxyopw" isOrdered="true" direction="return">
+                <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_nbHecXUYEfCgLPzscxyopw" value="*"/>
+              </ownedParameter>
+            </ownedOperation>
+            <ownedOperation xmi:id="_nbHecnUYEfCgLPzscxyopw" name="getOrdersByApprovalStatus">
+              <ownedParameter xmi:id="_nbIFgHUYEfCgLPzscxyopw" name="approvalStatus">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_nbIFgXUYEfCgLPzscxyopw" type="_nZvlcHUYEfCgLPzscxyopw" isOrdered="true" direction="return">
+                <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_nbIFgnUYEfCgLPzscxyopw" value="*"/>
+              </ownedParameter>
+            </ownedOperation>
+            <ownedOperation xmi:id="_nbIFg3UYEfCgLPzscxyopw" name="countOrdersByUserId">
+              <ownedParameter xmi:id="_nbJToHUYEfCgLPzscxyopw" name="userId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_nbJToXUYEfCgLPzscxyopw" direction="return">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#long"/>
+              </ownedParameter>
+            </ownedOperation>
+            <ownedOperation xmi:id="_oDGrgHUYEfCgLPzscxyopw" name="createOrder">
+              <ownedParameter xmi:id="_oDGrgXUYEfCgLPzscxyopw" name="order" type="_nZvlcHUYEfCgLPzscxyopw"/>
+              <ownedParameter xmi:id="_oDGrgnUYEfCgLPzscxyopw" type="_nZvlcHUYEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_oDHSkHUYEfCgLPzscxyopw" name="updateOrder">
+              <ownedParameter xmi:id="_oDHSkXUYEfCgLPzscxyopw" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_oDHSknUYEfCgLPzscxyopw" name="order" type="_nZvlcHUYEfCgLPzscxyopw"/>
+              <ownedParameter xmi:id="_oDHSk3UYEfCgLPzscxyopw" type="_nZvlcHUYEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_oEZE8HUYEfCgLPzscxyopw" name="" memberEnd="_nbDNAHUYEfCgLPzscxyopw _oEZE8XUYEfCgLPzscxyopw">
+            <ownedEnd xmi:id="_oEZE8XUYEfCgLPzscxyopw" name="" type="_nbB-4HUYEfCgLPzscxyopw" association="_oEZE8HUYEfCgLPzscxyopw"/>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_nWrqYHUYEfCgLPzscxyopw" name="controller">
+          <packagedElement xmi:type="uml:Class" xmi:id="_nZPPIXUYEfCgLPzscxyopw" name="OrderController">
+            <ownedAttribute xmi:id="_oDpeEHUYEfCgLPzscxyopw" name="orderService" visibility="private" type="_nbB-4HUYEfCgLPzscxyopw" association="_oEiO4HUYEfCgLPzscxyopw"/>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_oEOF0HUYEfCgLPzscxyopw" name="getAllOrders" specification="_nZREUHUYEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_oEOF0XUYEfCgLPzscxyopw" type="_oCtp8XUYEfCgLPzscxyopw" direction="return"/>
+              <language>java</language>
+              <body>List&lt;OrderEO> orders = orderService.getAllOrders();&#xD;
+     return ResponseEntity.ok(orders);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_oEOF0nUYEfCgLPzscxyopw" name="getOrderById" specification="_nZTgkHUYEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_oEOF03UYEfCgLPzscxyopw" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_oEOF1HUYEfCgLPzscxyopw" type="_oCtp8XUYEfCgLPzscxyopw" direction="return"/>
+              <language>java</language>
+              <body>OrderEO order = orderService.getOrderById(id);&#xD;
+     return ResponseEntity.ok(order);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_oEOs4HUYEfCgLPzscxyopw" name="getOrdersByUserId" specification="_nZXyAHUYEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_oEOs4XUYEfCgLPzscxyopw" name="userId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_oEOs4nUYEfCgLPzscxyopw" type="_oCtp8XUYEfCgLPzscxyopw" direction="return"/>
+              <language>java</language>
+              <body>List&lt;OrderEO> orders = orderService.getOrdersByUserId(userId);&#xD;
+     return ResponseEntity.ok(orders);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_oEOs43UYEfCgLPzscxyopw" name="getOrdersByStatus" specification="_nZa1UHUYEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_oEOs5HUYEfCgLPzscxyopw" name="status">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_oEOs5XUYEfCgLPzscxyopw" type="_oCtp8XUYEfCgLPzscxyopw" direction="return"/>
+              <language>java</language>
+              <body>List&lt;OrderEO> orders = orderService.getOrdersByStatus(status);&#xD;
+     return ResponseEntity.ok(orders);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_oEOs5nUYEfCgLPzscxyopw" name="getOrdersByPaymentStatus" specification="_nZefsHUYEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_oEOs53UYEfCgLPzscxyopw" name="paymentStatus">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_oEOs6HUYEfCgLPzscxyopw" type="_oCtp8XUYEfCgLPzscxyopw" direction="return"/>
+              <language>java</language>
+              <body>List&lt;OrderEO> orders = orderService.getOrdersByPaymentStatus(paymentStatus);&#xD;
+     return ResponseEntity.ok(orders);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_oEOs6XUYEfCgLPzscxyopw" name="getOrdersByApprovalStatus" specification="_nZiKEHUYEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_oEOs6nUYEfCgLPzscxyopw" name="approvalStatus">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_oEOs63UYEfCgLPzscxyopw" type="_oCtp8XUYEfCgLPzscxyopw" direction="return"/>
+              <language>java</language>
+              <body>List&lt;OrderEO> orders = orderService.getOrdersByApprovalStatus(approvalStatus);&#xD;
+     return ResponseEntity.ok(orders);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_oEOs7HUYEfCgLPzscxyopw" name="createOrder" specification="_oCwGMHUYEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_oEOs7XUYEfCgLPzscxyopw" name="order" type="_nZvlcHUYEfCgLPzscxyopw"/>
+              <ownedParameter xmi:id="_oEOs7nUYEfCgLPzscxyopw" type="_oCtp8XUYEfCgLPzscxyopw" direction="return"/>
+              <language>java</language>
+              <body>System.err.println(order);&#xD;
+     OrderEO createdOrder = orderService.createOrder(order);&#xD;
+     if (createdOrder == null) {&#xD;
+         return ResponseEntity.status(HttpStatus.SC_BAD_REQUEST).build();&#xD;
+     }&#xD;
+     return ResponseEntity.ok(createdOrder);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_oEPT8HUYEfCgLPzscxyopw" name="updateOrder" specification="_oCx7YnUYEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_oEPT8XUYEfCgLPzscxyopw" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_oEPT8nUYEfCgLPzscxyopw" name="order" type="_nZvlcHUYEfCgLPzscxyopw"/>
+              <ownedParameter xmi:id="_oEPT83UYEfCgLPzscxyopw" type="_oCtp8XUYEfCgLPzscxyopw" direction="return"/>
+              <language>java</language>
+              <body>OrderEO updatedOrder = orderService.updateOrder(id, order);&#xD;
+     return ResponseEntity.ok(updatedOrder);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_oEPT9HUYEfCgLPzscxyopw" name="countOrdersByUserId" specification="_nZl0cHUYEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_oEPT9XUYEfCgLPzscxyopw" name="userId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_oEPT9nUYEfCgLPzscxyopw" type="_oCtp8XUYEfCgLPzscxyopw" direction="return"/>
+              <language>java</language>
+              <body>Long count = orderService.countOrdersByUserId(userId);&#xD;
+     return ResponseEntity.ok(count);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedOperation xmi:id="_nZREUHUYEfCgLPzscxyopw" name="getAllOrders" method="_oEOF0HUYEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_oDY_YHUYEfCgLPzscxyopw" type="_oCtp8XUYEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_nZTgkHUYEfCgLPzscxyopw" name="getOrderById" method="_oEOF0nUYEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_nZUHoHUYEfCgLPzscxyopw" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_oDZmcHUYEfCgLPzscxyopw" type="_oCtp8XUYEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_nZXyAHUYEfCgLPzscxyopw" name="getOrdersByUserId" method="_oEOs4HUYEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_nZXyAXUYEfCgLPzscxyopw" name="userId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_oDZmcXUYEfCgLPzscxyopw" type="_oCtp8XUYEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_nZa1UHUYEfCgLPzscxyopw" name="getOrdersByStatus" method="_oEOs43UYEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_nZa1UXUYEfCgLPzscxyopw" name="status">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_oDZmcnUYEfCgLPzscxyopw" type="_oCtp8XUYEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_nZefsHUYEfCgLPzscxyopw" name="getOrdersByPaymentStatus" method="_oEOs5nUYEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_nZfGwHUYEfCgLPzscxyopw" name="paymentStatus">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_oDZmc3UYEfCgLPzscxyopw" type="_oCtp8XUYEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_nZiKEHUYEfCgLPzscxyopw" name="getOrdersByApprovalStatus" method="_oEOs6XUYEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_nZiKEXUYEfCgLPzscxyopw" name="approvalStatus">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_oDaNgHUYEfCgLPzscxyopw" type="_oCtp8XUYEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_nZl0cHUYEfCgLPzscxyopw" name="countOrdersByUserId" method="_oEPT9HUYEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_nZl0cXUYEfCgLPzscxyopw" name="userId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_oDaNg3UYEfCgLPzscxyopw" type="_oCtp8XUYEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_oCwGMHUYEfCgLPzscxyopw" name="createOrder" method="_oEOs7HUYEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_oCwGMXUYEfCgLPzscxyopw" name="order" type="_nZvlcHUYEfCgLPzscxyopw"/>
+              <ownedParameter xmi:id="_oDaNgXUYEfCgLPzscxyopw" type="_oCtp8XUYEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_oCx7YnUYEfCgLPzscxyopw" name="updateOrder" method="_oEPT8HUYEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_oCx7Y3UYEfCgLPzscxyopw" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_oCx7ZHUYEfCgLPzscxyopw" name="order" type="_nZvlcHUYEfCgLPzscxyopw"/>
+              <ownedParameter xmi:id="_oDaNgnUYEfCgLPzscxyopw" type="_oCtp8XUYEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_oEiO4HUYEfCgLPzscxyopw" name="" memberEnd="_oEiO4XUYEfCgLPzscxyopw _oDpeEHUYEfCgLPzscxyopw">
+            <ownedEnd xmi:id="_oEiO4XUYEfCgLPzscxyopw" name="" type="_nZPPIXUYEfCgLPzscxyopw" association="_oEiO4HUYEfCgLPzscxyopw"/>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_nX_5AHUYEfCgLPzscxyopw" name="repositories">
+          <packagedElement xmi:type="uml:Interface" xmi:id="_nazVYHUYEfCgLPzscxyopw" name="OrderRepository">
+            <generalization xmi:id="_oDj-gHUYEfCgLPzscxyopw" general="_oDE2UXUYEfCgLPzscxyopw"/>
+            <ownedOperation xmi:id="_na1xoHUYEfCgLPzscxyopw" name="findByOrderedBy">
+              <ownedParameter xmi:id="_na1xoXUYEfCgLPzscxyopw" name="userId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_na2YsHUYEfCgLPzscxyopw" type="_nZvlcHUYEfCgLPzscxyopw" isOrdered="true" direction="return">
+                <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_na2YsXUYEfCgLPzscxyopw" value="*"/>
+              </ownedParameter>
+            </ownedOperation>
+            <ownedOperation xmi:id="_na4N4HUYEfCgLPzscxyopw" name="findByOrderStatus">
+              <ownedParameter xmi:id="_na4N4XUYEfCgLPzscxyopw" name="orderStatus">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_na4N4nUYEfCgLPzscxyopw" type="_nZvlcHUYEfCgLPzscxyopw" isOrdered="true" direction="return">
+                <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_na408HUYEfCgLPzscxyopw" value="*"/>
+              </ownedParameter>
+            </ownedOperation>
+            <ownedOperation xmi:id="_na6DEHUYEfCgLPzscxyopw" name="findByPaymentStatus">
+              <ownedParameter xmi:id="_na6DEXUYEfCgLPzscxyopw" name="paymentStatus">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_na6qIHUYEfCgLPzscxyopw" type="_nZvlcHUYEfCgLPzscxyopw" isOrdered="true" direction="return">
+                <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_na6qIXUYEfCgLPzscxyopw" value="*"/>
+              </ownedParameter>
+            </ownedOperation>
+            <ownedOperation xmi:id="_na74QnUYEfCgLPzscxyopw" name="findByApprovalStatus">
+              <ownedParameter xmi:id="_na8fUHUYEfCgLPzscxyopw" name="approvalStatus">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_na8fUXUYEfCgLPzscxyopw" type="_nZvlcHUYEfCgLPzscxyopw" isOrdered="true" direction="return">
+                <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_na8fUnUYEfCgLPzscxyopw" value="*"/>
+              </ownedParameter>
+            </ownedOperation>
+            <ownedOperation xmi:id="_na9tcnUYEfCgLPzscxyopw" name="countByOrderedBy">
+              <ownedParameter xmi:id="_na9tc3UYEfCgLPzscxyopw" name="userId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_na-UgHUYEfCgLPzscxyopw" direction="return">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#long"/>
+              </ownedParameter>
+            </ownedOperation>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_nYMtUHUYEfCgLPzscxyopw" name="servicesImpl">
+          <packagedElement xmi:type="uml:Class" xmi:id="_nbLI0HUYEfCgLPzscxyopw" name="OrderServiceImpl">
+            <ownedAttribute xmi:id="_oEJ0YHUYEfCgLPzscxyopw" name="orderRepository" visibility="private" type="_nazVYHUYEfCgLPzscxyopw" association="_oEr_4HUYEfCgLPzscxyopw"/>
+            <interfaceRealization xmi:id="_oDIgsHUYEfCgLPzscxyopw" client="_nbLI0HUYEfCgLPzscxyopw" supplier="_nbB-4HUYEfCgLPzscxyopw" contract="_nbB-4HUYEfCgLPzscxyopw"/>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_oEP7AHUYEfCgLPzscxyopw" name="createOrder" specification="_oDJHwHUYEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_oEP7AXUYEfCgLPzscxyopw" name="order" type="_nZvlcHUYEfCgLPzscxyopw"/>
+              <ownedParameter xmi:id="_oEP7AnUYEfCgLPzscxyopw" type="_nZvlcHUYEfCgLPzscxyopw" direction="return"/>
+              <language>java</language>
+              <body>if (order.getOrder_date() == null) {&#xD;
+         order.setOrder_date(Instant.now());&#xD;
+     }&#xD;
+&#xD;
+     // Set initial order status if not provided&#xD;
+     if (order.getOrder_status() == null) {&#xD;
+         order.setOrder_status(&quot;Processing&quot;);&#xD;
+     }&#xD;
+&#xD;
+     return orderRepository.save(order);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_oEQiEHUYEfCgLPzscxyopw" name="getAllOrders" specification="_nbM-AHUYEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_oEQiEXUYEfCgLPzscxyopw" type="_nZvlcHUYEfCgLPzscxyopw" isOrdered="true" direction="return">
+                <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_oEQiEnUYEfCgLPzscxyopw" value="*"/>
+              </ownedParameter>
+              <language>java</language>
+              <body>return orderRepository.findAll();&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_oEQiE3UYEfCgLPzscxyopw" name="getOrderById" specification="_nbOMIXUYEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_oEQiFHUYEfCgLPzscxyopw" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_oEQiFXUYEfCgLPzscxyopw" type="_nZvlcHUYEfCgLPzscxyopw" direction="return"/>
+              <language>java</language>
+              <body>return orderRepository.findById(id)&#xD;
+         .orElseThrow(() -> new RuntimeException(&quot;Order not found with id: &quot; + id));&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_oEQiFnUYEfCgLPzscxyopw" name="updateOrder" specification="_oDJu0HUYEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_oEQiF3UYEfCgLPzscxyopw" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_oEQiGHUYEfCgLPzscxyopw" name="updatedOrder" type="_nZvlcHUYEfCgLPzscxyopw"/>
+              <ownedParameter xmi:id="_oEQiGXUYEfCgLPzscxyopw" type="_nZvlcHUYEfCgLPzscxyopw" direction="return"/>
+              <language>java</language>
+              <body>OrderEO existingOrder = getOrderById(id);&#xD;
+&#xD;
+     // Update relevant fields&#xD;
+     existingOrder.setOrder_items(updatedOrder.getOrder_items());&#xD;
+     existingOrder.setBilling_details(updatedOrder.getBilling_details());&#xD;
+     existingOrder.setOrder_status(updatedOrder.getOrder_status());&#xD;
+&#xD;
+     return orderRepository.save(existingOrder);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_oEQiGnUYEfCgLPzscxyopw" name="deleteOrder" specification="_nbQBUHUYEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_oEQiG3UYEfCgLPzscxyopw" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <language>java</language>
+              <body>if (!orderRepository.existsById(id)) {&#xD;
+         throw new RuntimeException(&quot;Order not found with id: &quot; + id);&#xD;
+     }&#xD;
+     orderRepository.deleteById(id);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_oERJIHUYEfCgLPzscxyopw" name="getOrdersByUserId" specification="_nbR2gHUYEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_oERJIXUYEfCgLPzscxyopw" name="userId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_oERJInUYEfCgLPzscxyopw" type="_nZvlcHUYEfCgLPzscxyopw" isOrdered="true" direction="return">
+                <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_oERJI3UYEfCgLPzscxyopw" value="*"/>
+              </ownedParameter>
+              <language>java</language>
+              <body>return orderRepository.findByOrderedBy(userId);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_oERJJHUYEfCgLPzscxyopw" name="getOrdersByStatus" specification="_nbTEoXUYEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_oERJJXUYEfCgLPzscxyopw" name="orderStatus">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_oERJJnUYEfCgLPzscxyopw" type="_nZvlcHUYEfCgLPzscxyopw" isOrdered="true" direction="return">
+                <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_oERJJ3UYEfCgLPzscxyopw" value="*"/>
+              </ownedParameter>
+              <language>java</language>
+              <body>return orderRepository.findByOrderStatus(orderStatus);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_oERJKHUYEfCgLPzscxyopw" name="getOrdersByPaymentStatus" specification="_nbUSwHUYEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_oERJKXUYEfCgLPzscxyopw" name="paymentStatus">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_oERJKnUYEfCgLPzscxyopw" type="_nZvlcHUYEfCgLPzscxyopw" isOrdered="true" direction="return">
+                <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_oERJK3UYEfCgLPzscxyopw" value="*"/>
+              </ownedParameter>
+              <language>java</language>
+              <body>return orderRepository.findByPaymentStatus(paymentStatus);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_oERJLHUYEfCgLPzscxyopw" name="getOrdersByApprovalStatus" specification="_nbWH8HUYEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_oERJLXUYEfCgLPzscxyopw" name="approvalStatus">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_oERJLnUYEfCgLPzscxyopw" type="_nZvlcHUYEfCgLPzscxyopw" isOrdered="true" direction="return">
+                <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_oERJL3UYEfCgLPzscxyopw" value="*"/>
+              </ownedParameter>
+              <language>java</language>
+              <body>return orderRepository.findByApprovalStatus(approvalStatus);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_oERwMHUYEfCgLPzscxyopw" name="countOrdersByUserId" specification="_nbX9IHUYEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_oERwMXUYEfCgLPzscxyopw" name="userId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_oERwMnUYEfCgLPzscxyopw" direction="return">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#long"/>
+              </ownedParameter>
+              <language>java</language>
+              <body>return orderRepository.countByOrderedBy(userId);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedOperation xmi:id="_nbM-AHUYEfCgLPzscxyopw" name="getAllOrders" method="_oEQiEHUYEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_nbM-AXUYEfCgLPzscxyopw" type="_nZvlcHUYEfCgLPzscxyopw" isOrdered="true" direction="return">
+                <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_nbNlEHUYEfCgLPzscxyopw" value="*"/>
+              </ownedParameter>
+            </ownedOperation>
+            <ownedOperation xmi:id="_nbOMIXUYEfCgLPzscxyopw" name="getOrderById" method="_oEQiE3UYEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_nbOMInUYEfCgLPzscxyopw" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_oDJHxXUYEfCgLPzscxyopw" type="_nZvlcHUYEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_nbQBUHUYEfCgLPzscxyopw" name="deleteOrder" method="_oEQiGnUYEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_nbQBUXUYEfCgLPzscxyopw" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+            </ownedOperation>
+            <ownedOperation xmi:id="_nbR2gHUYEfCgLPzscxyopw" name="getOrdersByUserId" method="_oERJIHUYEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_nbR2gXUYEfCgLPzscxyopw" name="userId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_nbR2gnUYEfCgLPzscxyopw" type="_nZvlcHUYEfCgLPzscxyopw" isOrdered="true" direction="return">
+                <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_nbR2g3UYEfCgLPzscxyopw" value="*"/>
+              </ownedParameter>
+            </ownedOperation>
+            <ownedOperation xmi:id="_nbTEoXUYEfCgLPzscxyopw" name="getOrdersByStatus" method="_oERJJHUYEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_nbTEonUYEfCgLPzscxyopw" name="orderStatus">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_nbTEo3UYEfCgLPzscxyopw" type="_nZvlcHUYEfCgLPzscxyopw" isOrdered="true" direction="return">
+                <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_nbTEpHUYEfCgLPzscxyopw" value="*"/>
+              </ownedParameter>
+            </ownedOperation>
+            <ownedOperation xmi:id="_nbUSwHUYEfCgLPzscxyopw" name="getOrdersByPaymentStatus" method="_oERJKHUYEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_nbUSwXUYEfCgLPzscxyopw" name="paymentStatus">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_nbU50HUYEfCgLPzscxyopw" type="_nZvlcHUYEfCgLPzscxyopw" isOrdered="true" direction="return">
+                <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_nbU50XUYEfCgLPzscxyopw" value="*"/>
+              </ownedParameter>
+            </ownedOperation>
+            <ownedOperation xmi:id="_nbWH8HUYEfCgLPzscxyopw" name="getOrdersByApprovalStatus" method="_oERJLHUYEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_nbWH8XUYEfCgLPzscxyopw" name="approvalStatus">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_nbWH8nUYEfCgLPzscxyopw" type="_nZvlcHUYEfCgLPzscxyopw" isOrdered="true" direction="return">
+                <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_nbWH83UYEfCgLPzscxyopw" value="*"/>
+              </ownedParameter>
+            </ownedOperation>
+            <ownedOperation xmi:id="_nbX9IHUYEfCgLPzscxyopw" name="countOrdersByUserId" method="_oERwMHUYEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_nbX9IXUYEfCgLPzscxyopw" name="userId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_nbX9InUYEfCgLPzscxyopw" direction="return">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#long"/>
+              </ownedParameter>
+            </ownedOperation>
+            <ownedOperation xmi:id="_oDJHwHUYEfCgLPzscxyopw" name="createOrder" method="_oEP7AHUYEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_oDJHwXUYEfCgLPzscxyopw" name="order" type="_nZvlcHUYEfCgLPzscxyopw"/>
+              <ownedParameter xmi:id="_oDJHwnUYEfCgLPzscxyopw" type="_nZvlcHUYEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_oDJu0HUYEfCgLPzscxyopw" name="updateOrder" method="_oEQiFnUYEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_oDJu0XUYEfCgLPzscxyopw" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_oDJu0nUYEfCgLPzscxyopw" name="updatedOrder" type="_nZvlcHUYEfCgLPzscxyopw"/>
+              <ownedParameter xmi:id="_oDJu03UYEfCgLPzscxyopw" type="_nZvlcHUYEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_oEr_4HUYEfCgLPzscxyopw" name="" memberEnd="_oEr_4XUYEfCgLPzscxyopw _oEJ0YHUYEfCgLPzscxyopw">
+            <ownedEnd xmi:id="_oEr_4XUYEfCgLPzscxyopw" name="" type="_nbLI0HUYEfCgLPzscxyopw" association="_oEr_4HUYEfCgLPzscxyopw"/>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="_nZJvkHUYEfCgLPzscxyopw" name="OrdersMicroServicePmsApplication">
+          <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_oENewHUYEfCgLPzscxyopw" name="main" specification="_nZML0HUYEfCgLPzscxyopw">
+            <ownedParameter xmi:id="_oENewXUYEfCgLPzscxyopw" name="args">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_oENewnUYEfCgLPzscxyopw" value="*"/>
+            </ownedParameter>
+            <language>java</language>
+            <body>SpringApplication.run(OrdersMicroServicePmsApplication.class, args);
+	</body>
+          </ownedBehavior>
+          <ownedOperation xmi:id="_nZML0HUYEfCgLPzscxyopw" name="main" isStatic="true" method="_oENewHUYEfCgLPzscxyopw">
+            <ownedParameter xmi:id="_nZML0XUYEfCgLPzscxyopw" name="args">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_nZOBAHUYEfCgLPzscxyopw" value="*"/>
+            </ownedParameter>
+          </ownedOperation>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="_nbeDwHUYEfCgLPzscxyopw" name="OrderControllerTest">
+          <eAnnotations xmi:id="_nbfR4HUYEfCgLPzscxyopw" source="http://ns.yatta.de/umllab">
+            <contents xmi:type="ecore:EAnnotation" xmi:id="_nbfR4XUYEfCgLPzscxyopw" source="codegen">
+              <details xmi:id="_nbfR4nUYEfCgLPzscxyopw" key="codegenDirectory" value="/Orders-Micro-Service-PMS/src/test/java"/>
+            </contents>
+          </eAnnotations>
+          <ownedAttribute xmi:id="_oEKbcXUYEfCgLPzscxyopw" name="mockMvc" visibility="private" type="_oDP1cXUYEfCgLPzscxyopw" association="_oEsm8XUYEfCgLPzscxyopw"/>
+          <ownedAttribute xmi:id="_oELCgnUYEfCgLPzscxyopw" name="objectMapper" visibility="private" type="_oDQcgXUYEfCgLPzscxyopw" association="_oEtOAXUYEfCgLPzscxyopw"/>
+          <ownedAttribute xmi:id="_oELChXUYEfCgLPzscxyopw" name="orderService" visibility="private" type="_nbB-4HUYEfCgLPzscxyopw" association="_oEucIHUYEfCgLPzscxyopw"/>
+          <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_oERwM3UYEfCgLPzscxyopw" name="createSampleOrder" specification="_nbggAHUYEfCgLPzscxyopw">
+            <ownedParameter xmi:id="_oERwNHUYEfCgLPzscxyopw" type="_nZvlcHUYEfCgLPzscxyopw" direction="return"/>
+            <language>java</language>
+            <body>return new OrderEO(&#xD;
+         &quot;order001&quot;,&#xD;
+         &quot;user001&quot;, &#xD;
+         Instant.now(), &#xD;
+         createSampleOrderItems(),&#xD;
+         createSamplePrescription(),&#xD;
+         createSampleBillingDetails(),&#xD;
+         &quot;PENDING&quot;,&#xD;
+         createSampleOrderTracking()&#xD;
+     );&#xD;
+ </body>
+          </ownedBehavior>
+          <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_oERwNXUYEfCgLPzscxyopw" name="createSampleOrderItems" specification="_nbhHEXUYEfCgLPzscxyopw">
+            <ownedParameter xmi:id="_oERwNnUYEfCgLPzscxyopw" type="_oDRDkXUYEfCgLPzscxyopw" isOrdered="true" direction="return">
+              <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_oERwN3UYEfCgLPzscxyopw" value="*"/>
+            </ownedParameter>
+            <language>java</language>
+            <body>OrderEO.OrderItem item = new OrderEO.OrderItem(&#xD;
+         &quot;medicine001&quot;, &#xD;
+         2, &#xD;
+         2, &#xD;
+         BigDecimal.valueOf(10.00), &#xD;
+         BigDecimal.valueOf(20.00), &#xD;
+         BigDecimal.valueOf(20.00)&#xD;
+     );&#xD;
+     return Collections.singletonList(item);&#xD;
+ </body>
+          </ownedBehavior>
+          <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_oERwOHUYEfCgLPzscxyopw" name="createSamplePrescription" specification="_nbiVMXUYEfCgLPzscxyopw">
+            <ownedParameter xmi:id="_oERwOXUYEfCgLPzscxyopw" type="_oDRqoXUYEfCgLPzscxyopw" direction="return"/>
+            <language>java</language>
+            <body>OrderEO.Prescription.Document doc = new OrderEO.Prescription.Document(&#xD;
+         &quot;prescription.pdf&quot;, &#xD;
+         &quot;PDF&quot;, &#xD;
+         1024L, &#xD;
+         &quot;base64encodeddata&quot;&#xD;
+     );&#xD;
+     return new OrderEO.Prescription(doc);&#xD;
+ </body>
+          </ownedBehavior>
+          <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_oERwOnUYEfCgLPzscxyopw" name="createSampleBillingDetails" specification="_nbi8QXUYEfCgLPzscxyopw">
+            <ownedParameter xmi:id="_oERwO3UYEfCgLPzscxyopw" type="_oDSRsnUYEfCgLPzscxyopw" direction="return"/>
+            <language>java</language>
+            <body>OrderEO.BillingDetails.GstCalculation gstCalc = new OrderEO.BillingDetails.GstCalculation(&#xD;
+         BigDecimal.valueOf(0.18), &#xD;
+         &quot;INCLUSIVE&quot;, &#xD;
+         BigDecimal.valueOf(3.60), &#xD;
+         BigDecimal.valueOf(3.60), &#xD;
+         BigDecimal.valueOf(7.20)&#xD;
+     );&#xD;
+&#xD;
+     OrderEO.BillingDetails.FinalTotal finalTotal = new OrderEO.BillingDetails.FinalTotal(&#xD;
+         BigDecimal.valueOf(20.00), &#xD;
+         BigDecimal.valueOf(7.20), &#xD;
+         BigDecimal.valueOf(27.20)&#xD;
+     );&#xD;
+&#xD;
+     return new OrderEO.BillingDetails(&#xD;
+         BigDecimal.valueOf(20.00),&#xD;
+         BigDecimal.valueOf(20.00),&#xD;
+         createSampleAppliedOffers(),&#xD;
+         BigDecimal.valueOf(20.00),&#xD;
+         gstCalc,&#xD;
+         finalTotal,&#xD;
+         &quot;APPROVED&quot;,&#xD;
+         &quot;PENDING&quot;,&#xD;
+         null&#xD;
+     );&#xD;
+ </body>
+          </ownedBehavior>
+          <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_oESXQHUYEfCgLPzscxyopw" name="createSampleAppliedOffers" specification="_nbi8Q3UYEfCgLPzscxyopw">
+            <ownedParameter xmi:id="_oESXQXUYEfCgLPzscxyopw" type="_oDS4wnUYEfCgLPzscxyopw" isOrdered="true" direction="return">
+              <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_oESXQnUYEfCgLPzscxyopw" value="*"/>
+            </ownedParameter>
+            <language>java</language>
+            <body>OrderEO.BillingDetails.AppliedOffer offer = new OrderEO.BillingDetails.AppliedOffer(&#xD;
+         &quot;offer001&quot;, &#xD;
+         BigDecimal.valueOf(2.00), &#xD;
+         &quot;PERCENTAGE&quot;, &#xD;
+         BigDecimal.valueOf(10.00)&#xD;
+     );&#xD;
+     return Collections.singletonList(offer);&#xD;
+ </body>
+          </ownedBehavior>
+          <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_oESXQ3UYEfCgLPzscxyopw" name="createSampleOrderTracking" specification="_nbjjUXUYEfCgLPzscxyopw">
+            <ownedParameter xmi:id="_oESXRHUYEfCgLPzscxyopw" type="_oDS4xHUYEfCgLPzscxyopw" direction="return"/>
+            <language>java</language>
+            <body>OrderEO.OrderTracking.StageHistory stage = new OrderEO.OrderTracking.StageHistory(&#xD;
+         &quot;CREATED&quot;, &#xD;
+         Instant.now()&#xD;
+     );&#xD;
+     return new OrderEO.OrderTracking(Collections.singletonList(stage));&#xD;
+ </body>
+          </ownedBehavior>
+          <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_oESXRXUYEfCgLPzscxyopw" name="testGetAllOrders" specification="_nbjjU3UYEfCgLPzscxyopw">
+            <language>java</language>
+            <body>OrderEO order = createSampleOrder();&#xD;
+     Mockito.when(orderService.getAllOrders()).thenReturn(Collections.singletonList(order));&#xD;
+&#xD;
+     mockMvc.perform(get(&quot;/orders/all&quot;)&#xD;
+         .contentType(MediaType.APPLICATION_JSON))&#xD;
+         .andExpect(status().isOk())&#xD;
+         .andExpect(jsonPath(&quot;$[0]._id&quot;, is(order.get_id())));&#xD;
+ </body>
+          </ownedBehavior>
+          <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_oESXRnUYEfCgLPzscxyopw" name="testGetOrderById" specification="_nblYgHUYEfCgLPzscxyopw">
+            <language>java</language>
+            <body>OrderEO order = createSampleOrder();&#xD;
+     Mockito.when(orderService.getOrderById(&quot;order001&quot;)).thenReturn(order);&#xD;
+&#xD;
+     mockMvc.perform(get(&quot;/orders/id/order001&quot;)&#xD;
+         .contentType(MediaType.APPLICATION_JSON))&#xD;
+         .andExpect(status().isOk())&#xD;
+         .andExpect(jsonPath(&quot;$._id&quot;, is(order.get_id())));&#xD;
+ </body>
+          </ownedBehavior>
+          <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_oES-UHUYEfCgLPzscxyopw" name="testGetOrdersByUserId" specification="_nbl_kXUYEfCgLPzscxyopw">
+            <language>java</language>
+            <body>OrderEO order = createSampleOrder();&#xD;
+     Mockito.when(orderService.getOrdersByUserId(&quot;user001&quot;)).thenReturn(Collections.singletonList(order));&#xD;
+&#xD;
+     mockMvc.perform(get(&quot;/orders/user/user001&quot;)&#xD;
+         .contentType(MediaType.APPLICATION_JSON))&#xD;
+         .andExpect(status().isOk())&#xD;
+         .andExpect(jsonPath(&quot;$[0].ordered_by&quot;, is(order.getOrdered_by())));&#xD;
+ </body>
+          </ownedBehavior>
+          <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_oES-UXUYEfCgLPzscxyopw" name="testGetOrdersByStatus" specification="_nbmmoXUYEfCgLPzscxyopw">
+            <language>java</language>
+            <body>OrderEO order = createSampleOrder();&#xD;
+     Mockito.when(orderService.getOrdersByStatus(&quot;PENDING&quot;)).thenReturn(Collections.singletonList(order));&#xD;
+&#xD;
+     mockMvc.perform(get(&quot;/orders/status/PENDING&quot;)&#xD;
+         .contentType(MediaType.APPLICATION_JSON))&#xD;
+         .andExpect(status().isOk())&#xD;
+         .andExpect(jsonPath(&quot;$[0].order_status&quot;, is(order.getOrder_status())));&#xD;
+ </body>
+          </ownedBehavior>
+          <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_oES-UnUYEfCgLPzscxyopw" name="testGetOrdersByPaymentStatus" specification="_nbnNsnUYEfCgLPzscxyopw">
+            <language>java</language>
+            <body>OrderEO order = createSampleOrder();&#xD;
+     Mockito.when(orderService.getOrdersByPaymentStatus(&quot;PENDING&quot;)).thenReturn(Collections.singletonList(order));&#xD;
+&#xD;
+     mockMvc.perform(get(&quot;/orders/payment-status/PENDING&quot;)&#xD;
+         .contentType(MediaType.APPLICATION_JSON))&#xD;
+         .andExpect(status().isOk())&#xD;
+         .andExpect(jsonPath(&quot;$[0].billing_details.payment_status&quot;, is(&quot;PENDING&quot;)));&#xD;
+ </body>
+          </ownedBehavior>
+          <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_oES-U3UYEfCgLPzscxyopw" name="testGetOrdersByApprovalStatus" specification="_nbob0HUYEfCgLPzscxyopw">
+            <language>java</language>
+            <body>OrderEO order = createSampleOrder();&#xD;
+     Mockito.when(orderService.getOrdersByApprovalStatus(&quot;APPROVED&quot;)).thenReturn(Collections.singletonList(order));&#xD;
+&#xD;
+     mockMvc.perform(get(&quot;/orders/approval-status/APPROVED&quot;)&#xD;
+         .contentType(MediaType.APPLICATION_JSON))&#xD;
+         .andExpect(status().isOk())&#xD;
+         .andExpect(jsonPath(&quot;$[0].billing_details.approval_status&quot;, is(&quot;APPROVED&quot;)));&#xD;
+ </body>
+          </ownedBehavior>
+          <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_oES-VHUYEfCgLPzscxyopw" name="testCreateOrder" specification="_nbpC4HUYEfCgLPzscxyopw">
+            <language>java</language>
+            <body>OrderEO order = createSampleOrder();&#xD;
+     Mockito.when(orderService.createOrder(Mockito.any(OrderEO.class))).thenReturn(order);&#xD;
+&#xD;
+     mockMvc.perform(post(&quot;/orders/create&quot;)&#xD;
+         .contentType(MediaType.APPLICATION_JSON)&#xD;
+         .content(objectMapper.writeValueAsString(order)))&#xD;
+         .andExpect(status().isOk())&#xD;
+         .andExpect(jsonPath(&quot;$._id&quot;, is(order.get_id())));&#xD;
+ </body>
+          </ownedBehavior>
+          <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_oES-VXUYEfCgLPzscxyopw" name="testUpdateOrder" specification="_nbpp8HUYEfCgLPzscxyopw">
+            <language>java</language>
+            <body>OrderEO order = createSampleOrder();&#xD;
+     order.setOrder_status(&quot;COMPLETED&quot;);&#xD;
+     Mockito.when(orderService.updateOrder(Mockito.eq(&quot;order001&quot;), Mockito.any(OrderEO.class))).thenReturn(order);&#xD;
+&#xD;
+     mockMvc.perform(put(&quot;/orders/update/order001&quot;)&#xD;
+         .contentType(MediaType.APPLICATION_JSON)&#xD;
+         .content(objectMapper.writeValueAsString(order)))&#xD;
+         .andExpect(status().isOk())&#xD;
+         .andExpect(jsonPath(&quot;$.order_status&quot;, is(&quot;COMPLETED&quot;)));&#xD;
+ </body>
+          </ownedBehavior>
+          <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_oES-VnUYEfCgLPzscxyopw" name="testCountOrdersByUserId" specification="_nbqRAHUYEfCgLPzscxyopw">
+            <language>java</language>
+            <body>Mockito.when(orderService.countOrdersByUserId(&quot;user001&quot;)).thenReturn(5L);&#xD;
+&#xD;
+     mockMvc.perform(get(&quot;/orders/count/user001&quot;)&#xD;
+         .contentType(MediaType.APPLICATION_JSON))&#xD;
+         .andExpect(status().isOk())&#xD;
+         .andExpect(jsonPath(&quot;$&quot;, is(5)));&#xD;
+ </body>
+          </ownedBehavior>
+          <ownedOperation xmi:id="_nbggAHUYEfCgLPzscxyopw" name="createSampleOrder" visibility="private" method="_oERwM3UYEfCgLPzscxyopw">
+            <ownedParameter xmi:id="_oDRDkHUYEfCgLPzscxyopw" type="_nZvlcHUYEfCgLPzscxyopw" direction="return"/>
+          </ownedOperation>
+          <ownedOperation xmi:id="_nbhHEXUYEfCgLPzscxyopw" name="createSampleOrderItems" visibility="private" method="_oERwNXUYEfCgLPzscxyopw">
+            <ownedParameter xmi:id="_nbhuIHUYEfCgLPzscxyopw" type="_oDRDkXUYEfCgLPzscxyopw" isOrdered="true" direction="return">
+              <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_nbhuIXUYEfCgLPzscxyopw" value="*"/>
+            </ownedParameter>
+          </ownedOperation>
+          <ownedOperation xmi:id="_nbiVMXUYEfCgLPzscxyopw" name="createSamplePrescription" visibility="private" method="_oERwOHUYEfCgLPzscxyopw">
+            <ownedParameter xmi:id="_oDSRsXUYEfCgLPzscxyopw" type="_oDRqoXUYEfCgLPzscxyopw" direction="return"/>
+          </ownedOperation>
+          <ownedOperation xmi:id="_nbi8QXUYEfCgLPzscxyopw" name="createSampleBillingDetails" visibility="private" method="_oERwOnUYEfCgLPzscxyopw">
+            <ownedParameter xmi:id="_oDS4wXUYEfCgLPzscxyopw" type="_oDSRsnUYEfCgLPzscxyopw" direction="return"/>
+          </ownedOperation>
+          <ownedOperation xmi:id="_nbi8Q3UYEfCgLPzscxyopw" name="createSampleAppliedOffers" visibility="private" method="_oESXQHUYEfCgLPzscxyopw">
+            <ownedParameter xmi:id="_nbi8RHUYEfCgLPzscxyopw" type="_oDS4wnUYEfCgLPzscxyopw" isOrdered="true" direction="return">
+              <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_nbi8RXUYEfCgLPzscxyopw" value="*"/>
+            </ownedParameter>
+          </ownedOperation>
+          <ownedOperation xmi:id="_nbjjUXUYEfCgLPzscxyopw" name="createSampleOrderTracking" visibility="private" method="_oESXQ3UYEfCgLPzscxyopw">
+            <ownedParameter xmi:id="_oDTf0XUYEfCgLPzscxyopw" type="_oDS4xHUYEfCgLPzscxyopw" direction="return"/>
+          </ownedOperation>
+          <ownedOperation xmi:id="_nbjjU3UYEfCgLPzscxyopw" name="testGetAllOrders" method="_oESXRXUYEfCgLPzscxyopw" raisedException="_oDlzsHUYEfCgLPzscxyopw"/>
+          <ownedOperation xmi:id="_nblYgHUYEfCgLPzscxyopw" name="testGetOrderById" method="_oESXRnUYEfCgLPzscxyopw" raisedException="_oDlzsHUYEfCgLPzscxyopw"/>
+          <ownedOperation xmi:id="_nbl_kXUYEfCgLPzscxyopw" name="testGetOrdersByUserId" method="_oES-UHUYEfCgLPzscxyopw" raisedException="_oDlzsHUYEfCgLPzscxyopw"/>
+          <ownedOperation xmi:id="_nbmmoXUYEfCgLPzscxyopw" name="testGetOrdersByStatus" method="_oES-UXUYEfCgLPzscxyopw" raisedException="_oDlzsHUYEfCgLPzscxyopw"/>
+          <ownedOperation xmi:id="_nbnNsnUYEfCgLPzscxyopw" name="testGetOrdersByPaymentStatus" method="_oES-UnUYEfCgLPzscxyopw" raisedException="_oDlzsHUYEfCgLPzscxyopw"/>
+          <ownedOperation xmi:id="_nbob0HUYEfCgLPzscxyopw" name="testGetOrdersByApprovalStatus" method="_oES-U3UYEfCgLPzscxyopw" raisedException="_oDlzsHUYEfCgLPzscxyopw"/>
+          <ownedOperation xmi:id="_nbpC4HUYEfCgLPzscxyopw" name="testCreateOrder" method="_oES-VHUYEfCgLPzscxyopw" raisedException="_oDlzsHUYEfCgLPzscxyopw"/>
+          <ownedOperation xmi:id="_nbpp8HUYEfCgLPzscxyopw" name="testUpdateOrder" method="_oES-VXUYEfCgLPzscxyopw" raisedException="_oDlzsHUYEfCgLPzscxyopw"/>
+          <ownedOperation xmi:id="_nbqRAHUYEfCgLPzscxyopw" name="testCountOrdersByUserId" method="_oES-VnUYEfCgLPzscxyopw" raisedException="_oDlzsHUYEfCgLPzscxyopw"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="_nbvJgHUYEfCgLPzscxyopw" name="OrdersMicroServicePmsApplicationTests" visibility="package">
+          <eAnnotations xmi:id="_nbvwkHUYEfCgLPzscxyopw" source="http://ns.yatta.de/umllab">
+            <contents xmi:type="ecore:EAnnotation" xmi:id="_nbvwkXUYEfCgLPzscxyopw" source="codegen">
+              <details xmi:id="_nbvwknUYEfCgLPzscxyopw" key="codegenDirectory" value="/Orders-Micro-Service-PMS/src/test/java"/>
+            </contents>
+          </eAnnotations>
+          <ownedOperation xmi:id="_nbwXoXUYEfCgLPzscxyopw" name="contextLoads" visibility="package"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Association" xmi:id="_oEsm8XUYEfCgLPzscxyopw" name="" memberEnd="_oEsm8nUYEfCgLPzscxyopw _oEKbcXUYEfCgLPzscxyopw">
+          <ownedEnd xmi:id="_oEsm8nUYEfCgLPzscxyopw" name="" type="_nbeDwHUYEfCgLPzscxyopw" association="_oEsm8XUYEfCgLPzscxyopw"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Association" xmi:id="_oEtOAXUYEfCgLPzscxyopw" name="" memberEnd="_oEtOAnUYEfCgLPzscxyopw _oELCgnUYEfCgLPzscxyopw">
+          <ownedEnd xmi:id="_oEtOAnUYEfCgLPzscxyopw" name="" type="_nbeDwHUYEfCgLPzscxyopw" association="_oEtOAXUYEfCgLPzscxyopw"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Association" xmi:id="_oEucIHUYEfCgLPzscxyopw" name="" memberEnd="_oEucIXUYEfCgLPzscxyopw _oELChXUYEfCgLPzscxyopw">
+          <ownedEnd xmi:id="_oEucIXUYEfCgLPzscxyopw" name="" type="_nbeDwHUYEfCgLPzscxyopw" association="_oEucIHUYEfCgLPzscxyopw"/>
+        </packagedElement>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Package" xmi:id="_nWI30HUYEfCgLPzscxyopw" name="org">
+      <packagedElement xmi:type="uml:Package" xmi:id="_nWI30XUYEfCgLPzscxyopw" name="springframework">
+        <packagedElement xmi:type="uml:Package" xmi:id="_nWI30nUYEfCgLPzscxyopw" name="boot">
+          <packagedElement xmi:type="uml:Package" xmi:id="_nWJe4HUYEfCgLPzscxyopw" name="autoconfigure">
+            <packagedElement xmi:type="uml:Package" xmi:id="_nWKF8HUYEfCgLPzscxyopw" name="jdbc">
+              <packagedElement xmi:type="uml:Class" xmi:id="_oCoxcXUYEfCgLPzscxyopw" name="DataSourceAutoConfiguration"/>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Interface" xmi:id="_oCnjUHUYEfCgLPzscxyopw" name="SpringBootApplication"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Package" xmi:id="_nYRl0XUYEfCgLPzscxyopw" name="test">
+            <packagedElement xmi:type="uml:Package" xmi:id="_nYRl0nUYEfCgLPzscxyopw" name="autoconfigure">
+              <packagedElement xmi:type="uml:Package" xmi:id="_nYRl03UYEfCgLPzscxyopw" name="web">
+                <packagedElement xmi:type="uml:Package" xmi:id="_nYSM4HUYEfCgLPzscxyopw" name="servlet">
+                  <packagedElement xmi:type="uml:Interface" xmi:id="_oDOAQXUYEfCgLPzscxyopw" name="WebMvcTest"/>
+                </packagedElement>
+              </packagedElement>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Package" xmi:id="_nYSM4XUYEfCgLPzscxyopw" name="mock">
+              <packagedElement xmi:type="uml:Package" xmi:id="_nYSM4nUYEfCgLPzscxyopw" name="mockito">
+                <packagedElement xmi:type="uml:Interface" xmi:id="_oDOnUXUYEfCgLPzscxyopw" name="MockBean"/>
+              </packagedElement>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Package" xmi:id="_nYdzEHUYEfCgLPzscxyopw" name="context">
+              <packagedElement xmi:type="uml:Interface" xmi:id="_oDVVAHUYEfCgLPzscxyopw" name="SpringBootTest"/>
+            </packagedElement>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Class" xmi:id="_oCluIHUYEfCgLPzscxyopw" name="SpringApplication"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_nWKF8XUYEfCgLPzscxyopw" name="cloud">
+          <packagedElement xmi:type="uml:Package" xmi:id="_nWKtAHUYEfCgLPzscxyopw" name="client">
+            <packagedElement xmi:type="uml:Package" xmi:id="_nWKtAXUYEfCgLPzscxyopw" name="discovery">
+              <packagedElement xmi:type="uml:Interface" xmi:id="_oCp_kHUYEfCgLPzscxyopw" name="EnableDiscoveryClient"/>
+            </packagedElement>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_nWSo0HUYEfCgLPzscxyopw" name="beans">
+          <packagedElement xmi:type="uml:Package" xmi:id="_nWSo0XUYEfCgLPzscxyopw" name="factory">
+            <packagedElement xmi:type="uml:Package" xmi:id="_nWSo0nUYEfCgLPzscxyopw" name="annotation">
+              <packagedElement xmi:type="uml:Interface" xmi:id="_oCtC4XUYEfCgLPzscxyopw" name="Autowired"/>
+            </packagedElement>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_nWTP4HUYEfCgLPzscxyopw" name="http">
+          <packagedElement xmi:type="uml:Class" xmi:id="_oCtp8XUYEfCgLPzscxyopw" name="ResponseEntity"/>
+          <packagedElement xmi:type="uml:Class" xmi:id="_oDPOYXUYEfCgLPzscxyopw" name="MediaType"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_nWT28HUYEfCgLPzscxyopw" name="web">
+          <packagedElement xmi:type="uml:Package" xmi:id="_nWT28XUYEfCgLPzscxyopw" name="bind">
+            <packagedElement xmi:type="uml:Package" xmi:id="_nWT28nUYEfCgLPzscxyopw" name="annotation"/>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_nWzmMHUYEfCgLPzscxyopw" name="data">
+          <packagedElement xmi:type="uml:Package" xmi:id="_nW0NQHUYEfCgLPzscxyopw" name="annotation">
+            <packagedElement xmi:type="uml:Interface" xmi:id="_oC2M0XUYEfCgLPzscxyopw" name="Id"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Package" xmi:id="_nW0NQXUYEfCgLPzscxyopw" name="mongodb">
+            <packagedElement xmi:type="uml:Package" xmi:id="_nW0NQnUYEfCgLPzscxyopw" name="core">
+              <packagedElement xmi:type="uml:Package" xmi:id="_nW0NQ3UYEfCgLPzscxyopw" name="mapping">
+                <packagedElement xmi:type="uml:Interface" xmi:id="_oC2z4XUYEfCgLPzscxyopw" name="Document"/>
+                <packagedElement xmi:type="uml:Interface" xmi:id="_oC3a8XUYEfCgLPzscxyopw" name="Field"/>
+              </packagedElement>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Package" xmi:id="_nX6ZcHUYEfCgLPzscxyopw" name="repository">
+              <packagedElement xmi:type="uml:Interface" xmi:id="_oDEPQHUYEfCgLPzscxyopw" name="Query"/>
+              <packagedElement xmi:type="uml:Interface" xmi:id="_oDE2UXUYEfCgLPzscxyopw" name="MongoRepository"/>
+            </packagedElement>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_nX7nkHUYEfCgLPzscxyopw" name="stereotype">
+          <packagedElement xmi:type="uml:Interface" xmi:id="_oDFdYXUYEfCgLPzscxyopw" name="Repository"/>
+          <packagedElement xmi:type="uml:Interface" xmi:id="_oDH5oHUYEfCgLPzscxyopw" name="Service"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_nYPwoXUYEfCgLPzscxyopw" name="test">
+          <packagedElement xmi:type="uml:Package" xmi:id="_nYPwonUYEfCgLPzscxyopw" name="web">
+            <packagedElement xmi:type="uml:Package" xmi:id="_nYQXsHUYEfCgLPzscxyopw" name="servlet">
+              <packagedElement xmi:type="uml:Package" xmi:id="_nYQXsXUYEfCgLPzscxyopw" name="request">
+                <packagedElement xmi:type="uml:Class" xmi:id="_oDLkAXUYEfCgLPzscxyopw" name="MockMvcRequestBuilders"/>
+              </packagedElement>
+              <packagedElement xmi:type="uml:Package" xmi:id="_nYQXsnUYEfCgLPzscxyopw" name="result">
+                <packagedElement xmi:type="uml:Class" xmi:id="_oDMLEXUYEfCgLPzscxyopw" name="MockMvcResultMatchers"/>
+              </packagedElement>
+              <packagedElement xmi:type="uml:Class" xmi:id="_oDP1cXUYEfCgLPzscxyopw" name="MockMvc"/>
+            </packagedElement>
+          </packagedElement>
+        </packagedElement>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="_nWRasXUYEfCgLPzscxyopw" name="apache">
+        <packagedElement xmi:type="uml:Package" xmi:id="_nWSBwHUYEfCgLPzscxyopw" name="hc">
+          <packagedElement xmi:type="uml:Package" xmi:id="_nWSBwXUYEfCgLPzscxyopw" name="core5">
+            <packagedElement xmi:type="uml:Package" xmi:id="_nWSBwnUYEfCgLPzscxyopw" name="http">
+              <packagedElement xmi:type="uml:Class" xmi:id="_oCsb0HUYEfCgLPzscxyopw" name="HttpStatus"/>
+            </packagedElement>
+          </packagedElement>
+        </packagedElement>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="_nYPwoHUYEfCgLPzscxyopw" name="hamcrest">
+        <packagedElement xmi:type="uml:Class" xmi:id="_oDK88HUYEfCgLPzscxyopw" name="Matchers"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="_nYQ-wHUYEfCgLPzscxyopw" name="junit">
+        <packagedElement xmi:type="uml:Package" xmi:id="_nYQ-wXUYEfCgLPzscxyopw" name="jupiter">
+          <packagedElement xmi:type="uml:Package" xmi:id="_nYQ-wnUYEfCgLPzscxyopw" name="api">
+            <packagedElement xmi:type="uml:Interface" xmi:id="_oDNZMHUYEfCgLPzscxyopw" name="Test"/>
+          </packagedElement>
+        </packagedElement>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="_nYRl0HUYEfCgLPzscxyopw" name="mockito">
+        <packagedElement xmi:type="uml:Class" xmi:id="_oDNZMnUYEfCgLPzscxyopw" name="Mockito"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Package" xmi:id="_nWQzoHUYEfCgLPzscxyopw" name="java">
+      <packagedElement xmi:type="uml:Package" xmi:id="_nWRasHUYEfCgLPzscxyopw" name="util">
+        <packagedElement xmi:type="uml:Interface" xmi:id="_oCrNsHUYEfCgLPzscxyopw" name="List"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_oDMyIHUYEfCgLPzscxyopw" name="Collections"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="_nW00UXUYEfCgLPzscxyopw" name="math">
+        <packagedElement xmi:type="uml:DataType" xmi:id="_oC4CAHUYEfCgLPzscxyopw" name="BigDecimal"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="_nW1bYHUYEfCgLPzscxyopw" name="time">
+        <packagedElement xmi:type="uml:Class" xmi:id="_oC4pEXUYEfCgLPzscxyopw" name="Instant"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="_oDcCsHUYEfCgLPzscxyopw" name="lang">
+        <packagedElement xmi:type="uml:DataType" xmi:id="_oDcCsXUYEfCgLPzscxyopw" name="Long"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_oDlzsHUYEfCgLPzscxyopw" name="Exception"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Package" xmi:id="_nWUeAHUYEfCgLPzscxyopw" name="jakarta">
+      <packagedElement xmi:type="uml:Package" xmi:id="_nWUeAXUYEfCgLPzscxyopw" name="validation">
+        <packagedElement xmi:type="uml:Package" xmi:id="_nW00UHUYEfCgLPzscxyopw" name="constraints"/>
+        <packagedElement xmi:type="uml:Interface" xmi:id="_oCuRAXUYEfCgLPzscxyopw" name="Valid"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Package" xmi:id="_nWy_IHUYEfCgLPzscxyopw" name="lombok">
+      <packagedElement xmi:type="uml:Interface" xmi:id="_oC0-sHUYEfCgLPzscxyopw" name="Data"/>
+      <packagedElement xmi:type="uml:Interface" xmi:id="_oC1lwXUYEfCgLPzscxyopw" name="AllArgsConstructor"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Package" xmi:id="_nYSz8HUYEfCgLPzscxyopw" name="com">
+      <packagedElement xmi:type="uml:Package" xmi:id="_nYSz8XUYEfCgLPzscxyopw" name="fasterxml">
+        <packagedElement xmi:type="uml:Package" xmi:id="_nYSz8nUYEfCgLPzscxyopw" name="jackson">
+          <packagedElement xmi:type="uml:Package" xmi:id="_nYSz83UYEfCgLPzscxyopw" name="databind">
+            <packagedElement xmi:type="uml:Class" xmi:id="_oDQcgXUYEfCgLPzscxyopw" name="ObjectMapper"/>
+          </packagedElement>
+        </packagedElement>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Package" xmi:id="_nYV3QHUYEfCgLPzscxyopw" name="OrderEO">
+      <packagedElement xmi:type="uml:Package" xmi:id="_nYXFYHUYEfCgLPzscxyopw" name="BillingDetails">
+        <packagedElement xmi:type="uml:Class" xmi:id="_oDS4wnUYEfCgLPzscxyopw" name="AppliedOffer"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Class" xmi:id="_oDRDkXUYEfCgLPzscxyopw" name="OrderItem"/>
+      <packagedElement xmi:type="uml:Class" xmi:id="_oDRqoXUYEfCgLPzscxyopw" name="Prescription"/>
+      <packagedElement xmi:type="uml:Class" xmi:id="_oDSRsnUYEfCgLPzscxyopw" name="BillingDetails"/>
+      <packagedElement xmi:type="uml:Class" xmi:id="_oDS4xHUYEfCgLPzscxyopw" name="OrderTracking"/>
+    </packagedElement>
+    <profileApplication xmi:id="_mfs_EHUYEfCgLPzscxyopw">
+      <eAnnotations xmi:id="_mftmIHUYEfCgLPzscxyopw" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="pathmap://UMLLAB_PROFILES/UMLLab.profile.uml#UMLLabProfile-Annotation_2-UMLLabProfile"/>
+      </eAnnotations>
+      <appliedProfile href="pathmap://UMLLAB_PROFILES/UMLLab.profile.uml#UMLLabProfile"/>
+    </profileApplication>
+  </uml:Model>
+  <UMLLabProfile:TargetLanguage xmi:id="_mftmIXUYEfCgLPzscxyopw" base_Package="_mEyksHUYEfCgLPzscxyopw">
+    <languageName>java</languageName>
+  </UMLLabProfile:TargetLanguage>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_nZLkwHUYEfCgLPzscxyopw" base_Element="_nZJvkHUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:StyledElement xmi:id="_nZNZ8HUYEfCgLPzscxyopw" base_Element="_nZML0HUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Annotations xmi:id="_nZOoEHUYEfCgLPzscxyopw" base_Element="_nZJvkHUYEfCgLPzscxyopw">
+    <annotations xmi:id="_nZOoEXUYEfCgLPzscxyopw" name="SpringBootApplication">
+      <annotationParameters xmi:id="_nZOoEnUYEfCgLPzscxyopw" name="exclude">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEUMcHUYEfCgLPzscxyopw" value="DataSourceAutoConfiguration.class"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_nZPPIHUYEfCgLPzscxyopw" name="EnableDiscoveryClient"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_nZP2MHUYEfCgLPzscxyopw" base_Element="_nZPPIXUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Generics xmi:id="_nZRrYHUYEfCgLPzscxyopw" genericsValue="List&lt;OrderEO>" base_Element="_nZREUHUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Annotations xmi:id="_nZS5gHUYEfCgLPzscxyopw" base_Element="_nZREUHUYEfCgLPzscxyopw">
+    <annotations xmi:id="_nZS5gXUYEfCgLPzscxyopw" name="GetMapping">
+      <annotationParameters xmi:id="_nZS5gnUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEUzgXUYEfCgLPzscxyopw" value="&quot;/all&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_nZVVwHUYEfCgLPzscxyopw" genericsValue="OrderEO" base_Element="_nZTgkHUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Annotations xmi:id="_nZV80HUYEfCgLPzscxyopw" base_Element="_nZUHoHUYEfCgLPzscxyopw">
+    <annotations xmi:id="_nZV80XUYEfCgLPzscxyopw" name="PathVariable"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nZWj4HUYEfCgLPzscxyopw" base_Element="_nZTgkHUYEfCgLPzscxyopw">
+    <annotations xmi:id="_nZXK8HUYEfCgLPzscxyopw" name="GetMapping">
+      <annotationParameters xmi:id="_nZXK8XUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEUzgnUYEfCgLPzscxyopw" value="&quot;/id/{id}&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_nZZAIHUYEfCgLPzscxyopw" genericsValue="List&lt;OrderEO>" base_Element="_nZXyAHUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Annotations xmi:id="_nZZnMHUYEfCgLPzscxyopw" base_Element="_nZXyAXUYEfCgLPzscxyopw">
+    <annotations xmi:id="_nZZnMXUYEfCgLPzscxyopw" name="PathVariable"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nZZnMnUYEfCgLPzscxyopw" base_Element="_nZXyAHUYEfCgLPzscxyopw">
+    <annotations xmi:id="_nZaOQHUYEfCgLPzscxyopw" name="GetMapping">
+      <annotationParameters xmi:id="_nZaOQXUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEUzg3UYEfCgLPzscxyopw" value="&quot;/user/{userId}&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_nZcqgHUYEfCgLPzscxyopw" genericsValue="List&lt;OrderEO>" base_Element="_nZa1UHUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Annotations xmi:id="_nZdRkHUYEfCgLPzscxyopw" base_Element="_nZa1UXUYEfCgLPzscxyopw">
+    <annotations xmi:id="_nZdRkXUYEfCgLPzscxyopw" name="PathVariable"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nZd4oHUYEfCgLPzscxyopw" base_Element="_nZa1UHUYEfCgLPzscxyopw">
+    <annotations xmi:id="_nZd4oXUYEfCgLPzscxyopw" name="GetMapping">
+      <annotationParameters xmi:id="_nZd4onUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEUzhHUYEfCgLPzscxyopw" value="&quot;/status/{status}&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_nZft0HUYEfCgLPzscxyopw" genericsValue="List&lt;OrderEO>" base_Element="_nZefsHUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Annotations xmi:id="_nZg78HUYEfCgLPzscxyopw" base_Element="_nZfGwHUYEfCgLPzscxyopw">
+    <annotations xmi:id="_nZg78XUYEfCgLPzscxyopw" name="PathVariable"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nZhjAHUYEfCgLPzscxyopw" base_Element="_nZefsHUYEfCgLPzscxyopw">
+    <annotations xmi:id="_nZhjAXUYEfCgLPzscxyopw" name="GetMapping">
+      <annotationParameters xmi:id="_nZhjAnUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEUzhXUYEfCgLPzscxyopw" value="&quot;/payment-status/{paymentStatus}&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_nZjYMHUYEfCgLPzscxyopw" genericsValue="List&lt;OrderEO>" base_Element="_nZiKEHUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Annotations xmi:id="_nZj_QHUYEfCgLPzscxyopw" base_Element="_nZiKEXUYEfCgLPzscxyopw">
+    <annotations xmi:id="_nZj_QXUYEfCgLPzscxyopw" name="PathVariable"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nZkmUHUYEfCgLPzscxyopw" base_Element="_nZiKEHUYEfCgLPzscxyopw">
+    <annotations xmi:id="_nZkmUXUYEfCgLPzscxyopw" name="GetMapping">
+      <annotationParameters xmi:id="_nZkmUnUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEUzhnUYEfCgLPzscxyopw" value="&quot;/approval-status/{approvalStatus}&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_nZnpoHUYEfCgLPzscxyopw" genericsValue="Long" base_Element="_nZl0cHUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Annotations xmi:id="_nZoQsHUYEfCgLPzscxyopw" base_Element="_nZl0cXUYEfCgLPzscxyopw">
+    <annotations xmi:id="_nZoQsXUYEfCgLPzscxyopw" name="PathVariable"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nZo3wHUYEfCgLPzscxyopw" base_Element="_nZl0cHUYEfCgLPzscxyopw">
+    <annotations xmi:id="_nZo3wXUYEfCgLPzscxyopw" name="GetMapping">
+      <annotationParameters xmi:id="_nZo3wnUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEUziXUYEfCgLPzscxyopw" value="&quot;/count/{userId}&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nZo3w3UYEfCgLPzscxyopw" base_Element="_nZPPIXUYEfCgLPzscxyopw">
+    <annotations xmi:id="_nZpe0HUYEfCgLPzscxyopw" name="RestController"/>
+    <annotations xmi:id="_nZpe0XUYEfCgLPzscxyopw" name="RequestMapping">
+      <annotationParameters xmi:id="_nZpe0nUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEUzgHUYEfCgLPzscxyopw" value="&quot;/orders&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_nZwzkHUYEfCgLPzscxyopw" base_Element="_nZvlcHUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Annotations xmi:id="_nZ1FAHUYEfCgLPzscxyopw" base_Element="_nZyowHUYEfCgLPzscxyopw">
+    <annotations xmi:id="_nZ1FAXUYEfCgLPzscxyopw" name="Data"/>
+    <annotations xmi:id="_nZ1FAnUYEfCgLPzscxyopw" name="AllArgsConstructor"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nZ59gHUYEfCgLPzscxyopw" base_Element="_nZ4IUHUYEfCgLPzscxyopw">
+    <annotations xmi:id="_nZ59gXUYEfCgLPzscxyopw" name="Data"/>
+    <annotations xmi:id="_nZ59gnUYEfCgLPzscxyopw" name="AllArgsConstructor"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nZ7LoHUYEfCgLPzscxyopw" base_Element="_nZ3hQHUYEfCgLPzscxyopw">
+    <annotations xmi:id="_nZ7LoXUYEfCgLPzscxyopw" name="Data"/>
+    <annotations xmi:id="_nZ7ysHUYEfCgLPzscxyopw" name="AllArgsConstructor"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_naB5UHUYEfCgLPzscxyopw" base_Element="_naAEIHUYEfCgLPzscxyopw">
+    <annotations xmi:id="_naB5UXUYEfCgLPzscxyopw" name="Data"/>
+    <annotations xmi:id="_naB5UnUYEfCgLPzscxyopw" name="AllArgsConstructor"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_naE8oHUYEfCgLPzscxyopw" base_Element="_naDugHUYEfCgLPzscxyopw">
+    <annotations xmi:id="_naE8oXUYEfCgLPzscxyopw" name="Data"/>
+    <annotations xmi:id="_naFjsHUYEfCgLPzscxyopw" name="AllArgsConstructor"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_naJOEHUYEfCgLPzscxyopw" base_Element="_naHY4HUYEfCgLPzscxyopw">
+    <annotations xmi:id="_naJOEXUYEfCgLPzscxyopw" name="Data"/>
+    <annotations xmi:id="_naJOEnUYEfCgLPzscxyopw" name="AllArgsConstructor"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_naM4cHUYEfCgLPzscxyopw" base_Element="_naLDQHUYEfCgLPzscxyopw">
+    <annotations xmi:id="_naM4cXUYEfCgLPzscxyopw" name="Data"/>
+    <annotations xmi:id="_naM4cnUYEfCgLPzscxyopw" name="AllArgsConstructor"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_naOGkHUYEfCgLPzscxyopw" base_Element="_nZ9n4HUYEfCgLPzscxyopw">
+    <annotations xmi:id="_naPUsHUYEfCgLPzscxyopw" name="Data"/>
+    <annotations xmi:id="_naPUsXUYEfCgLPzscxyopw" name="AllArgsConstructor"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_naa64HUYEfCgLPzscxyopw" base_Element="_naZswHUYEfCgLPzscxyopw">
+    <annotations xmi:id="_naa64XUYEfCgLPzscxyopw" name="Data"/>
+    <annotations xmi:id="_nabh8HUYEfCgLPzscxyopw" name="AllArgsConstructor"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nacJAHUYEfCgLPzscxyopw" base_Element="_naZFsHUYEfCgLPzscxyopw">
+    <annotations xmi:id="_nacwEHUYEfCgLPzscxyopw" name="Data"/>
+    <annotations xmi:id="_nacwEXUYEfCgLPzscxyopw" name="AllArgsConstructor"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nad-MHUYEfCgLPzscxyopw" base_Element="_nZvlcHUYEfCgLPzscxyopw">
+    <annotations xmi:id="_nad-MXUYEfCgLPzscxyopw" name="Data"/>
+    <annotations xmi:id="_nad-MnUYEfCgLPzscxyopw" name="AllArgsConstructor"/>
+    <annotations xmi:id="_naelQHUYEfCgLPzscxyopw" name="Document">
+      <annotationParameters xmi:id="_naelQXUYEfCgLPzscxyopw" name="collection" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEUzinUYEfCgLPzscxyopw" value="&quot;orders&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_na1KkHUYEfCgLPzscxyopw" base_Element="_nazVYHUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Annotations xmi:id="_na2_wHUYEfCgLPzscxyopw" base_Element="_na1xoHUYEfCgLPzscxyopw">
+    <annotations xmi:id="_na3m0HUYEfCgLPzscxyopw" name="Query">
+      <annotationParameters xmi:id="_na3m0XUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEYd5HUYEfCgLPzscxyopw" value="&quot;{\&quot;ordered_by\&quot;: ?0}&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_na5cAHUYEfCgLPzscxyopw" base_Element="_na4N4HUYEfCgLPzscxyopw">
+    <annotations xmi:id="_na5cAXUYEfCgLPzscxyopw" name="Query">
+      <annotationParameters xmi:id="_na5cAnUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEYd5XUYEfCgLPzscxyopw" value="&quot;{'order_status': ?0}&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_na7RMHUYEfCgLPzscxyopw" base_Element="_na6DEHUYEfCgLPzscxyopw">
+    <annotations xmi:id="_na74QHUYEfCgLPzscxyopw" name="Query">
+      <annotationParameters xmi:id="_na74QXUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEYd5nUYEfCgLPzscxyopw" value="&quot;{'billing_details.payment_status': ?0}&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_na9GYHUYEfCgLPzscxyopw" base_Element="_na74QnUYEfCgLPzscxyopw">
+    <annotations xmi:id="_na9tcHUYEfCgLPzscxyopw" name="Query">
+      <annotationParameters xmi:id="_na9tcXUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEYd53UYEfCgLPzscxyopw" value="&quot;{'billing_details.approval_status': ?0}&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_na-7kHUYEfCgLPzscxyopw" base_Element="_na9tcnUYEfCgLPzscxyopw">
+    <annotations xmi:id="_na-7kXUYEfCgLPzscxyopw" name="Query">
+      <annotationParameters xmi:id="_na-7knUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEYd6HUYEfCgLPzscxyopw" value="&quot;{'ordered_by': ?0}&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nbAJsHUYEfCgLPzscxyopw" base_Element="_nazVYHUYEfCgLPzscxyopw">
+    <annotations xmi:id="_nbAJsXUYEfCgLPzscxyopw" name="Repository"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_nbMW8HUYEfCgLPzscxyopw" base_Element="_nbLI0HUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Annotations xmi:id="_nbNlEXUYEfCgLPzscxyopw" base_Element="_nbM-AHUYEfCgLPzscxyopw">
+    <annotations xmi:id="_nbOMIHUYEfCgLPzscxyopw" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nbPaQHUYEfCgLPzscxyopw" base_Element="_nbOMIXUYEfCgLPzscxyopw">
+    <annotations xmi:id="_nbPaQXUYEfCgLPzscxyopw" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nbQoYHUYEfCgLPzscxyopw" base_Element="_nbQBUHUYEfCgLPzscxyopw">
+    <annotations xmi:id="_nbQoYXUYEfCgLPzscxyopw" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nbSdkHUYEfCgLPzscxyopw" base_Element="_nbR2gHUYEfCgLPzscxyopw">
+    <annotations xmi:id="_nbTEoHUYEfCgLPzscxyopw" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nbTrsHUYEfCgLPzscxyopw" base_Element="_nbTEoXUYEfCgLPzscxyopw">
+    <annotations xmi:id="_nbTrsXUYEfCgLPzscxyopw" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nbVg4HUYEfCgLPzscxyopw" base_Element="_nbUSwHUYEfCgLPzscxyopw">
+    <annotations xmi:id="_nbVg4XUYEfCgLPzscxyopw" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nbXWEHUYEfCgLPzscxyopw" base_Element="_nbWH8HUYEfCgLPzscxyopw">
+    <annotations xmi:id="_nbXWEXUYEfCgLPzscxyopw" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nbYkMHUYEfCgLPzscxyopw" base_Element="_nbX9IHUYEfCgLPzscxyopw">
+    <annotations xmi:id="_nbYkMXUYEfCgLPzscxyopw" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nbZLQHUYEfCgLPzscxyopw" base_Element="_nbLI0HUYEfCgLPzscxyopw">
+    <annotations xmi:id="_nbZLQXUYEfCgLPzscxyopw" name="Service"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_nbf48HUYEfCgLPzscxyopw" base_Element="_nbeDwHUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:StyledElement xmi:id="_nbhHEHUYEfCgLPzscxyopw" base_Element="_nbggAHUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:StyledElement xmi:id="_nbiVMHUYEfCgLPzscxyopw" base_Element="_nbhHEXUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:StyledElement xmi:id="_nbi8QHUYEfCgLPzscxyopw" base_Element="_nbiVMXUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:StyledElement xmi:id="_nbi8QnUYEfCgLPzscxyopw" base_Element="_nbi8QXUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:StyledElement xmi:id="_nbjjUHUYEfCgLPzscxyopw" base_Element="_nbi8Q3UYEfCgLPzscxyopw"/>
+  <UMLLabProfile:StyledElement xmi:id="_nbjjUnUYEfCgLPzscxyopw" base_Element="_nbjjUXUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Annotations xmi:id="_nbkxcHUYEfCgLPzscxyopw" base_Element="_nbjjU3UYEfCgLPzscxyopw">
+    <annotations xmi:id="_nbkxcXUYEfCgLPzscxyopw" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nblYgXUYEfCgLPzscxyopw" base_Element="_nblYgHUYEfCgLPzscxyopw">
+    <annotations xmi:id="_nbl_kHUYEfCgLPzscxyopw" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nbl_knUYEfCgLPzscxyopw" base_Element="_nbl_kXUYEfCgLPzscxyopw">
+    <annotations xmi:id="_nbmmoHUYEfCgLPzscxyopw" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nbnNsHUYEfCgLPzscxyopw" base_Element="_nbmmoXUYEfCgLPzscxyopw">
+    <annotations xmi:id="_nbnNsXUYEfCgLPzscxyopw" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nbn0wHUYEfCgLPzscxyopw" base_Element="_nbnNsnUYEfCgLPzscxyopw">
+    <annotations xmi:id="_nbn0wXUYEfCgLPzscxyopw" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nbob0XUYEfCgLPzscxyopw" base_Element="_nbob0HUYEfCgLPzscxyopw">
+    <annotations xmi:id="_nbob0nUYEfCgLPzscxyopw" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nbpC4XUYEfCgLPzscxyopw" base_Element="_nbpC4HUYEfCgLPzscxyopw">
+    <annotations xmi:id="_nbpC4nUYEfCgLPzscxyopw" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nbpp8XUYEfCgLPzscxyopw" base_Element="_nbpp8HUYEfCgLPzscxyopw">
+    <annotations xmi:id="_nbpp8nUYEfCgLPzscxyopw" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nbqRAXUYEfCgLPzscxyopw" base_Element="_nbqRAHUYEfCgLPzscxyopw">
+    <annotations xmi:id="_nbqRAnUYEfCgLPzscxyopw" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nbq4EHUYEfCgLPzscxyopw" base_Element="_nbeDwHUYEfCgLPzscxyopw">
+    <annotations xmi:id="_nbq4EXUYEfCgLPzscxyopw" name="WebMvcTest">
+      <annotationParameters xmi:id="_nbq4EnUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEZE8nUYEfCgLPzscxyopw" value="OrderController.class"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_nbwXoHUYEfCgLPzscxyopw" base_Element="_nbvJgHUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Annotations xmi:id="_nbw-sHUYEfCgLPzscxyopw" base_Element="_nbwXoXUYEfCgLPzscxyopw">
+    <annotations xmi:id="_nbw-sXUYEfCgLPzscxyopw" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nbxlwHUYEfCgLPzscxyopw" base_Element="_nbvJgHUYEfCgLPzscxyopw">
+    <annotations xmi:id="_nbxlwXUYEfCgLPzscxyopw" name="SpringBootTest"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Reference xmi:id="_oCm8QHUYEfCgLPzscxyopw" base_Element="_oCluIHUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oCoxcHUYEfCgLPzscxyopw" base_Element="_oCnjUHUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oCpYgHUYEfCgLPzscxyopw" base_Element="_oCoxcXUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oCqmoHUYEfCgLPzscxyopw" base_Element="_oCp_kHUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oCr0wHUYEfCgLPzscxyopw" base_Element="_oCrNsHUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oCtC4HUYEfCgLPzscxyopw" base_Element="_oCsb0HUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oCtp8HUYEfCgLPzscxyopw" base_Element="_oCtC4XUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oCuRAHUYEfCgLPzscxyopw" base_Element="_oCtp8XUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oCu4EHUYEfCgLPzscxyopw" base_Element="_oCuRAXUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Generics xmi:id="_oCwtQHUYEfCgLPzscxyopw" genericsValue="OrderEO" base_Element="_oCwGMHUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Annotations xmi:id="_oCxUUHUYEfCgLPzscxyopw" base_Element="_oCwGMXUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oCxUUXUYEfCgLPzscxyopw" name="Valid"/>
+    <annotations xmi:id="_oCxUUnUYEfCgLPzscxyopw" name="RequestBody"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oCxUU3UYEfCgLPzscxyopw" base_Element="_oCwGMHUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oCx7YHUYEfCgLPzscxyopw" name="PostMapping">
+      <annotationParameters xmi:id="_oCx7YXUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEUzh3UYEfCgLPzscxyopw" value="&quot;/create&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_oCyicHUYEfCgLPzscxyopw" genericsValue="OrderEO" base_Element="_oCx7YnUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Annotations xmi:id="_oCzJgHUYEfCgLPzscxyopw" base_Element="_oCx7Y3UYEfCgLPzscxyopw">
+    <annotations xmi:id="_oCzJgXUYEfCgLPzscxyopw" name="PathVariable"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oCzJgnUYEfCgLPzscxyopw" base_Element="_oCx7ZHUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oCzJg3UYEfCgLPzscxyopw" name="Valid"/>
+    <annotations xmi:id="_oCzJhHUYEfCgLPzscxyopw" name="RequestBody"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oCzwkHUYEfCgLPzscxyopw" base_Element="_oCx7YnUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oCzwkXUYEfCgLPzscxyopw" name="PutMapping">
+      <annotationParameters xmi:id="_oCzwknUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEUziHUYEfCgLPzscxyopw" value="&quot;/update/{id}&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Reference xmi:id="_oC1lwHUYEfCgLPzscxyopw" base_Element="_oC0-sHUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oC2M0HUYEfCgLPzscxyopw" base_Element="_oC1lwXUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oC2z4HUYEfCgLPzscxyopw" base_Element="_oC2M0XUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oC3a8HUYEfCgLPzscxyopw" base_Element="_oC2z4XUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oC3a8nUYEfCgLPzscxyopw" base_Element="_oC3a8XUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oC4pEHUYEfCgLPzscxyopw" base_Element="_oC4CAHUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oC5QIHUYEfCgLPzscxyopw" base_Element="_oC4pEXUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oDE2UHUYEfCgLPzscxyopw" base_Element="_oDEPQHUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oDFdYHUYEfCgLPzscxyopw" base_Element="_oDE2UXUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oDGEcHUYEfCgLPzscxyopw" base_Element="_oDFdYXUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oDH5oXUYEfCgLPzscxyopw" base_Element="_oDH5oHUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Annotations xmi:id="_oDJHw3UYEfCgLPzscxyopw" base_Element="_oDJHwHUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oDJHxHUYEfCgLPzscxyopw" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oDJu1HUYEfCgLPzscxyopw" base_Element="_oDJu0HUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oDKV4HUYEfCgLPzscxyopw" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Reference xmi:id="_oDLkAHUYEfCgLPzscxyopw" base_Element="_oDK88HUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oDMLEHUYEfCgLPzscxyopw" base_Element="_oDLkAXUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oDMLEnUYEfCgLPzscxyopw" base_Element="_oDMLEXUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oDMyIXUYEfCgLPzscxyopw" base_Element="_oDMyIHUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oDNZMXUYEfCgLPzscxyopw" base_Element="_oDNZMHUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oDOAQHUYEfCgLPzscxyopw" base_Element="_oDNZMnUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oDOnUHUYEfCgLPzscxyopw" base_Element="_oDOAQXUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oDPOYHUYEfCgLPzscxyopw" base_Element="_oDOnUXUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oDP1cHUYEfCgLPzscxyopw" base_Element="_oDPOYXUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oDQcgHUYEfCgLPzscxyopw" base_Element="_oDP1cXUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oDQcgnUYEfCgLPzscxyopw" base_Element="_oDQcgXUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oDRqoHUYEfCgLPzscxyopw" base_Element="_oDRDkXUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oDSRsHUYEfCgLPzscxyopw" base_Element="_oDRqoXUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oDS4wHUYEfCgLPzscxyopw" base_Element="_oDSRsnUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oDS4w3UYEfCgLPzscxyopw" base_Element="_oDS4wnUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oDTf0HUYEfCgLPzscxyopw" base_Element="_oDS4xHUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oDV8EHUYEfCgLPzscxyopw" base_Element="_oDVVAHUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oDcCsnUYEfCgLPzscxyopw" base_Element="_oDcCsXUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Generics xmi:id="_oDklkHUYEfCgLPzscxyopw" genericsValue="OrderEO, String" base_Element="_oDj-gHUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oDlzsXUYEfCgLPzscxyopw" base_Element="_oDlzsHUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Annotations xmi:id="_oDqFIHUYEfCgLPzscxyopw" base_Element="_oDpeEHUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oDqFIXUYEfCgLPzscxyopw" name="Autowired"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oDr6UHUYEfCgLPzscxyopw" base_Element="_oDrTQHUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oDr6UXUYEfCgLPzscxyopw" name="Id"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oDshYHUYEfCgLPzscxyopw" base_Element="_oDr6UnUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oDshYXUYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oDtIcHUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEUzi3UYEfCgLPzscxyopw" value="&quot;ordered_by&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oDtIcXUYEfCgLPzscxyopw" name="NotBlank">
+      <annotationParameters xmi:id="_oDtIcnUYEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEUzjHUYEfCgLPzscxyopw" value="&quot;Ordered by user ID is required&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oDtvgHUYEfCgLPzscxyopw" base_Element="_oDtIc3UYEfCgLPzscxyopw">
+    <annotations xmi:id="_oDtvgXUYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oDtvgnUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEUzjXUYEfCgLPzscxyopw" value="&quot;order_date&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oDtvg3UYEfCgLPzscxyopw" name="NotNull">
+      <annotationParameters xmi:id="_oDtvhHUYEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEVakHUYEfCgLPzscxyopw" value="&quot;Order date is required&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oDuWkHUYEfCgLPzscxyopw" base_Element="_oDtvhXUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oDuWkXUYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oDuWknUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEVakXUYEfCgLPzscxyopw" value="&quot;order_items&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oDuWk3UYEfCgLPzscxyopw" name="Valid"/>
+    <annotations xmi:id="_oDuWlHUYEfCgLPzscxyopw" name="NotEmpty">
+      <annotationParameters xmi:id="_oDuWlXUYEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEVaknUYEfCgLPzscxyopw" value="&quot;Order must have at least one item&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oDu9oHUYEfCgLPzscxyopw" base_Element="_oDuWlnUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oDu9oXUYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oDu9onUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEVak3UYEfCgLPzscxyopw" value="&quot;prescription&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oDu9o3UYEfCgLPzscxyopw" name="Valid"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oDvksHUYEfCgLPzscxyopw" base_Element="_oDu9pHUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oDvksXUYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oDvksnUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEValHUYEfCgLPzscxyopw" value="&quot;billing_details&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oDvks3UYEfCgLPzscxyopw" name="Valid"/>
+    <annotations xmi:id="_oDvktHUYEfCgLPzscxyopw" name="NotNull">
+      <annotationParameters xmi:id="_oDvktXUYEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEValXUYEfCgLPzscxyopw" value="&quot;Billing details are required&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oDwLwHUYEfCgLPzscxyopw" base_Element="_oDvktnUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oDwLwXUYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oDwLwnUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEValnUYEfCgLPzscxyopw" value="&quot;order_status&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oDwLw3UYEfCgLPzscxyopw" name="NotBlank">
+      <annotationParameters xmi:id="_oDwLxHUYEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEVal3UYEfCgLPzscxyopw" value="&quot;Order status is required&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oDwLxnUYEfCgLPzscxyopw" base_Element="_oDwLxXUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oDwLx3UYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oDwLyHUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEVamHUYEfCgLPzscxyopw" value="&quot;order_tracking&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oDwy0HUYEfCgLPzscxyopw" name="Valid"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oDwy0nUYEfCgLPzscxyopw" base_Element="_oDwy0XUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oDwy03UYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oDwy1HUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEVamXUYEfCgLPzscxyopw" value="&quot;medicine_id&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oDwy1XUYEfCgLPzscxyopw" name="NotBlank">
+      <annotationParameters xmi:id="_oDxZ4HUYEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEVamnUYEfCgLPzscxyopw" value="&quot;Medicine ID is required&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oDxZ4nUYEfCgLPzscxyopw" base_Element="_oDxZ4XUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oDxZ43UYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oDxZ5HUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEVam3UYEfCgLPzscxyopw" value="&quot;requested_quantity&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oDxZ5XUYEfCgLPzscxyopw" name="Positive">
+      <annotationParameters xmi:id="_oDxZ5nUYEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEVanHUYEfCgLPzscxyopw" value="&quot;Requested quantity must be positive&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oDyA8HUYEfCgLPzscxyopw" base_Element="_oDxZ53UYEfCgLPzscxyopw">
+    <annotations xmi:id="_oDyA8XUYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oDyA8nUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEVanXUYEfCgLPzscxyopw" value="&quot;approved_quantity&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oDyA83UYEfCgLPzscxyopw" name="PositiveOrZero">
+      <annotationParameters xmi:id="_oDyA9HUYEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEVannUYEfCgLPzscxyopw" value="&quot;Approved quantity must be non-negative&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oDyoAHUYEfCgLPzscxyopw" base_Element="_oDyA9XUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oDyoAXUYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oDyoAnUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEVan3UYEfCgLPzscxyopw" value="&quot;unit_price&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oDyoA3UYEfCgLPzscxyopw" name="Positive">
+      <annotationParameters xmi:id="_oDyoBHUYEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEVaoHUYEfCgLPzscxyopw" value="&quot;Unit price must be positive&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oDyoBnUYEfCgLPzscxyopw" base_Element="_oDyoBXUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oDzPEHUYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oDzPEXUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEWBoHUYEfCgLPzscxyopw" value="&quot;total_requested_price&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oDzPEnUYEfCgLPzscxyopw" name="Positive">
+      <annotationParameters xmi:id="_oDzPE3UYEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEWBoXUYEfCgLPzscxyopw" value="&quot;Total requested price must be positive&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oDzPFXUYEfCgLPzscxyopw" base_Element="_oDzPFHUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oDzPFnUYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oDzPF3UYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEWBonUYEfCgLPzscxyopw" value="&quot;total_approved_price&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oDzPGHUYEfCgLPzscxyopw" name="PositiveOrZero">
+      <annotationParameters xmi:id="_oDz2IHUYEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEWBo3UYEfCgLPzscxyopw" value="&quot;Total approved price must be non-negative&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oDz2InUYEfCgLPzscxyopw" base_Element="_oDz2IXUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oD0dMHUYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oD0dMXUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEWBpHUYEfCgLPzscxyopw" value="&quot;document&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oD0dMnUYEfCgLPzscxyopw" name="Valid"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oD0dNHUYEfCgLPzscxyopw" base_Element="_oD0dM3UYEfCgLPzscxyopw">
+    <annotations xmi:id="_oD0dNXUYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oD0dNnUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEWBpXUYEfCgLPzscxyopw" value="&quot;name&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oD0dN3UYEfCgLPzscxyopw" name="NotBlank">
+      <annotationParameters xmi:id="_oD0dOHUYEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEWBpnUYEfCgLPzscxyopw" value="&quot;Document name is required&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oD1EQXUYEfCgLPzscxyopw" base_Element="_oD1EQHUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oD1EQnUYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oD1EQ3UYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEWBp3UYEfCgLPzscxyopw" value="&quot;type&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oD1ERHUYEfCgLPzscxyopw" name="NotBlank">
+      <annotationParameters xmi:id="_oD1ERXUYEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEWBqHUYEfCgLPzscxyopw" value="&quot;Document type is required&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oD1rUHUYEfCgLPzscxyopw" base_Element="_oD1ERnUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oD1rUXUYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oD1rUnUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEWBqXUYEfCgLPzscxyopw" value="&quot;size&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oD1rU3UYEfCgLPzscxyopw" name="Positive">
+      <annotationParameters xmi:id="_oD1rVHUYEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEWBqnUYEfCgLPzscxyopw" value="&quot;Document size must be positive&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oD2SYHUYEfCgLPzscxyopw" base_Element="_oD1rVXUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oD2SYXUYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oD2SYnUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEWBq3UYEfCgLPzscxyopw" value="&quot;data&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oD2SY3UYEfCgLPzscxyopw" name="NotBlank">
+      <annotationParameters xmi:id="_oD2SZHUYEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEWBrHUYEfCgLPzscxyopw" value="&quot;Document data is required&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oD25cHUYEfCgLPzscxyopw" base_Element="_oD2SZXUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oD25cXUYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oD25cnUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEWBrXUYEfCgLPzscxyopw" value="&quot;subtotal_requested&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oD25c3UYEfCgLPzscxyopw" name="Positive">
+      <annotationParameters xmi:id="_oD25dHUYEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEWBrnUYEfCgLPzscxyopw" value="&quot;Subtotal requested must be positive&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oD3ggHUYEfCgLPzscxyopw" base_Element="_oD25dXUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oD3ggXUYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oD3ggnUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEWBr3UYEfCgLPzscxyopw" value="&quot;subtotal_approved&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oD3gg3UYEfCgLPzscxyopw" name="PositiveOrZero">
+      <annotationParameters xmi:id="_oD3ghHUYEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEWosHUYEfCgLPzscxyopw" value="&quot;Subtotal approved must be non-negative&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oD4HkHUYEfCgLPzscxyopw" base_Element="_oD3ghXUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oD4HkXUYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oD4HknUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEWosXUYEfCgLPzscxyopw" value="&quot;applied_offers&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oD4Hk3UYEfCgLPzscxyopw" name="Valid"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oD4HlXUYEfCgLPzscxyopw" base_Element="_oD4HlHUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oD4uoHUYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oD4uoXUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEWosnUYEfCgLPzscxyopw" value="&quot;total_amount_approved&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oD4uonUYEfCgLPzscxyopw" name="PositiveOrZero">
+      <annotationParameters xmi:id="_oD4uo3UYEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEWos3UYEfCgLPzscxyopw" value="&quot;Total amount approved must be non-negative&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oD4upXUYEfCgLPzscxyopw" base_Element="_oD4upHUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oD5VsHUYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oD5VsXUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEWotHUYEfCgLPzscxyopw" value="&quot;gst_calculation&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oD5VsnUYEfCgLPzscxyopw" name="Valid"/>
+    <annotations xmi:id="_oD5Vs3UYEfCgLPzscxyopw" name="NotNull">
+      <annotationParameters xmi:id="_oD5VtHUYEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEWotXUYEfCgLPzscxyopw" value="&quot;GST calculation is required&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oD58wHUYEfCgLPzscxyopw" base_Element="_oD5VtXUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oD58wXUYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oD58wnUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEWotnUYEfCgLPzscxyopw" value="&quot;final_total&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oD58w3UYEfCgLPzscxyopw" name="Valid"/>
+    <annotations xmi:id="_oD58xHUYEfCgLPzscxyopw" name="NotNull">
+      <annotationParameters xmi:id="_oD58xXUYEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEWot3UYEfCgLPzscxyopw" value="&quot;Final total is required&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oD58x3UYEfCgLPzscxyopw" base_Element="_oD58xnUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oD6j0HUYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oD6j0XUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEWouHUYEfCgLPzscxyopw" value="&quot;approval_status&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oD6j0nUYEfCgLPzscxyopw" name="NotBlank">
+      <annotationParameters xmi:id="_oD6j03UYEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEWouXUYEfCgLPzscxyopw" value="&quot;Approval status is required&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oD6j1XUYEfCgLPzscxyopw" base_Element="_oD6j1HUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oD6j1nUYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oD6j13UYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEWounUYEfCgLPzscxyopw" value="&quot;payment_status&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oD7K4HUYEfCgLPzscxyopw" name="NotBlank">
+      <annotationParameters xmi:id="_oD7K4XUYEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEWou3UYEfCgLPzscxyopw" value="&quot;Payment status is required&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oD7x8HUYEfCgLPzscxyopw" base_Element="_oD7K43UYEfCgLPzscxyopw">
+    <annotations xmi:id="_oD7x8XUYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oD7x8nUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEWovHUYEfCgLPzscxyopw" value="&quot;offer_id&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oD7x83UYEfCgLPzscxyopw" name="NotBlank">
+      <annotationParameters xmi:id="_oD7x9HUYEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEWovXUYEfCgLPzscxyopw" value="&quot;Offer ID is required&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oD7x9nUYEfCgLPzscxyopw" base_Element="_oD7x9XUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oD8ZAHUYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oD8ZAXUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEWovnUYEfCgLPzscxyopw" value="&quot;discount_amount&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oD8ZAnUYEfCgLPzscxyopw" name="PositiveOrZero">
+      <annotationParameters xmi:id="_oD8ZA3UYEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEWov3UYEfCgLPzscxyopw" value="&quot;Discount amount must be non-negative&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oD8ZBXUYEfCgLPzscxyopw" base_Element="_oD8ZBHUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oD8ZBnUYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oD8ZB3UYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEWowHUYEfCgLPzscxyopw" value="&quot;discount_type&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oD9AEHUYEfCgLPzscxyopw" name="NotBlank">
+      <annotationParameters xmi:id="_oD9AEXUYEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEXPwHUYEfCgLPzscxyopw" value="&quot;Discount type is required&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oD9AE3UYEfCgLPzscxyopw" base_Element="_oD9AEnUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oD9AFHUYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oD9AFXUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEXPwXUYEfCgLPzscxyopw" value="&quot;discount_percentage&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oD9AFnUYEfCgLPzscxyopw" name="Min">
+      <annotationParameters xmi:id="_oD9AF3UYEfCgLPzscxyopw" name="value" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEXPwnUYEfCgLPzscxyopw" value="0"/>
+      </annotationParameters>
+      <annotationParameters xmi:id="_oD9AGHUYEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEXPw3UYEfCgLPzscxyopw" value="&quot;Discount percentage must be at least 0&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oD9nIHUYEfCgLPzscxyopw" name="Max">
+      <annotationParameters xmi:id="_oD9nIXUYEfCgLPzscxyopw" name="value" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEXPxHUYEfCgLPzscxyopw" value="100"/>
+      </annotationParameters>
+      <annotationParameters xmi:id="_oD9nInUYEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEXPxXUYEfCgLPzscxyopw" value="&quot;Discount percentage must be at most 100&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oD-OMHUYEfCgLPzscxyopw" base_Element="_oD9nI3UYEfCgLPzscxyopw">
+    <annotations xmi:id="_oD-OMXUYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oD-OMnUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEXPxnUYEfCgLPzscxyopw" value="&quot;gst_rate&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oD-OM3UYEfCgLPzscxyopw" name="DecimalMin">
+      <annotationParameters xmi:id="_oD-ONHUYEfCgLPzscxyopw" name="value" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEXPx3UYEfCgLPzscxyopw" value="&quot;0.0&quot;"/>
+      </annotationParameters>
+      <annotationParameters xmi:id="_oD-ONXUYEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEXPyHUYEfCgLPzscxyopw" value="&quot;GST rate must be non-negative&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oD-ONnUYEfCgLPzscxyopw" name="DecimalMax">
+      <annotationParameters xmi:id="_oD-ON3UYEfCgLPzscxyopw" name="value" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEXPyXUYEfCgLPzscxyopw" value="&quot;1.0&quot;"/>
+      </annotationParameters>
+      <annotationParameters xmi:id="_oD-OOHUYEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEXPynUYEfCgLPzscxyopw" value="&quot;GST rate must be at most 1.0&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oD-1QHUYEfCgLPzscxyopw" base_Element="_oD-OOXUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oD-1QXUYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oD-1QnUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEXPy3UYEfCgLPzscxyopw" value="&quot;gst_type&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oD-1Q3UYEfCgLPzscxyopw" name="NotBlank">
+      <annotationParameters xmi:id="_oD-1RHUYEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEXPzHUYEfCgLPzscxyopw" value="&quot;GST type is required&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oD-1RnUYEfCgLPzscxyopw" base_Element="_oD-1RXUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oD-1R3UYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oD_cUHUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEX20HUYEfCgLPzscxyopw" value="&quot;cgst_amount&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oD_cUXUYEfCgLPzscxyopw" name="PositiveOrZero">
+      <annotationParameters xmi:id="_oD_cUnUYEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEX20XUYEfCgLPzscxyopw" value="&quot;CGST amount must be non-negative&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oD_cVHUYEfCgLPzscxyopw" base_Element="_oD_cU3UYEfCgLPzscxyopw">
+    <annotations xmi:id="_oD_cVXUYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oD_cVnUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEX20nUYEfCgLPzscxyopw" value="&quot;sgst_amount&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oD_cV3UYEfCgLPzscxyopw" name="PositiveOrZero">
+      <annotationParameters xmi:id="_oD_cWHUYEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEX203UYEfCgLPzscxyopw" value="&quot;SGST amount must be non-negative&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oEADYHUYEfCgLPzscxyopw" base_Element="_oD_cWXUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oEADYXUYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oEADYnUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEX21HUYEfCgLPzscxyopw" value="&quot;total_gst_amount&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oEADY3UYEfCgLPzscxyopw" name="PositiveOrZero">
+      <annotationParameters xmi:id="_oEADZHUYEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEX21XUYEfCgLPzscxyopw" value="&quot;Total GST amount must be non-negative&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oEAqcHUYEfCgLPzscxyopw" base_Element="_oEADZXUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oEAqcXUYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oEAqcnUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEX21nUYEfCgLPzscxyopw" value="&quot;subtotal_after_discount&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oEAqc3UYEfCgLPzscxyopw" name="PositiveOrZero">
+      <annotationParameters xmi:id="_oEAqdHUYEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEX213UYEfCgLPzscxyopw" value="&quot;Subtotal after discount must be non-negative&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oEBRgHUYEfCgLPzscxyopw" base_Element="_oEAqdXUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oEBRgXUYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oEBRgnUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEX22HUYEfCgLPzscxyopw" value="&quot;gst_total&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oEBRg3UYEfCgLPzscxyopw" name="PositiveOrZero">
+      <annotationParameters xmi:id="_oEBRhHUYEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEX22XUYEfCgLPzscxyopw" value="&quot;GST total must be non-negative&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oEB4kHUYEfCgLPzscxyopw" base_Element="_oEBRhXUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oEB4kXUYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oEB4knUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEX22nUYEfCgLPzscxyopw" value="&quot;grand_total&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oEB4k3UYEfCgLPzscxyopw" name="PositiveOrZero">
+      <annotationParameters xmi:id="_oEB4lHUYEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEX223UYEfCgLPzscxyopw" value="&quot;Grand total must be non-negative&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oECfoHUYEfCgLPzscxyopw" base_Element="_oEB4lXUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oECfoXUYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oECfonUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEX23HUYEfCgLPzscxyopw" value="&quot;name&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oECfo3UYEfCgLPzscxyopw" name="NotBlank">
+      <annotationParameters xmi:id="_oECfpHUYEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEX23XUYEfCgLPzscxyopw" value="&quot;Document name is required&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oECfpnUYEfCgLPzscxyopw" base_Element="_oECfpXUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oECfp3UYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oECfqHUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEX23nUYEfCgLPzscxyopw" value="&quot;type&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oECfqXUYEfCgLPzscxyopw" name="NotBlank">
+      <annotationParameters xmi:id="_oECfqnUYEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEX233UYEfCgLPzscxyopw" value="&quot;Document type is required&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oEDtwXUYEfCgLPzscxyopw" base_Element="_oEDtwHUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oEDtwnUYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oEDtw3UYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEX24HUYEfCgLPzscxyopw" value="&quot;size&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oEDtxHUYEfCgLPzscxyopw" name="Positive">
+      <annotationParameters xmi:id="_oEDtxXUYEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEX24XUYEfCgLPzscxyopw" value="&quot;Document size must be positive&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oEEU0HUYEfCgLPzscxyopw" base_Element="_oEDtxnUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oEEU0XUYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oEEU0nUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEX24nUYEfCgLPzscxyopw" value="&quot;data&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oEEU03UYEfCgLPzscxyopw" name="NotBlank">
+      <annotationParameters xmi:id="_oEEU1HUYEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEX243UYEfCgLPzscxyopw" value="&quot;Document data is required&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oEGKAHUYEfCgLPzscxyopw" base_Element="_oEFi8HUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oEGKAXUYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oEGKAnUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEX25HUYEfCgLPzscxyopw" value="&quot;stage_history&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oEGKA3UYEfCgLPzscxyopw" name="NotEmpty">
+      <annotationParameters xmi:id="_oEGKBHUYEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEX25XUYEfCgLPzscxyopw" value="&quot;Stage history cannot be empty&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oEGKBXUYEfCgLPzscxyopw" name="Valid"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oEGxEHUYEfCgLPzscxyopw" base_Element="_oEGKBnUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oEGxEXUYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oEGxEnUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEYd4HUYEfCgLPzscxyopw" value="&quot;stage&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oEGxE3UYEfCgLPzscxyopw" name="NotBlank">
+      <annotationParameters xmi:id="_oEGxFHUYEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEYd4XUYEfCgLPzscxyopw" value="&quot;Stage is required&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oEHYIHUYEfCgLPzscxyopw" base_Element="_oEGxFXUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oEHYIXUYEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_oEHYInUYEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEYd4nUYEfCgLPzscxyopw" value="&quot;timestamp&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_oEHYI3UYEfCgLPzscxyopw" name="NotNull">
+      <annotationParameters xmi:id="_oEHYJHUYEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_oEYd43UYEfCgLPzscxyopw" value="&quot;Timestamp is required&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oEJ0YXUYEfCgLPzscxyopw" base_Element="_oEJ0YHUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oEKbcHUYEfCgLPzscxyopw" name="Autowired"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oELCgHUYEfCgLPzscxyopw" base_Element="_oEKbcXUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oELCgXUYEfCgLPzscxyopw" name="Autowired"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oELCg3UYEfCgLPzscxyopw" base_Element="_oELCgnUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oELChHUYEfCgLPzscxyopw" name="Autowired"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_oELChnUYEfCgLPzscxyopw" base_Element="_oELChXUYEfCgLPzscxyopw">
+    <annotations xmi:id="_oELCh3UYEfCgLPzscxyopw" name="MockBean"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Reference xmi:id="_oEi18HUYEfCgLPzscxyopw" base_Element="_oEiO4HUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oEkEEHUYEfCgLPzscxyopw" base_Element="_oEjdAHUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oEkrIHUYEfCgLPzscxyopw" base_Element="_oEkEEXUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oEl5QHUYEfCgLPzscxyopw" base_Element="_oElSMHUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oEmgUHUYEfCgLPzscxyopw" base_Element="_oEl5QXUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oEnHYHUYEfCgLPzscxyopw" base_Element="_oEmgUXUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oEnucHUYEfCgLPzscxyopw" base_Element="_oEnHYXUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oEoVgHUYEfCgLPzscxyopw" base_Element="_oEnucXUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oEo8knUYEfCgLPzscxyopw" base_Element="_oEo8kHUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oEpjonUYEfCgLPzscxyopw" base_Element="_oEpjoHUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oEqxwHUYEfCgLPzscxyopw" base_Element="_oEqKsHUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oEqxw3UYEfCgLPzscxyopw" base_Element="_oEqxwXUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oErY0HUYEfCgLPzscxyopw" base_Element="_oEqxxHUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oEsm8HUYEfCgLPzscxyopw" base_Element="_oEr_4HUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oEtOAHUYEfCgLPzscxyopw" base_Element="_oEsm8XUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oEt1EHUYEfCgLPzscxyopw" base_Element="_oEtOAXUYEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_oEucInUYEfCgLPzscxyopw" base_Element="_oEucIHUYEfCgLPzscxyopw"/>
+</xmi:XMI>

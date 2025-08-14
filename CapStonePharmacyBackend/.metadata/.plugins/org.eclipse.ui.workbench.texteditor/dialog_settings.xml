@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<item key="hasShownOverlayPopupBefore" value="true"/>
+	<section name="java.lang.Class">
+		<item key="replaceBarOpen" value="false"/>
+		<list key="findhistory">
+			<item value="delete"/>
+			<item value="createGstCalculation"/>
+			<item value="All"/>
+			<item value="doc"/>
+			<item value="userid"/>
+			<item value="image"/>
+			<item value="starter"/>
+			<item value="getall"/>
+			<item value="find"/>
+			<item value="PaymentStatus"/>
+			<item value="billing"/>
+			<item value=" billingDetailsPaymentStatus"/>
+			<item value="getal"/>
+			<item value="deleteRoleByName"/>
+		</list>
+	</section>
+	<section name="org.eclipse.ui.texteditor.GotoLineAction$GotoLineDialog_dialogBounds">
+		<item key="DIALOG_X_ORIGIN" value="447"/>
+		<item key="DIALOG_Y_ORIGIN" value="236"/>
+	</section>
+</section>

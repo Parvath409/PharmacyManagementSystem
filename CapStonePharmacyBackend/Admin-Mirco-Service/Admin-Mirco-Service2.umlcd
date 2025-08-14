@@ -1,0 +1,1539 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<com.yattasolutions.uml.diagrams.classifier:ClassDiagram xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:com.yattasolutions.uml.diagrams.classifier="http://ns.yatta-solutions.com/umllab/diagrams/classifier/1.1.0" xmi:id="_ujQioHUUEfCgLPzscxyopw">
+  <modelElement href="Admin-Mirco-Service2.uml#_vQJd0HUUEfCgLPzscxyopw"/>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_wdIOUHUUEfCgLPzscxyopw" sourceAnchor="0.0,178.0" targetAnchor="263.0,70.0" target="_wgRB4HUUEfCgLPzscxyopw" source="_wdI1YHUUEfCgLPzscxyopw">
+    <modelElement href="Admin-Mirco-Service2.uml#_v65D8HUUEfCgLPzscxyopw"/>
+    <stereotypes xmi:id="_wdIOUXUUEfCgLPzscxyopw" name="Reference">
+      <modelElement href="Admin-Mirco-Service2.uml#_v698cHUUEfCgLPzscxyopw"/>
+    </stereotypes>
+    <nameVisual xmi:id="_wdIOUnUUEfCgLPzscxyopw" text="">
+      <visualProperties xmi:id="_xGNnkHUUEfCgLPzscxyopw" position="-13.0,-19.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_wdIOU3UUEfCgLPzscxyopw" aggregationKind="NONE" name="">
+      <modelElement href="Admin-Mirco-Service2.uml#_v65rAHUUEfCgLPzscxyopw"/>
+      <visualProperties xmi:id="_xGMZcXUUEfCgLPzscxyopw" position="-28.0,2.0"/>
+      <visibility xmi:id="_wdIOVHUUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_wdIOVXUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_wdIOVnUUEfCgLPzscxyopw" aggregationKind="NONE" name="employeeRepository" navigable="true">
+      <modelElement href="Admin-Mirco-Service2.uml#_v4f3QHUUEfCgLPzscxyopw"/>
+      <visualProperties xmi:id="_xGNnkXUUEfCgLPzscxyopw" position="-25.0,-86.0"/>
+      <visibility xmi:id="_wdIOV3UUEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_wdIOWHUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_wd2AAHUUEfCgLPzscxyopw" sourceAnchor="192.0,180.0" targetAnchor="267.0,69.0" target="_wg9lcHUUEfCgLPzscxyopw" source="_wd2nEHUUEfCgLPzscxyopw">
+    <modelElement href="Admin-Mirco-Service2.uml#_v6-jgHUUEfCgLPzscxyopw"/>
+    <bendpoints xmi:id="_rNDw83UWEfCgLPzscxyopw" sourceX="1" sourceY="32" targetX="654"/>
+    <stereotypes xmi:id="_wd2AAXUUEfCgLPzscxyopw" name="Reference">
+      <modelElement href="Admin-Mirco-Service2.uml#_v7AYsHUUEfCgLPzscxyopw"/>
+    </stereotypes>
+    <nameVisual xmi:id="_wd2AAnUUEfCgLPzscxyopw" text="">
+      <visualProperties xmi:id="_xGPcwHUUEfCgLPzscxyopw" position="-347.0,2.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_wd2AA3UUEfCgLPzscxyopw" aggregationKind="NONE" name="">
+      <modelElement href="Admin-Mirco-Service2.uml#_v6-jgXUUEfCgLPzscxyopw"/>
+      <visualProperties xmi:id="_xGO1sHUUEfCgLPzscxyopw" position="-216.0,-13.0"/>
+      <visibility xmi:id="_wd2ABHUUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_wd2ABXUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_wd2ABnUUEfCgLPzscxyopw" aggregationKind="NONE" name="rolesRepository" navigable="true">
+      <modelElement href="Admin-Mirco-Service2.uml#_v4jhoHUUEfCgLPzscxyopw"/>
+      <visualProperties xmi:id="_xGQD0HUUEfCgLPzscxyopw" position="80.0,2.0000000000001137"/>
+      <visibility xmi:id="_wd2AB3UUEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_wd2ACHUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_wewmAHUUEfCgLPzscxyopw" sourceAnchor="112.0,305.0" targetAnchor="348.0,0.0" target="_whTjsHUUEfCgLPzscxyopw" source="_we2soHUUEfCgLPzscxyopw">
+    <modelElement href="Admin-Mirco-Service2.uml#_v7Bm0XUUEfCgLPzscxyopw"/>
+    <stereotypes xmi:id="_wexNEHUUEfCgLPzscxyopw" name="Reference">
+      <modelElement href="Admin-Mirco-Service2.uml#_v7DcAHUUEfCgLPzscxyopw"/>
+    </stereotypes>
+    <nameVisual xmi:id="_wexNEXUUEfCgLPzscxyopw" text="">
+      <visualProperties xmi:id="_xGRR8HUUEfCgLPzscxyopw" position="41.0,10.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_wexNEnUUEfCgLPzscxyopw" aggregationKind="NONE" name="">
+      <modelElement href="Admin-Mirco-Service2.uml#_v7Bm0nUUEfCgLPzscxyopw"/>
+      <visualProperties xmi:id="_xGQq4HUUEfCgLPzscxyopw" position="2.0,4.0"/>
+      <visibility xmi:id="_wexNE3UUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_wexNFHUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_wexNFXUUEfCgLPzscxyopw" aggregationKind="NONE" name="roleService" navigable="true">
+      <modelElement href="Admin-Mirco-Service2.uml#_v4nzEHUUEfCgLPzscxyopw"/>
+      <visualProperties xmi:id="_xGRR8XUUEfCgLPzscxyopw" position="-74.0,-49.0"/>
+      <visibility xmi:id="_wexNFnUUEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_wexNF3UUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_we03cHUUEfCgLPzscxyopw" sourceAnchor="0.0,282.0" targetAnchor="135.0,180.0" target="_whvokHUUEfCgLPzscxyopw" source="_we2soHUUEfCgLPzscxyopw">
+    <modelElement href="Admin-Mirco-Service2.uml#_v7EDEHUUEfCgLPzscxyopw"/>
+    <bendpoints xmi:id="_rNDw8nUWEfCgLPzscxyopw" sourceX="-439" targetY="74"/>
+    <stereotypes xmi:id="_we03cXUUEfCgLPzscxyopw" name="Reference">
+      <modelElement href="Admin-Mirco-Service2.uml#_v7KwwHUUEfCgLPzscxyopw"/>
+    </stereotypes>
+    <nameVisual xmi:id="_we03cnUUEfCgLPzscxyopw" text="">
+      <visualProperties xmi:id="_xGSgEHUUEfCgLPzscxyopw" position="1.5,-58.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_we03c3UUEfCgLPzscxyopw" aggregationKind="NONE" name="">
+      <modelElement href="Admin-Mirco-Service2.uml#_v7EDEXUUEfCgLPzscxyopw"/>
+      <visualProperties xmi:id="_xGR5AHUUEfCgLPzscxyopw" position="-68.6875,2.0"/>
+      <visibility xmi:id="_we03dHUUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_we03dXUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_we1egHUUEfCgLPzscxyopw" aggregationKind="NONE" name="employeeService" navigable="true">
+      <modelElement href="Admin-Mirco-Service2.uml#_v4poQHUUEfCgLPzscxyopw"/>
+      <visualProperties xmi:id="_xGTHIHUUEfCgLPzscxyopw" position="68.0,27.0"/>
+      <visibility xmi:id="_we1egXUUEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_we1egnUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_wfrzEHUUEfCgLPzscxyopw" sourceAnchor="0.0,83.0" targetAnchor="271.0,90.0" target="_whvokHUUEfCgLPzscxyopw" source="_wfzu4HUUEfCgLPzscxyopw">
+    <modelElement href="Admin-Mirco-Service2.uml#_v6TOEHUUEfCgLPzscxyopw"/>
+    <nameVisual xmi:id="_wfvdcHUUEfCgLPzscxyopw" text="">
+      <visualProperties xmi:id="_xGUVQHUUEfCgLPzscxyopw" position="3.7999999999999545,-19.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_wfwEgHUUEfCgLPzscxyopw" aggregationKind="NONE" name="allEmployees" navigable="true">
+      <modelElement href="Admin-Mirco-Service2.uml#_vYtj8HUUEfCgLPzscxyopw"/>
+      <visualProperties xmi:id="_xGTuMHUUEfCgLPzscxyopw" position="-64.0,2.0"/>
+      <visibility xmi:id="_wfygwXUUEfCgLPzscxyopw" label="~"/>
+      <cardinality xmi:id="_wfygwHUUEfCgLPzscxyopw" label="1..*" max="-1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_wfwEgXUUEfCgLPzscxyopw" aggregationKind="NONE" name="">
+      <modelElement href="Admin-Mirco-Service2.uml#_v6T1IHUUEfCgLPzscxyopw"/>
+      <visualProperties xmi:id="_xGUVQXUUEfCgLPzscxyopw" position="10.0,-47.0"/>
+      <visibility xmi:id="_wfzH0XUUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_wfzH0HUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:GeneralizationVisual" xmi:id="_whE6MHUUEfCgLPzscxyopw" sourceAnchor="0.0,96.0" targetAnchor="366.0,101.0" dashed="true" superClass="_whTjsHUUEfCgLPzscxyopw" subClass="_wd2nEHUUEfCgLPzscxyopw">
+    <modelElement href="Admin-Mirco-Service2.uml#_v0jLYHUUEfCgLPzscxyopw"/>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:GeneralizationVisual" xmi:id="_whfJ4HUUEfCgLPzscxyopw" sourceAnchor="125.0,0.0" targetAnchor="105.0,180.0" dashed="true" superClass="_whvokHUUEfCgLPzscxyopw" subClass="_wdI1YHUUEfCgLPzscxyopw">
+    <modelElement href="Admin-Mirco-Service2.uml#_v0XlMHUUEfCgLPzscxyopw"/>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_wiEYsHUUEfCgLPzscxyopw" sourceAnchor="139.0,0.0" targetAnchor="200.0,0.0" target="_whTjsHUUEfCgLPzscxyopw" source="_wiR0EHUUEfCgLPzscxyopw">
+    <modelElement href="Admin-Mirco-Service2.uml#_v7hWEHUUEfCgLPzscxyopw"/>
+    <bendpoints xmi:id="_rNDw8HUWEfCgLPzscxyopw" sourceY="-15" targetX="-736" targetY="-352"/>
+    <bendpoints xmi:id="_rNDw8XUWEfCgLPzscxyopw" sourceX="736" sourceY="-15" targetY="-352"/>
+    <stereotypes xmi:id="_wiHcAnUUEfCgLPzscxyopw" name="Reference">
+      <modelElement href="Admin-Mirco-Service2.uml#_v7kZYHUUEfCgLPzscxyopw"/>
+    </stereotypes>
+    <nameVisual xmi:id="_wiG08HUUEfCgLPzscxyopw" text="">
+      <visualProperties xmi:id="_xGWKcHUUEfCgLPzscxyopw" position="-50.0,-19.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_wiHcAHUUEfCgLPzscxyopw" aggregationKind="NONE" name="">
+      <modelElement href="Admin-Mirco-Service2.uml#_v7hWEXUUEfCgLPzscxyopw"/>
+      <visualProperties xmi:id="_xGVjYHUUEfCgLPzscxyopw" position="66.0,-62.0"/>
+      <visibility xmi:id="_wiKfUXUUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_wiKfUHUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_wiHcAXUUEfCgLPzscxyopw" aggregationKind="NONE" name="roleService" navigable="true">
+      <modelElement href="Admin-Mirco-Service2.uml#_v5BbsHUUEfCgLPzscxyopw"/>
+      <visualProperties xmi:id="_xGWxgHUUEfCgLPzscxyopw" position="-113.00000000000011,-45.999999999999886"/>
+      <visibility xmi:id="_wiKfU3UUEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_wiKfUnUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_wiFm0HUUEfCgLPzscxyopw" sourceAnchor="279.0,95.0" targetAnchor="0.0,90.0" target="_whvokHUUEfCgLPzscxyopw" source="_wiR0EHUUEfCgLPzscxyopw">
+    <modelElement href="Admin-Mirco-Service2.uml#_v7lAcHUUEfCgLPzscxyopw"/>
+    <stereotypes xmi:id="_wiIDEXUUEfCgLPzscxyopw" name="Reference">
+      <modelElement href="Admin-Mirco-Service2.uml#_v7sVMHUUEfCgLPzscxyopw"/>
+    </stereotypes>
+    <nameVisual xmi:id="_wiHcA3UUEfCgLPzscxyopw" text="">
+      <visualProperties xmi:id="_xGZNwHUUEfCgLPzscxyopw" position="-15.333333333333314,-19.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_wiHcBHUUEfCgLPzscxyopw" aggregationKind="NONE" name="">
+      <modelElement href="Admin-Mirco-Service2.uml#_v7lAcXUUEfCgLPzscxyopw"/>
+      <visualProperties xmi:id="_xGXYkHUUEfCgLPzscxyopw" position="42.0,-86.0"/>
+      <visibility xmi:id="_wiLGYXUUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_wiLGYHUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_wiIDEHUUEfCgLPzscxyopw" aggregationKind="NONE" name="employeeService" navigable="true">
+      <modelElement href="Admin-Mirco-Service2.uml#_v5Cp0nUUEfCgLPzscxyopw"/>
+      <visualProperties xmi:id="_xGZ00HUUEfCgLPzscxyopw" position="-81.0,2.0"/>
+      <visibility xmi:id="_wiLGY3UUEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_wiLGYnUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_wiPX0HUUEfCgLPzscxyopw" source="_wiR0EHUUEfCgLPzscxyopw">
+    <modelElement href="Admin-Mirco-Service2.uml#_v7KwwXUUEfCgLPzscxyopw"/>
+    <stereotypes xmi:id="_wiP-4HUUEfCgLPzscxyopw" name="Reference">
+      <modelElement href="Admin-Mirco-Service2.uml#_v7Ml8HUUEfCgLPzscxyopw"/>
+    </stereotypes>
+    <nameVisual xmi:id="_wiP-4XUUEfCgLPzscxyopw" text=""/>
+    <sourceRole xmi:id="_wiP-4nUUEfCgLPzscxyopw" aggregationKind="NONE" name="">
+      <modelElement href="Admin-Mirco-Service2.uml#_v7KwwnUUEfCgLPzscxyopw"/>
+      <visibility xmi:id="_wiP-43UUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_wiP-5HUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_wiP-5XUUEfCgLPzscxyopw" aggregationKind="NONE" name="mockMvc" navigable="true">
+      <modelElement href="Admin-Mirco-Service2.uml#_v4-_cHUUEfCgLPzscxyopw"/>
+      <visibility xmi:id="_wiP-5nUUEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_wiP-53UUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_wiRNAHUUEfCgLPzscxyopw" source="_wiR0EHUUEfCgLPzscxyopw">
+    <modelElement href="Admin-Mirco-Service2.uml#_v7NNAHUUEfCgLPzscxyopw"/>
+    <stereotypes xmi:id="_wiRNAXUUEfCgLPzscxyopw" name="Reference">
+      <modelElement href="Admin-Mirco-Service2.uml#_v7fg4HUUEfCgLPzscxyopw"/>
+    </stereotypes>
+    <nameVisual xmi:id="_wiRNAnUUEfCgLPzscxyopw" text=""/>
+    <sourceRole xmi:id="_wiRNA3UUEfCgLPzscxyopw" aggregationKind="NONE" name="">
+      <modelElement href="Admin-Mirco-Service2.uml#_v7NNAXUUEfCgLPzscxyopw"/>
+      <visibility xmi:id="_wiRNBHUUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_wiRNBXUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_wiRNBnUUEfCgLPzscxyopw" aggregationKind="NONE" name="objectMapper" navigable="true">
+      <modelElement href="Admin-Mirco-Service2.uml#_v5ANkHUUEfCgLPzscxyopw"/>
+      <visibility xmi:id="_wiRNB3UUEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_wiRNCHUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_wfzu4HUUEfCgLPzscxyopw" name="EmployeesEO" associationsOut="_wfrzEHUUEfCgLPzscxyopw">
+    <modelElement href="Admin-Mirco-Service2.uml#_vX32cHUUEfCgLPzscxyopw"/>
+    <visualProperties xmi:id="_wfzu4XUUEfCgLPzscxyopw" position="753.0,-1242.0" size="208.0,232.0"/>
+    <stereotypes xmi:id="_wfzu4nUUEfCgLPzscxyopw" name="LegacyStyledElement">
+      <modelElement href="Admin-Mirco-Service2.uml#_vX8H4HUUEfCgLPzscxyopw"/>
+    </stereotypes>
+    <stereotypes xmi:id="_wfzu43UUEfCgLPzscxyopw" name="Annotations">
+      <modelElement href="Admin-Mirco-Service2.uml#_vYBAYHUUEfCgLPzscxyopw"/>
+    </stereotypes>
+    <visibility xmi:id="_wfzu5HUUEfCgLPzscxyopw" label="+"/>
+    <attributes xmi:id="_wfzu5XUUEfCgLPzscxyopw" name="id">
+      <modelElement href="Admin-Mirco-Service2.uml#_v4tSoHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wfzu5nUUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_v4t5sHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wfzu53UUEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_wfzu6HUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_wfzu6XUUEfCgLPzscxyopw" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_wfzu6nUUEfCgLPzscxyopw" name="employeeId">
+      <modelElement href="Admin-Mirco-Service2.uml#_v4ugwHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wfzu63UUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_v4vH0HUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wfzu7HUUEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_wfzu7XUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_wfzu7nUUEfCgLPzscxyopw" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_wfzu73UUEfCgLPzscxyopw" name="firstname">
+      <modelElement href="Admin-Mirco-Service2.uml#_v4vu4nUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wfzu8HUUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_v4wV8HUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wfzu8XUUEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_wfzu8nUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_wfzu83UUEfCgLPzscxyopw" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_wfzu9HUUEfCgLPzscxyopw" name="lastname">
+      <modelElement href="Admin-Mirco-Service2.uml#_v4w9A3UUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wfzu9XUUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_v4yLIHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wfzu9nUUEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_wf0V8HUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_wf0V8XUUEfCgLPzscxyopw" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_wf0V8nUUEfCgLPzscxyopw" name="password">
+      <modelElement href="Admin-Mirco-Service2.uml#_v4yyM3UUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wf0V83UUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_v4zZQHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wf0V9HUUEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_wf0V9XUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_wf0V9nUUEfCgLPzscxyopw" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_wf0V93UUEfCgLPzscxyopw" name="email">
+      <modelElement href="Admin-Mirco-Service2.uml#_v40nYnUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wf0V-HUUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_v41OcHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wf0V-XUUEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_wf0V-nUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_wf0V-3UUEfCgLPzscxyopw" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_wf0V_HUUEfCgLPzscxyopw" name="roleName">
+      <modelElement href="Admin-Mirco-Service2.uml#_v411h3UUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wf0V_XUUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_v42ckHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wf0V_nUUEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_wf0V_3UUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_wf0WAHUUEfCgLPzscxyopw" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:InterfaceVisual" xmi:id="_whTjsHUUEfCgLPzscxyopw" name="RolesService" associationsIn="_wewmAHUUEfCgLPzscxyopw _wiEYsHUUEfCgLPzscxyopw" subclassedBy="_whE6MHUUEfCgLPzscxyopw">
+    <modelElement href="Admin-Mirco-Service2.uml#_vYzqkHUUEfCgLPzscxyopw"/>
+    <visualProperties xmi:id="_whTjsXUUEfCgLPzscxyopw" position="776.0,-917.0" size="366.0,203.0"/>
+    <visibility xmi:id="_whTjsnUUEfCgLPzscxyopw" label="+"/>
+    <operations xmi:id="_whTjs3UUEfCgLPzscxyopw" name="findById">
+      <modelElement href="Admin-Mirco-Service2.uml#_vY04sHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_whTjtHUUEfCgLPzscxyopw" name="Generics">
+        <modelElement href="Admin-Mirco-Service2.uml#_vY2t4HUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_whTjtXUUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_whTjtnUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_whTjt3UUEfCgLPzscxyopw">
+        <modelElement href="Admin-Mirco-Service2.uml#_v4TC8HUUEfCgLPzscxyopw"/>
+        <type xmi:id="_whTjuHUUEfCgLPzscxyopw" name="Optional">
+          <modelElement href="Admin-Mirco-Service2.uml#_vzwhMXUUEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_whTjuXUUEfCgLPzscxyopw" name="id">
+        <modelElement href="Admin-Mirco-Service2.uml#_vY04sXUUEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_whTjunUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_whTju3UUEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_whTjvHUUEfCgLPzscxyopw" name="findAllRoles">
+      <modelElement href="Admin-Mirco-Service2.uml#_vY3U8HUUEfCgLPzscxyopw"/>
+      <visibility xmi:id="_whTjvXUUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_whTjvnUUEfCgLPzscxyopw" label="1..*" max="-1" min="1"/>
+      <outParameters xmi:id="_whTjv3UUEfCgLPzscxyopw">
+        <modelElement href="Admin-Mirco-Service2.uml#_vY38AHUUEfCgLPzscxyopw"/>
+        <type xmi:id="_whTjwHUUEfCgLPzscxyopw" name="RolesEO">
+          <modelElement href="Admin-Mirco-Service2.uml#_vYGf8HUUEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_whTjwXUUEfCgLPzscxyopw" name="findByName">
+      <modelElement href="Admin-Mirco-Service2.uml#_vY5KIHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_whTjwnUUEfCgLPzscxyopw" name="Generics">
+        <modelElement href="Admin-Mirco-Service2.uml#_vY7mYHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_whTjw3UUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_whTjxHUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_whTjxXUUEfCgLPzscxyopw">
+        <modelElement href="Admin-Mirco-Service2.uml#_v4TqAHUUEfCgLPzscxyopw"/>
+        <type xmi:id="_whTjxnUUEfCgLPzscxyopw" name="Optional">
+          <modelElement href="Admin-Mirco-Service2.uml#_vzwhMXUUEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_whTjx3UUEfCgLPzscxyopw" name="name">
+        <modelElement href="Admin-Mirco-Service2.uml#_vY5xMHUUEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_whTjyHUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_whTjyXUUEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_whTjynUUEfCgLPzscxyopw" name="deleteById">
+      <modelElement href="Admin-Mirco-Service2.uml#_vY80gHUUEfCgLPzscxyopw"/>
+      <visibility xmi:id="_whTjy3UUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_whTjzHUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <parameters xmi:id="_whTjzXUUEfCgLPzscxyopw" name="id">
+        <modelElement href="Admin-Mirco-Service2.uml#_vY80gXUUEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_whTjznUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_whTjz3UUEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_whTj0HUUEfCgLPzscxyopw" name="createRole">
+      <modelElement href="Admin-Mirco-Service2.uml#_v3ApgHUUEfCgLPzscxyopw"/>
+      <visibility xmi:id="_whTj0XUUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_whTj0nUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_whUKwHUUEfCgLPzscxyopw">
+        <modelElement href="Admin-Mirco-Service2.uml#_v3B3oHUUEfCgLPzscxyopw"/>
+        <type xmi:id="_whUKwXUUEfCgLPzscxyopw" name="RolesEO">
+          <modelElement href="Admin-Mirco-Service2.uml#_vYGf8HUUEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_whUKwnUUEfCgLPzscxyopw" name="role">
+        <modelElement href="Admin-Mirco-Service2.uml#_v3BQkHUUEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_whUKw3UUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_whUKxHUUEfCgLPzscxyopw" name="RolesEO">
+          <modelElement href="Admin-Mirco-Service2.uml#_vYGf8HUUEfCgLPzscxyopw"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_whUKxXUUEfCgLPzscxyopw" name="updateRole">
+      <modelElement href="Admin-Mirco-Service2.uml#_v3Ds0HUUEfCgLPzscxyopw"/>
+      <visibility xmi:id="_whUKxnUUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_whUKx3UUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_whUKyHUUEfCgLPzscxyopw">
+        <modelElement href="Admin-Mirco-Service2.uml#_v3ET4XUUEfCgLPzscxyopw"/>
+        <type xmi:id="_whUKyXUUEfCgLPzscxyopw" name="RolesEO">
+          <modelElement href="Admin-Mirco-Service2.uml#_vYGf8HUUEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_whUKynUUEfCgLPzscxyopw" name="id">
+        <modelElement href="Admin-Mirco-Service2.uml#_v3Ds0XUUEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_whUKy3UUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_whUKzHUUEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_whUKzXUUEfCgLPzscxyopw" name="updatedRole">
+        <modelElement href="Admin-Mirco-Service2.uml#_v3ET4HUUEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_whUKznUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_whUKz3UUEfCgLPzscxyopw" name="RolesEO">
+          <modelElement href="Admin-Mirco-Service2.uml#_vYGf8HUUEfCgLPzscxyopw"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_wiR0EHUUEfCgLPzscxyopw" name="AdminControllerTest" associationsOut="_wiEYsHUUEfCgLPzscxyopw _wiFm0HUUEfCgLPzscxyopw _wiPX0HUUEfCgLPzscxyopw _wiRNAHUUEfCgLPzscxyopw">
+    <modelElement href="Admin-Mirco-Service2.uml#_vZGlgHUUEfCgLPzscxyopw"/>
+    <visualProperties xmi:id="_wiR0EXUUEfCgLPzscxyopw" position="101.0,-1254.0" size="279.0,368.0"/>
+    <stereotypes xmi:id="_wiR0EnUUEfCgLPzscxyopw" name="LegacyStyledElement">
+      <modelElement href="Admin-Mirco-Service2.uml#_vZHzoHUUEfCgLPzscxyopw"/>
+    </stereotypes>
+    <stereotypes xmi:id="_wiR0E3UUEfCgLPzscxyopw" name="Annotations">
+      <modelElement href="Admin-Mirco-Service2.uml#_vZlGoHUUEfCgLPzscxyopw"/>
+    </stereotypes>
+    <visibility xmi:id="_wiR0FHUUEfCgLPzscxyopw" label="+"/>
+    <attributes xmi:id="_wiR0FXUUEfCgLPzscxyopw" name="mockMvc">
+      <modelElement href="Admin-Mirco-Service2.uml#_v4-_cHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wiR0FnUUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_v4_mgHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wiR0F3UUEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_wiR0GHUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_wiR0GXUUEfCgLPzscxyopw" name="MockMvc">
+        <modelElement href="Admin-Mirco-Service2.uml#_v3P6EXUUEfCgLPzscxyopw"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_wiR0GnUUEfCgLPzscxyopw" name="objectMapper">
+      <modelElement href="Admin-Mirco-Service2.uml#_v5ANkHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wiR0G3UUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_v5A0oHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wiTCMHUUEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_wiTCMXUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_wiTCMnUUEfCgLPzscxyopw" name="ObjectMapper">
+        <modelElement href="Admin-Mirco-Service2.uml#_v3JMYHUUEfCgLPzscxyopw"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_wiTCM3UUEfCgLPzscxyopw" name="roleService">
+      <modelElement href="Admin-Mirco-Service2.uml#_v5BbsHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wiTCNHUUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_v5Cp0HUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wiTCNXUUEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_wiTCNnUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_wiTCN3UUEfCgLPzscxyopw" name="RolesService">
+        <modelElement href="Admin-Mirco-Service2.uml#_vYzqkHUUEfCgLPzscxyopw"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_wiTCOHUUEfCgLPzscxyopw" name="employeeService">
+      <modelElement href="Admin-Mirco-Service2.uml#_v5Cp0nUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wiTCOXUUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_v5EfAHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wiTCOnUUEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_wiTCO3UUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_wiTCPHUUEfCgLPzscxyopw" name="EmployeeService">
+        <modelElement href="Admin-Mirco-Service2.uml#_vYjy8HUUEfCgLPzscxyopw"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_wiTCPXUUEfCgLPzscxyopw" name="createSampleRole">
+      <modelElement href="Admin-Mirco-Service2.uml#_vZKP4HUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wiTCPnUUEfCgLPzscxyopw" name="StyledElement">
+        <modelElement href="Admin-Mirco-Service2.uml#_vZK28HUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wiTCP3UUEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_wiTCQHUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_wiTCQXUUEfCgLPzscxyopw">
+        <modelElement href="Admin-Mirco-Service2.uml#_v3dVcHUUEfCgLPzscxyopw"/>
+        <type xmi:id="_wiTCQnUUEfCgLPzscxyopw" name="RolesEO">
+          <modelElement href="Admin-Mirco-Service2.uml#_vYGf8HUUEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_wiTCQ3UUEfCgLPzscxyopw" name="createSampleEmployee">
+      <modelElement href="Admin-Mirco-Service2.uml#_vZLeAHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wiTCRHUUEfCgLPzscxyopw" name="StyledElement">
+        <modelElement href="Admin-Mirco-Service2.uml#_vZMFEHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wiTCRXUUEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_wiTCRnUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_wiTCR3UUEfCgLPzscxyopw">
+        <modelElement href="Admin-Mirco-Service2.uml#_v3d8gHUUEfCgLPzscxyopw"/>
+        <type xmi:id="_wiTCSHUUEfCgLPzscxyopw" name="EmployeesEO">
+          <modelElement href="Admin-Mirco-Service2.uml#_vX32cHUUEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_wiTCSXUUEfCgLPzscxyopw" name="testFetchAllRoles">
+      <modelElement href="Admin-Mirco-Service2.uml#_vZMFEXUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wiTCSnUUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_vZNTMHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wiTCS3UUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_wiTCTHUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_wiTCTXUUEfCgLPzscxyopw" name="testFetchRoleByName">
+      <modelElement href="Admin-Mirco-Service2.uml#_vZN6QHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wiTCTnUUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_vZPIYHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wiTCT3UUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_wiTCUHUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_wiTCUXUUEfCgLPzscxyopw" name="testFetchRoleById">
+      <modelElement href="Admin-Mirco-Service2.uml#_vZPvcHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wiTCUnUUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_vZQWgHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wiTCU3UUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_wiTCVHUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_wiTCVXUUEfCgLPzscxyopw" name="testCreateRole">
+      <modelElement href="Admin-Mirco-Service2.uml#_vZQ9kXUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wiTCVnUUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_vZSLsHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wiTCV3UUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_wiTCWHUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_wiTCWXUUEfCgLPzscxyopw" name="testUpdateRole">
+      <modelElement href="Admin-Mirco-Service2.uml#_vZSywHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wiTCWnUUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_vZTZ0HUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wiTCW3UUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_wiTCXHUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_wiTCXXUUEfCgLPzscxyopw" name="testDeleteRole">
+      <modelElement href="Admin-Mirco-Service2.uml#_vZUA4XUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wiTCXnUUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_vZUn8HUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wiTCX3UUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_wiTCYHUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_wiTCYXUUEfCgLPzscxyopw" name="testGetAllEmployees">
+      <modelElement href="Admin-Mirco-Service2.uml#_vZVPAXUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wiTCYnUUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_vZWdIHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wiTCY3UUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_wiTCZHUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_wiTCZXUUEfCgLPzscxyopw" name="testCreateEmployee">
+      <modelElement href="Admin-Mirco-Service2.uml#_vZXEMHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wiTCZnUUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_vZYSUHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wiTCZ3UUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_wiTCaHUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_wiTCaXUUEfCgLPzscxyopw" name="testUpdateEmployee">
+      <modelElement href="Admin-Mirco-Service2.uml#_vZYSUnUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wiTCanUUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_vZaHgHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wiTCa3UUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_wiTCbHUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_wiTCbXUUEfCgLPzscxyopw" name="testGetEmployeeByEmail">
+      <modelElement href="Admin-Mirco-Service2.uml#_vZbVoHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wiTCbnUUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_vZeY8HUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wiTCb3UUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_wiTCcHUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_wiTCcXUUEfCgLPzscxyopw" name="testGetEmployeeById">
+      <modelElement href="Admin-Mirco-Service2.uml#_vZfnEHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wiTCcnUUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_vZiDUHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wiTCc3UUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_wiTCdHUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_wiTCdXUUEfCgLPzscxyopw" name="testGetEmployeeByEmployeeId">
+      <modelElement href="Admin-Mirco-Service2.uml#_vZiqYHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wiTCdnUUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_vZkfkHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wiTCd3UUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_wiTCeHUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:InterfaceVisual" xmi:id="_wgRB4HUUEfCgLPzscxyopw" name="EmployeeRepository" associationsIn="_wdIOUHUUEfCgLPzscxyopw">
+    <modelElement href="Admin-Mirco-Service2.uml#_vYMmkHUUEfCgLPzscxyopw"/>
+    <visualProperties xmi:id="_wgRB4XUUEfCgLPzscxyopw" position="81.0,-866.0" size="263.0,155.0"/>
+    <stereotypes xmi:id="_wgRB4nUUEfCgLPzscxyopw" name="LegacyStyledElement">
+      <modelElement href="Admin-Mirco-Service2.uml#_vYObwHUUEfCgLPzscxyopw"/>
+    </stereotypes>
+    <stereotypes xmi:id="_wgRB43UUEfCgLPzscxyopw" name="Annotations">
+      <modelElement href="Admin-Mirco-Service2.uml#_vYaB8HUUEfCgLPzscxyopw"/>
+    </stereotypes>
+    <visibility xmi:id="_wgRB5HUUEfCgLPzscxyopw" label="+"/>
+    <operations xmi:id="_wgRB5XUUEfCgLPzscxyopw" name="findByEmployeeId">
+      <modelElement href="Admin-Mirco-Service2.uml#_vYPC0HUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wgRB5nUUEfCgLPzscxyopw" name="Generics">
+        <modelElement href="Admin-Mirco-Service2.uml#_vYQ4AHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_wgRB53UUEfCgLPzscxyopw" name="StyledElement">
+        <modelElement href="Admin-Mirco-Service2.uml#_vYRfEHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wgRB6HUUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_wgRB6XUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_wgRB6nUUEfCgLPzscxyopw">
+        <modelElement href="Admin-Mirco-Service2.uml#_v4MVQHUUEfCgLPzscxyopw"/>
+        <type xmi:id="_wgRB63UUEfCgLPzscxyopw" name="Optional">
+          <modelElement href="Admin-Mirco-Service2.uml#_vzwhMXUUEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_wgRB7HUUEfCgLPzscxyopw" name="employeeId">
+        <modelElement href="Admin-Mirco-Service2.uml#_vYPp4HUUEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_wgRB7XUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_wgRB7nUUEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_wgRB73UUEfCgLPzscxyopw" name="findByEmail">
+      <modelElement href="Admin-Mirco-Service2.uml#_vYRfEXUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wgRB8HUUEfCgLPzscxyopw" name="Generics">
+        <modelElement href="Admin-Mirco-Service2.uml#_vYUiYHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_wgRB8XUUEfCgLPzscxyopw" name="StyledElement">
+        <modelElement href="Admin-Mirco-Service2.uml#_vYVJcHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wgRB8nUUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_wgRB83UUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_wgRB9HUUEfCgLPzscxyopw">
+        <modelElement href="Admin-Mirco-Service2.uml#_v4MVQXUUEfCgLPzscxyopw"/>
+        <type xmi:id="_wgRB9XUUEfCgLPzscxyopw" name="Optional">
+          <modelElement href="Admin-Mirco-Service2.uml#_vzwhMXUUEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_wgRB9nUUEfCgLPzscxyopw" name="email">
+        <modelElement href="Admin-Mirco-Service2.uml#_vYStMHUUEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_wgRB93UUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_wgRB-HUUEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_wgRB-XUUEfCgLPzscxyopw" name="existsByEmail">
+      <modelElement href="Admin-Mirco-Service2.uml#_vYWXkHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wgRB-nUUEfCgLPzscxyopw" name="StyledElement">
+        <modelElement href="Admin-Mirco-Service2.uml#_vYXlsHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wgRB-3UUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_wgRB_HUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_wgRB_XUUEfCgLPzscxyopw">
+        <modelElement href="Admin-Mirco-Service2.uml#_vYW-oHUUEfCgLPzscxyopw"/>
+        <type xmi:id="_wgRB_nUUEfCgLPzscxyopw" name="boolean">
+          <modelElement href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_wgRB_3UUEfCgLPzscxyopw" name="email">
+        <modelElement href="Admin-Mirco-Service2.uml#_vYWXkXUUEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_wgRCAHUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_wgRCAXUUEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_wgRCAnUUEfCgLPzscxyopw" name="existsByEmployeeId">
+      <modelElement href="Admin-Mirco-Service2.uml#_vYYMwHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wgRCA3UUEfCgLPzscxyopw" name="StyledElement">
+        <modelElement href="Admin-Mirco-Service2.uml#_vYZa4HUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wgRCBHUUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_wgRCBXUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_wgRCBnUUEfCgLPzscxyopw">
+        <modelElement href="Admin-Mirco-Service2.uml#_vYYz0XUUEfCgLPzscxyopw"/>
+        <type xmi:id="_wgRCB3UUEfCgLPzscxyopw" name="boolean">
+          <modelElement href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_wgRCCHUUEfCgLPzscxyopw" name="employeeId">
+        <modelElement href="Admin-Mirco-Service2.uml#_vYYz0HUUEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_wgRCCXUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_wgRCCnUUEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_we2soHUUEfCgLPzscxyopw" name="AdminController" associationsOut="_wewmAHUUEfCgLPzscxyopw _we03cHUUEfCgLPzscxyopw">
+    <modelElement href="Admin-Mirco-Service2.uml#_vV4SYHUUEfCgLPzscxyopw"/>
+    <visualProperties xmi:id="_we2soXUUEfCgLPzscxyopw" position="1012.0,-1277.0" size="293.0,304.0"/>
+    <stereotypes xmi:id="_we2sonUUEfCgLPzscxyopw" name="LegacyStyledElement">
+      <modelElement href="Admin-Mirco-Service2.uml#_vWCqcHUUEfCgLPzscxyopw"/>
+    </stereotypes>
+    <stereotypes xmi:id="_we2so3UUEfCgLPzscxyopw" name="Annotations">
+      <modelElement href="Admin-Mirco-Service2.uml#_vXfb8HUUEfCgLPzscxyopw"/>
+    </stereotypes>
+    <visibility xmi:id="_we2spHUUEfCgLPzscxyopw" label="+"/>
+    <attributes xmi:id="_we2spXUUEfCgLPzscxyopw" name="roleService">
+      <modelElement href="Admin-Mirco-Service2.uml#_v4nzEHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_we2spnUUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_v4pBMHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_we2sp3UUEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_we2sqHUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_we2sqXUUEfCgLPzscxyopw" name="RolesService">
+        <modelElement href="Admin-Mirco-Service2.uml#_vYzqkHUUEfCgLPzscxyopw"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_we2sqnUUEfCgLPzscxyopw" name="employeeService">
+      <modelElement href="Admin-Mirco-Service2.uml#_v4poQHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_we2sq3UUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_v4q2YHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_we2srHUUEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_we2srXUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_we2srnUUEfCgLPzscxyopw" name="EmployeeService">
+        <modelElement href="Admin-Mirco-Service2.uml#_vYjy8HUUEfCgLPzscxyopw"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_we2sr3UUEfCgLPzscxyopw" name="fetAllRoles">
+      <modelElement href="Admin-Mirco-Service2.uml#_vWEfoHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_we2ssHUUEfCgLPzscxyopw" name="Generics">
+        <modelElement href="Admin-Mirco-Service2.uml#_vWG74HUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_we2ssXUUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_vWIKAHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_we2ssnUUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_we2ss3UUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_we2stHUUEfCgLPzscxyopw">
+        <modelElement href="Admin-Mirco-Service2.uml#_v38doHUUEfCgLPzscxyopw"/>
+        <type xmi:id="_we2stXUUEfCgLPzscxyopw" name="ResponseEntity">
+          <modelElement href="Admin-Mirco-Service2.uml#_v08M8HUUEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_we2stnUUEfCgLPzscxyopw" name="fetchbyRoleName">
+      <modelElement href="Admin-Mirco-Service2.uml#_vWJ_MHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_we2st3UUEfCgLPzscxyopw" name="Generics">
+        <modelElement href="Admin-Mirco-Service2.uml#_vWMbcHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_we2suHUUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_vWOQoHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_we2suXUUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_we3TsHUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_we3TsXUUEfCgLPzscxyopw">
+        <modelElement href="Admin-Mirco-Service2.uml#_v39EsHUUEfCgLPzscxyopw"/>
+        <type xmi:id="_we3TsnUUEfCgLPzscxyopw" name="ResponseEntity">
+          <modelElement href="Admin-Mirco-Service2.uml#_v08M8HUUEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_we3Ts3UUEfCgLPzscxyopw" name="roleName">
+        <modelElement href="Admin-Mirco-Service2.uml#_vWKmQHUUEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_we3TtHUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_we3TtXUUEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_we3TtnUUEfCgLPzscxyopw" name="fetchbyId">
+      <modelElement href="Admin-Mirco-Service2.uml#_vWRT8HUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_we3Tt3UUEfCgLPzscxyopw" name="Generics">
+        <modelElement href="Admin-Mirco-Service2.uml#_vWUXQHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_we3TuHUUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_vWWMcHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_we3TuXUUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_we3TunUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_we3Tu3UUEfCgLPzscxyopw">
+        <modelElement href="Admin-Mirco-Service2.uml#_v3_g8HUUEfCgLPzscxyopw"/>
+        <type xmi:id="_we3TvHUUEfCgLPzscxyopw" name="ResponseEntity">
+          <modelElement href="Admin-Mirco-Service2.uml#_v08M8HUUEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_we3TvXUUEfCgLPzscxyopw" name="id">
+        <modelElement href="Admin-Mirco-Service2.uml#_vWRT8XUUEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_we3TvnUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_we3Tv3UUEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_b6PHIHUWEfCgLPzscxyopw" name="id">
+        <modelElement href="Admin-Mirco-Service2.uml#_vWcTEHUUEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_b6PHIXUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_b6PHInUWEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_we3TwHUUEfCgLPzscxyopw" name="deleteRoleById">
+      <modelElement href="Admin-Mirco-Service2.uml#_vWbsAHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_we3TwXUUEfCgLPzscxyopw" name="Generics">
+        <modelElement href="Admin-Mirco-Service2.uml#_vWiZsHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_we3TwnUUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_vWk18HUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_we3Tw3UUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_we3TxHUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_we3TxXUUEfCgLPzscxyopw">
+        <modelElement href="Admin-Mirco-Service2.uml#_v4CkQHUUEfCgLPzscxyopw"/>
+        <type xmi:id="_we3TxnUUEfCgLPzscxyopw" name="ResponseEntity">
+          <modelElement href="Admin-Mirco-Service2.uml#_v08M8HUUEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_we3TynUUEfCgLPzscxyopw" name="getAllEmployees">
+      <modelElement href="Admin-Mirco-Service2.uml#_vWldAXUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_we3Ty3UUEfCgLPzscxyopw" name="Generics">
+        <modelElement href="Admin-Mirco-Service2.uml#_vWtY0HUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_we3TzHUUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_vWwcIHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_we3TzXUUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_we3TznUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_we3Tz3UUEfCgLPzscxyopw">
+        <modelElement href="Admin-Mirco-Service2.uml#_v4DyYHUUEfCgLPzscxyopw"/>
+        <type xmi:id="_we3T0HUUEfCgLPzscxyopw" name="ResponseEntity">
+          <modelElement href="Admin-Mirco-Service2.uml#_v08M8HUUEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_we3T0XUUEfCgLPzscxyopw" name="deleteEmployeeById">
+      <modelElement href="Admin-Mirco-Service2.uml#_vW3w4HUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_we3T0nUUEfCgLPzscxyopw" name="Generics">
+        <modelElement href="Admin-Mirco-Service2.uml#_vXATwHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_we3T03UUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_vXGaYHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_we3T1HUUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_we3T1XUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_we3T1nUUEfCgLPzscxyopw">
+        <modelElement href="Admin-Mirco-Service2.uml#_v4FnkHUUEfCgLPzscxyopw"/>
+        <type xmi:id="_we3T13UUEfCgLPzscxyopw" name="ResponseEntity">
+          <modelElement href="Admin-Mirco-Service2.uml#_v08M8HUUEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_we3T2HUUEfCgLPzscxyopw" name="id">
+        <modelElement href="Admin-Mirco-Service2.uml#_vW3w4XUUEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_we3T2XUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_we3T2nUUEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_we3T23UUEfCgLPzscxyopw" name="getEmployeeByEmail">
+      <modelElement href="Admin-Mirco-Service2.uml#_vXI2oHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_we3T3HUUEfCgLPzscxyopw" name="Generics">
+        <modelElement href="Admin-Mirco-Service2.uml#_vXL58HUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_we3T3XUUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_vXOWMHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_we3T3nUUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_we3T33UUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_we3T4HUUEfCgLPzscxyopw">
+        <modelElement href="Admin-Mirco-Service2.uml#_v4GOoHUUEfCgLPzscxyopw"/>
+        <type xmi:id="_we3T4XUUEfCgLPzscxyopw" name="ResponseEntity">
+          <modelElement href="Admin-Mirco-Service2.uml#_v08M8HUUEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_we3T4nUUEfCgLPzscxyopw" name="email">
+        <modelElement href="Admin-Mirco-Service2.uml#_vXJdsHUUEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_we3T43UUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_we3T5HUUEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_we3T5XUUEfCgLPzscxyopw" name="getEmployeebyId">
+      <modelElement href="Admin-Mirco-Service2.uml#_vXPkUHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_we3T5nUUEfCgLPzscxyopw" name="Generics">
+        <modelElement href="Admin-Mirco-Service2.uml#_vXUc0HUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_we3T53UUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_vXW5EHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_we3T6HUUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_we3T6XUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_we3T6nUUEfCgLPzscxyopw">
+        <modelElement href="Admin-Mirco-Service2.uml#_v4GOoXUUEfCgLPzscxyopw"/>
+        <type xmi:id="_we3T63UUEfCgLPzscxyopw" name="ResponseEntity">
+          <modelElement href="Admin-Mirco-Service2.uml#_v08M8HUUEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_we3T7HUUEfCgLPzscxyopw" name="id">
+        <modelElement href="Admin-Mirco-Service2.uml#_vXRZgHUUEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_we3T7XUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_we3T7nUUEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_we3T73UUEfCgLPzscxyopw" name="getEmployeeByEmployeeId">
+      <modelElement href="Admin-Mirco-Service2.uml#_vXYuQHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_we3T8HUUEfCgLPzscxyopw" name="Generics">
+        <modelElement href="Admin-Mirco-Service2.uml#_vXbKgHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_we3T8XUUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_vXdmwHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_we3T8nUUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_we3T83UUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_we3T9HUUEfCgLPzscxyopw">
+        <modelElement href="Admin-Mirco-Service2.uml#_v4G1sHUUEfCgLPzscxyopw"/>
+        <type xmi:id="_we3T9XUUEfCgLPzscxyopw" name="ResponseEntity">
+          <modelElement href="Admin-Mirco-Service2.uml#_v08M8HUUEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_we3T9nUUEfCgLPzscxyopw" name="employeeId">
+        <modelElement href="Admin-Mirco-Service2.uml#_vXYuQXUUEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_we3T93UUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_we3T-HUUEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_we3T-XUUEfCgLPzscxyopw" name="createRole">
+      <modelElement href="Admin-Mirco-Service2.uml#_v1YR0HUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_we3T-nUUEfCgLPzscxyopw" name="Generics">
+        <modelElement href="Admin-Mirco-Service2.uml#_v1bVIHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_we3T-3UUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_v1dKUHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_we3T_HUUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_we3T_XUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_we3T_nUUEfCgLPzscxyopw">
+        <modelElement href="Admin-Mirco-Service2.uml#_v4AIAHUUEfCgLPzscxyopw"/>
+        <type xmi:id="_we3T_3UUEfCgLPzscxyopw" name="ResponseEntity">
+          <modelElement href="Admin-Mirco-Service2.uml#_v08M8HUUEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_we3UAHUUEfCgLPzscxyopw" name="role">
+        <modelElement href="Admin-Mirco-Service2.uml#_v1Y44HUUEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_we3UAXUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_we3UAnUUEfCgLPzscxyopw" name="RolesEO">
+          <modelElement href="Admin-Mirco-Service2.uml#_vYGf8HUUEfCgLPzscxyopw"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_we3UA3UUEfCgLPzscxyopw" name="updateRole">
+      <modelElement href="Admin-Mirco-Service2.uml#_v1eYcHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_we3UBHUUEfCgLPzscxyopw" name="Generics">
+        <modelElement href="Admin-Mirco-Service2.uml#_v1fmkHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_we3UBXUUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_v1iC0HUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_we3UBnUUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_we3UB3UUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_we3UCHUUEfCgLPzscxyopw">
+        <modelElement href="Admin-Mirco-Service2.uml#_v4B9MHUUEfCgLPzscxyopw"/>
+        <type xmi:id="_we3UCXUUEfCgLPzscxyopw" name="ResponseEntity">
+          <modelElement href="Admin-Mirco-Service2.uml#_v08M8HUUEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_we3UCnUUEfCgLPzscxyopw" name="id">
+        <modelElement href="Admin-Mirco-Service2.uml#_v1eYcXUUEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_we3UC3UUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_we3UDHUUEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_we3UDXUUEfCgLPzscxyopw" name="role">
+        <modelElement href="Admin-Mirco-Service2.uml#_v1eYcnUUEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_we3UDnUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_we3UD3UUEfCgLPzscxyopw" name="RolesEO">
+          <modelElement href="Admin-Mirco-Service2.uml#_vYGf8HUUEfCgLPzscxyopw"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_we3UEHUUEfCgLPzscxyopw" name="createEmployee">
+      <modelElement href="Admin-Mirco-Service2.uml#_v1lGIHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_we3UEXUUEfCgLPzscxyopw" name="Generics">
+        <modelElement href="Admin-Mirco-Service2.uml#_v1qlsHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_we3UEnUUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_v2BLAHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_we3UE3UUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_we3UFHUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_we3UFXUUEfCgLPzscxyopw">
+        <modelElement href="Admin-Mirco-Service2.uml#_v4EZcHUUEfCgLPzscxyopw"/>
+        <type xmi:id="_we3UFnUUEfCgLPzscxyopw" name="ResponseEntity">
+          <modelElement href="Admin-Mirco-Service2.uml#_v08M8HUUEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_we3UF3UUEfCgLPzscxyopw" name="employee">
+        <modelElement href="Admin-Mirco-Service2.uml#_v1ltMHUUEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_we3UGHUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_we3UGXUUEfCgLPzscxyopw" name="EmployeesEO">
+          <modelElement href="Admin-Mirco-Service2.uml#_vX32cHUUEfCgLPzscxyopw"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_we3UGnUUEfCgLPzscxyopw" name="updateEmployee">
+      <modelElement href="Admin-Mirco-Service2.uml#_v2ByEHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_we3UG3UUEfCgLPzscxyopw" name="Generics">
+        <modelElement href="Admin-Mirco-Service2.uml#_v2E1YHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_we3UHHUUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_v2NYQHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_we3UHXUUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_we3UHnUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_we3UH3UUEfCgLPzscxyopw">
+        <modelElement href="Admin-Mirco-Service2.uml#_v4FAgHUUEfCgLPzscxyopw"/>
+        <type xmi:id="_we3UIHUUEfCgLPzscxyopw" name="ResponseEntity">
+          <modelElement href="Admin-Mirco-Service2.uml#_v08M8HUUEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_we3UIXUUEfCgLPzscxyopw" name="employeeId">
+        <modelElement href="Admin-Mirco-Service2.uml#_v2CZIHUUEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_we3UInUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_we3UI3UUEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_we3UJHUUEfCgLPzscxyopw" name="employee">
+        <modelElement href="Admin-Mirco-Service2.uml#_v2DAMHUUEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_we3UJXUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_we3UJnUUEfCgLPzscxyopw" name="EmployeesEO">
+          <modelElement href="Admin-Mirco-Service2.uml#_vX32cHUUEfCgLPzscxyopw"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_wgBxUHUUEfCgLPzscxyopw" name="RolesEO">
+    <modelElement href="Admin-Mirco-Service2.uml#_vYGf8HUUEfCgLPzscxyopw"/>
+    <visualProperties xmi:id="_wgBxUXUUEfCgLPzscxyopw" position="1324.0,-1110.0" size="177.0,146.0"/>
+    <stereotypes xmi:id="_wgBxUnUUEfCgLPzscxyopw" name="LegacyStyledElement">
+      <modelElement href="Admin-Mirco-Service2.uml#_vYHuEHUUEfCgLPzscxyopw"/>
+    </stereotypes>
+    <stereotypes xmi:id="_wgBxU3UUEfCgLPzscxyopw" name="Annotations">
+      <modelElement href="Admin-Mirco-Service2.uml#_vYKKUHUUEfCgLPzscxyopw"/>
+    </stereotypes>
+    <visibility xmi:id="_wgBxVHUUEfCgLPzscxyopw" label="+"/>
+    <attributes xmi:id="_wgBxVXUUEfCgLPzscxyopw" name="id">
+      <modelElement href="Admin-Mirco-Service2.uml#_v4440HUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wgBxVnUUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_v45f4HUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wgBxV3UUEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_wgBxWHUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_wgBxWXUUEfCgLPzscxyopw" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_wgBxWnUUEfCgLPzscxyopw" name="name">
+      <modelElement href="Admin-Mirco-Service2.uml#_v45f4nUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wgBxW3UUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_v47VEHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wgBxXHUUEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_wgBxXXUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_wgBxXnUUEfCgLPzscxyopw" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_wgBxX3UUEfCgLPzscxyopw" name="description">
+      <modelElement href="Admin-Mirco-Service2.uml#_v48jMHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wgBxYHUUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_v49xUHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wgBxYXUUEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_wgBxYnUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_wgBxY3UUEfCgLPzscxyopw" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_wd2nEHUUEfCgLPzscxyopw" name="RolesServiceImpl" associationsOut="_wd2AAHUUEfCgLPzscxyopw" generalizations="_whE6MHUUEfCgLPzscxyopw">
+    <modelElement href="Admin-Mirco-Service2.uml#_vU_hkHUUEfCgLPzscxyopw"/>
+    <visualProperties xmi:id="_wd2nEXUUEfCgLPzscxyopw" position="1165.0,-912.0" size="389.0,179.0"/>
+    <stereotypes xmi:id="_wd2nEnUUEfCgLPzscxyopw" name="LegacyStyledElement">
+      <modelElement href="Admin-Mirco-Service2.uml#_vVFBIHUUEfCgLPzscxyopw"/>
+    </stereotypes>
+    <stereotypes xmi:id="_wd2nE3UUEfCgLPzscxyopw" name="Annotations">
+      <modelElement href="Admin-Mirco-Service2.uml#_vVc0kHUUEfCgLPzscxyopw"/>
+    </stereotypes>
+    <visibility xmi:id="_wd2nFHUUEfCgLPzscxyopw" label="+"/>
+    <attributes xmi:id="_wd2nFXUUEfCgLPzscxyopw" name="rolesRepository">
+      <modelElement href="Admin-Mirco-Service2.uml#_v4jhoHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wd2nFnUUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_v4kvwHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wd2nF3UUEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_wd2nGHUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_wd2nGXUUEfCgLPzscxyopw" name="RolesRepository">
+        <modelElement href="Admin-Mirco-Service2.uml#_vYdFQHUUEfCgLPzscxyopw"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_wd2nGnUUEfCgLPzscxyopw" name="findAllRoles">
+      <modelElement href="Admin-Mirco-Service2.uml#_vVGPQHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wd2nG3UUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_vVIrgHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wd2nHHUUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_wd2nHXUUEfCgLPzscxyopw" label="1..*" max="-1" min="1"/>
+      <outParameters xmi:id="_wd2nHnUUEfCgLPzscxyopw">
+        <modelElement href="Admin-Mirco-Service2.uml#_vVG2UHUUEfCgLPzscxyopw"/>
+        <type xmi:id="_wd2nH3UUEfCgLPzscxyopw" name="RolesEO">
+          <modelElement href="Admin-Mirco-Service2.uml#_vYGf8HUUEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_wd2nIHUUEfCgLPzscxyopw" name="findById">
+      <modelElement href="Admin-Mirco-Service2.uml#_vVJ5oHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wd2nIXUUEfCgLPzscxyopw" name="Generics">
+        <modelElement href="Admin-Mirco-Service2.uml#_vVOyIHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_wd2nInUUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_vVQnUHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wd3OIHUUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_wd3OIXUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_wd3OInUUEfCgLPzscxyopw">
+        <modelElement href="Admin-Mirco-Service2.uml#_v32-EHUUEfCgLPzscxyopw"/>
+        <type xmi:id="_wd3OI3UUEfCgLPzscxyopw" name="Optional">
+          <modelElement href="Admin-Mirco-Service2.uml#_vzwhMXUUEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_wd3OJHUUEfCgLPzscxyopw" name="id">
+        <modelElement href="Admin-Mirco-Service2.uml#_vVKgsHUUEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_wd3OJXUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_wd3OJnUUEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_wd3OJ3UUEfCgLPzscxyopw" name="findByName">
+      <modelElement href="Admin-Mirco-Service2.uml#_vVScgHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wd3OKHUUEfCgLPzscxyopw" name="Generics">
+        <modelElement href="Admin-Mirco-Service2.uml#_vVXVAHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_wd3OKXUUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_vVYjIHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wd3OKnUUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_wd3OK3UUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_wd3OLHUUEfCgLPzscxyopw">
+        <modelElement href="Admin-Mirco-Service2.uml#_v34MMHUUEfCgLPzscxyopw"/>
+        <type xmi:id="_wd3OLXUUEfCgLPzscxyopw" name="Optional">
+          <modelElement href="Admin-Mirco-Service2.uml#_vzwhMXUUEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_wd3OLnUUEfCgLPzscxyopw" name="name">
+        <modelElement href="Admin-Mirco-Service2.uml#_vVTDkHUUEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_wd3OL3UUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_wd3OMHUUEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_wd3OMXUUEfCgLPzscxyopw" name="deleteById">
+      <modelElement href="Admin-Mirco-Service2.uml#_vVaYUHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wd3OMnUUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_vVbmcHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wd3OM3UUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_wd3ONHUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <parameters xmi:id="_wd3ONXUUEfCgLPzscxyopw" name="id">
+        <modelElement href="Admin-Mirco-Service2.uml#_vVa_YHUUEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_wd3ONnUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_wd3ON3UUEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_wd3OOHUUEfCgLPzscxyopw" name="createRole">
+      <modelElement href="Admin-Mirco-Service2.uml#_v0jycHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wd3OOXUUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_v0lAkHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wd3OOnUUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_wd3OO3UUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_wd3OPHUUEfCgLPzscxyopw">
+        <modelElement href="Admin-Mirco-Service2.uml#_v0kZgXUUEfCgLPzscxyopw"/>
+        <type xmi:id="_wd3OPXUUEfCgLPzscxyopw" name="RolesEO">
+          <modelElement href="Admin-Mirco-Service2.uml#_vYGf8HUUEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_wd3OPnUUEfCgLPzscxyopw" name="role">
+        <modelElement href="Admin-Mirco-Service2.uml#_v0kZgHUUEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_wd3OP3UUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_wd3OQHUUEfCgLPzscxyopw" name="RolesEO">
+          <modelElement href="Admin-Mirco-Service2.uml#_vYGf8HUUEfCgLPzscxyopw"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_wd3OQXUUEfCgLPzscxyopw" name="updateRole">
+      <modelElement href="Admin-Mirco-Service2.uml#_v0mOsHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wd3OQnUUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_v0oq8HUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wd3OQ3UUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_wd3ORHUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_wd3ORXUUEfCgLPzscxyopw">
+        <modelElement href="Admin-Mirco-Service2.uml#_v0nc0HUUEfCgLPzscxyopw"/>
+        <type xmi:id="_wd3ORnUUEfCgLPzscxyopw" name="RolesEO">
+          <modelElement href="Admin-Mirco-Service2.uml#_vYGf8HUUEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_wd3OR3UUEfCgLPzscxyopw" name="id">
+        <modelElement href="Admin-Mirco-Service2.uml#_v0m1wHUUEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_wd3OSHUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_wd3OSXUUEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_wd3OSnUUEfCgLPzscxyopw" name="updatedRole">
+        <modelElement href="Admin-Mirco-Service2.uml#_v0m1wXUUEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_wd3OS3UUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_wd3OTHUUEfCgLPzscxyopw" name="RolesEO">
+          <modelElement href="Admin-Mirco-Service2.uml#_vYGf8HUUEfCgLPzscxyopw"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_wdI1YHUUEfCgLPzscxyopw" name="EmployeeServiceImpl" associationsOut="_wdIOUHUUEfCgLPzscxyopw" generalizations="_whfJ4HUUEfCgLPzscxyopw">
+    <modelElement href="Admin-Mirco-Service2.uml#_vUHX0HUUEfCgLPzscxyopw"/>
+    <visualProperties xmi:id="_wdI1YXUUEfCgLPzscxyopw" position="418.0,-974.0" size="293.0,195.0"/>
+    <stereotypes xmi:id="_wdI1YnUUEfCgLPzscxyopw" name="LegacyStyledElement">
+      <modelElement href="Admin-Mirco-Service2.uml#_vUJNAHUUEfCgLPzscxyopw"/>
+    </stereotypes>
+    <stereotypes xmi:id="_wdI1Y3UUEfCgLPzscxyopw" name="Annotations">
+      <modelElement href="Admin-Mirco-Service2.uml#_vUrYgHUUEfCgLPzscxyopw"/>
+    </stereotypes>
+    <visibility xmi:id="_wdI1ZHUUEfCgLPzscxyopw" label="+"/>
+    <attributes xmi:id="_wdI1ZXUUEfCgLPzscxyopw" name="employeeRepository">
+      <modelElement href="Admin-Mirco-Service2.uml#_v4f3QHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wdI1ZnUUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_v4hscHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wdI1Z3UUEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_wdI1aHUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_wdI1aXUUEfCgLPzscxyopw" name="EmployeeRepository">
+        <modelElement href="Admin-Mirco-Service2.uml#_vYMmkHUUEfCgLPzscxyopw"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_wdI1anUUEfCgLPzscxyopw" name="deleteById">
+      <modelElement href="Admin-Mirco-Service2.uml#_vUM3YHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wdI1a3UUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_vUP6sHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wdI1bHUUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_wdI1bXUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <parameters xmi:id="_wdI1bnUUEfCgLPzscxyopw" name="id">
+        <modelElement href="Admin-Mirco-Service2.uml#_vUNecHUUEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_wdI1b3UUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_wdI1cHUUEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_wdI1cXUUEfCgLPzscxyopw" name="findByEmployeeId">
+      <modelElement href="Admin-Mirco-Service2.uml#_vURI0HUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wdI1cnUUEfCgLPzscxyopw" name="Generics">
+        <modelElement href="Admin-Mirco-Service2.uml#_vUVaQHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_wdI1c3UUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_vUZrsHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wdI1dHUUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_wdI1dXUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_wdI1dnUUEfCgLPzscxyopw">
+        <modelElement href="Admin-Mirco-Service2.uml#_v3z6wHUUEfCgLPzscxyopw"/>
+        <type xmi:id="_wdI1d3UUEfCgLPzscxyopw" name="Optional">
+          <modelElement href="Admin-Mirco-Service2.uml#_vzwhMXUUEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_wdI1eHUUEfCgLPzscxyopw" name="employeeId">
+        <modelElement href="Admin-Mirco-Service2.uml#_vUSW8HUUEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_wdI1eXUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_wdI1enUUEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_wdI1e3UUEfCgLPzscxyopw" name="findByEmail">
+      <modelElement href="Admin-Mirco-Service2.uml#_vUbg4HUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wdI1fHUUEfCgLPzscxyopw" name="Generics">
+        <modelElement href="Admin-Mirco-Service2.uml#_vUekMHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_wdI1fXUUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_vUfyUHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wdI1fnUUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_wdI1f3UUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_wdI1gHUUEfCgLPzscxyopw">
+        <modelElement href="Admin-Mirco-Service2.uml#_v30h0HUUEfCgLPzscxyopw"/>
+        <type xmi:id="_wdI1gXUUEfCgLPzscxyopw" name="Optional">
+          <modelElement href="Admin-Mirco-Service2.uml#_vzwhMXUUEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_wdI1gnUUEfCgLPzscxyopw" name="email">
+        <modelElement href="Admin-Mirco-Service2.uml#_vUcH8HUUEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_wdI1g3UUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_wdI1hHUUEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_wdI1hXUUEfCgLPzscxyopw" name="findById">
+      <modelElement href="Admin-Mirco-Service2.uml#_vUi1oHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wdJccHUUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_vUl48HUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wdJccXUUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_wdJccnUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_wdJcc3UUEfCgLPzscxyopw">
+        <modelElement href="Admin-Mirco-Service2.uml#_v0fhAHUUEfCgLPzscxyopw"/>
+        <type xmi:id="_wdJcdHUUEfCgLPzscxyopw" name="EmployeesEO">
+          <modelElement href="Admin-Mirco-Service2.uml#_vX32cHUUEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_wdJcdXUUEfCgLPzscxyopw" name="id">
+        <modelElement href="Admin-Mirco-Service2.uml#_vUjcsHUUEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_wdJcdnUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_wdJcd3UUEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_wdJceHUUEfCgLPzscxyopw" name="getAllEmployees">
+      <modelElement href="Admin-Mirco-Service2.uml#_vUnuIHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wdJceXUUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_vUpjUHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wdJcenUUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_wdJce3UUEfCgLPzscxyopw" label="1..*" max="-1" min="1"/>
+      <outParameters xmi:id="_wdJcfHUUEfCgLPzscxyopw">
+        <modelElement href="Admin-Mirco-Service2.uml#_vUoVMHUUEfCgLPzscxyopw"/>
+        <type xmi:id="_wdJcfXUUEfCgLPzscxyopw" name="EmployeesEO">
+          <modelElement href="Admin-Mirco-Service2.uml#_vX32cHUUEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_wdJcfnUUEfCgLPzscxyopw" name="createEmployee">
+      <modelElement href="Admin-Mirco-Service2.uml#_v0aBcHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wdJcf3UUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_v0cdsHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wdJcgHUUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_wdJcgXUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_wdJcgnUUEfCgLPzscxyopw">
+        <modelElement href="Admin-Mirco-Service2.uml#_v0aogXUUEfCgLPzscxyopw"/>
+        <type xmi:id="_wdJcg3UUEfCgLPzscxyopw" name="EmployeesEO">
+          <modelElement href="Admin-Mirco-Service2.uml#_vX32cHUUEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_wdJchHUUEfCgLPzscxyopw" name="employee">
+        <modelElement href="Admin-Mirco-Service2.uml#_v0aogHUUEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_wdJchXUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_wdJchnUUEfCgLPzscxyopw" name="EmployeesEO">
+          <modelElement href="Admin-Mirco-Service2.uml#_vX32cHUUEfCgLPzscxyopw"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_wdJch3UUEfCgLPzscxyopw" name="updateEmployee">
+      <modelElement href="Admin-Mirco-Service2.uml#_v0dEwHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wdJciHUUEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Admin-Mirco-Service2.uml#_v0e58HUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wdJciXUUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_wdJcinUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_wdJci3UUEfCgLPzscxyopw">
+        <modelElement href="Admin-Mirco-Service2.uml#_v0eS4HUUEfCgLPzscxyopw"/>
+        <type xmi:id="_wdJcjHUUEfCgLPzscxyopw" name="EmployeesEO">
+          <modelElement href="Admin-Mirco-Service2.uml#_vX32cHUUEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_wdJcjXUUEfCgLPzscxyopw" name="employeeId">
+        <modelElement href="Admin-Mirco-Service2.uml#_v0dr0HUUEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_wdJcjnUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_wdJcj3UUEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_wdJckHUUEfCgLPzscxyopw" name="updatedEmployee">
+        <modelElement href="Admin-Mirco-Service2.uml#_v0dr0XUUEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_wdJckXUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_wdJcknUUEfCgLPzscxyopw" name="EmployeesEO">
+          <modelElement href="Admin-Mirco-Service2.uml#_vX32cHUUEfCgLPzscxyopw"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:InterfaceVisual" xmi:id="_wg9lcHUUEfCgLPzscxyopw" name="RolesRepository" associationsIn="_wd2AAHUUEfCgLPzscxyopw">
+    <modelElement href="Admin-Mirco-Service2.uml#_vYdFQHUUEfCgLPzscxyopw"/>
+    <visualProperties xmi:id="_wg9lcXUUEfCgLPzscxyopw" position="437.0,-769.0" size="266.0,97.0"/>
+    <stereotypes xmi:id="_wg9lcnUUEfCgLPzscxyopw" name="LegacyStyledElement">
+      <modelElement href="Admin-Mirco-Service2.uml#_vYeTYHUUEfCgLPzscxyopw"/>
+    </stereotypes>
+    <stereotypes xmi:id="_wg9lc3UUEfCgLPzscxyopw" name="Annotations">
+      <modelElement href="Admin-Mirco-Service2.uml#_vYhWsHUUEfCgLPzscxyopw"/>
+    </stereotypes>
+    <visibility xmi:id="_wg9ldHUUEfCgLPzscxyopw" label="+"/>
+    <operations xmi:id="_wg9ldXUUEfCgLPzscxyopw" name="findByName">
+      <modelElement href="Admin-Mirco-Service2.uml#_vYfhgHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_wg9ldnUUEfCgLPzscxyopw" name="StyledElement">
+        <modelElement href="Admin-Mirco-Service2.uml#_vYgvoHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_wg9ld3UUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_wg9leHUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_wg9leXUUEfCgLPzscxyopw">
+        <modelElement href="Admin-Mirco-Service2.uml#_v23fkHUUEfCgLPzscxyopw"/>
+        <type xmi:id="_wg9lenUUEfCgLPzscxyopw" name="RolesEO">
+          <modelElement href="Admin-Mirco-Service2.uml#_vYGf8HUUEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_wg9le3UUEfCgLPzscxyopw" name="name">
+        <modelElement href="Admin-Mirco-Service2.uml#_vYfhgXUUEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_wg9lfHUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_wg9lfXUUEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:InterfaceVisual" xmi:id="_whvokHUUEfCgLPzscxyopw" name="EmployeeService" associationsIn="_wfrzEHUUEfCgLPzscxyopw _we03cHUUEfCgLPzscxyopw _wiFm0HUUEfCgLPzscxyopw" subclassedBy="_whfJ4HUUEfCgLPzscxyopw">
+    <modelElement href="Admin-Mirco-Service2.uml#_vYjy8HUUEfCgLPzscxyopw"/>
+    <visualProperties xmi:id="_whvokXUUEfCgLPzscxyopw" position="438.0,-1249.0" size="271.0,180.0"/>
+    <visibility xmi:id="_whvoknUUEfCgLPzscxyopw" label="+"/>
+    <attributes xmi:id="_whvok3UUEfCgLPzscxyopw" name="allEmployees">
+      <modelElement href="Admin-Mirco-Service2.uml#_vYtj8HUUEfCgLPzscxyopw"/>
+      <visibility xmi:id="_whvolHUUEfCgLPzscxyopw" label="~"/>
+      <cardinality xmi:id="_whvolXUUEfCgLPzscxyopw" label="1..*" max="-1" min="1"/>
+      <type xmi:id="_whvolnUUEfCgLPzscxyopw" name="EmployeesEO">
+        <modelElement href="Admin-Mirco-Service2.uml#_vX32cHUUEfCgLPzscxyopw"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_whvol3UUEfCgLPzscxyopw" name="deleteById">
+      <modelElement href="Admin-Mirco-Service2.uml#_vYloIHUUEfCgLPzscxyopw"/>
+      <visibility xmi:id="_whvomHUUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_whvomXUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <parameters xmi:id="_whvomnUUEfCgLPzscxyopw" name="id">
+        <modelElement href="Admin-Mirco-Service2.uml#_vYloIXUUEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_whvom3UUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_whvonHUUEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_whvonXUUEfCgLPzscxyopw" name="findByEmployeeId">
+      <modelElement href="Admin-Mirco-Service2.uml#_vYmPMHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_whvonnUUEfCgLPzscxyopw" name="Generics">
+        <modelElement href="Admin-Mirco-Service2.uml#_vYoEYHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_whvon3UUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_whvooHUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_whvooXUUEfCgLPzscxyopw">
+        <modelElement href="Admin-Mirco-Service2.uml#_v4RNwHUUEfCgLPzscxyopw"/>
+        <type xmi:id="_whvoonUUEfCgLPzscxyopw" name="Optional">
+          <modelElement href="Admin-Mirco-Service2.uml#_vzwhMXUUEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_whvoo3UUEfCgLPzscxyopw" name="employeeId">
+        <modelElement href="Admin-Mirco-Service2.uml#_vYm2QHUUEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_whvopHUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_whvopXUUEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_whvopnUUEfCgLPzscxyopw" name="findByEmail">
+      <modelElement href="Admin-Mirco-Service2.uml#_vYorcHUUEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_whvop3UUEfCgLPzscxyopw" name="Generics">
+        <modelElement href="Admin-Mirco-Service2.uml#_vYqgoHUUEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_whvoqHUUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_whvoqXUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_whvoqnUUEfCgLPzscxyopw">
+        <modelElement href="Admin-Mirco-Service2.uml#_v4R00HUUEfCgLPzscxyopw"/>
+        <type xmi:id="_whvoq3UUEfCgLPzscxyopw" name="Optional">
+          <modelElement href="Admin-Mirco-Service2.uml#_vzwhMXUUEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_whvorHUUEfCgLPzscxyopw" name="email">
+        <modelElement href="Admin-Mirco-Service2.uml#_vYpSgHUUEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_whvorXUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_whvornUUEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_whvor3UUEfCgLPzscxyopw" name="findById">
+      <modelElement href="Admin-Mirco-Service2.uml#_vYsV0HUUEfCgLPzscxyopw"/>
+      <visibility xmi:id="_whvosHUUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_whvosXUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_whvosnUUEfCgLPzscxyopw">
+        <modelElement href="Admin-Mirco-Service2.uml#_v28YEHUUEfCgLPzscxyopw"/>
+        <type xmi:id="_whvos3UUEfCgLPzscxyopw" name="EmployeesEO">
+          <modelElement href="Admin-Mirco-Service2.uml#_vX32cHUUEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_whvotHUUEfCgLPzscxyopw" name="id">
+        <modelElement href="Admin-Mirco-Service2.uml#_vYsV0XUUEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_whvotXUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_whvotnUUEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_whvot3UUEfCgLPzscxyopw" name="createEmployee">
+      <modelElement href="Admin-Mirco-Service2.uml#_v24tsHUUEfCgLPzscxyopw"/>
+      <visibility xmi:id="_whvouHUUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_whvouXUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_whvounUUEfCgLPzscxyopw">
+        <modelElement href="Admin-Mirco-Service2.uml#_v25UwXUUEfCgLPzscxyopw"/>
+        <type xmi:id="_whvou3UUEfCgLPzscxyopw" name="EmployeesEO">
+          <modelElement href="Admin-Mirco-Service2.uml#_vX32cHUUEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_whvovHUUEfCgLPzscxyopw" name="employee">
+        <modelElement href="Admin-Mirco-Service2.uml#_v25UwHUUEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_whvovXUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_whvovnUUEfCgLPzscxyopw" name="EmployeesEO">
+          <modelElement href="Admin-Mirco-Service2.uml#_vX32cHUUEfCgLPzscxyopw"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_whvov3UUEfCgLPzscxyopw" name="updateEmployee">
+      <modelElement href="Admin-Mirco-Service2.uml#_v2570HUUEfCgLPzscxyopw"/>
+      <visibility xmi:id="_whvowHUUEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_whvowXUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_whvownUUEfCgLPzscxyopw">
+        <modelElement href="Admin-Mirco-Service2.uml#_v27xAHUUEfCgLPzscxyopw"/>
+        <type xmi:id="_whvow3UUEfCgLPzscxyopw" name="EmployeesEO">
+          <modelElement href="Admin-Mirco-Service2.uml#_vX32cHUUEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_whvoxHUUEfCgLPzscxyopw" name="employeeId">
+        <modelElement href="Admin-Mirco-Service2.uml#_v27J8HUUEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_whvoxXUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_whvoxnUUEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_whvox3UUEfCgLPzscxyopw" name="employee">
+        <modelElement href="Admin-Mirco-Service2.uml#_v27J8XUUEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_whvoyHUUEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_whvoyXUUEfCgLPzscxyopw" name="EmployeesEO">
+          <modelElement href="Admin-Mirco-Service2.uml#_vX32cHUUEfCgLPzscxyopw"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+</com.yattasolutions.uml.diagrams.classifier:ClassDiagram>

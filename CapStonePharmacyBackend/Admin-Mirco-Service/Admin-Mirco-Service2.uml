@@ -1,0 +1,1551 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:UMLLabProfile="http:///schemas/UMLLabProfile/NS/0" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xsi:schemaLocation="http:///schemas/UMLLabProfile/NS/0 pathmap://UMLLAB_PROFILES/UMLLab.profile.uml#UMLLabProfile-Annotation_2-UMLLabProfile">
+  <uml:Model xmi:id="_ufv7oHUUEfCgLPzscxyopw" name="Admin_Mirco_Service2">
+    <eAnnotations xmi:id="_uxbhgHUUEfCgLPzscxyopw" source="http://ns.yatta.de/umllab">
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_uxgaAHUUEfCgLPzscxyopw" source="codegen">
+        <details xmi:id="_uxgaAXUUEfCgLPzscxyopw" key="codegenDirectory" value="/Admin-Mirco-Service/src/main/java"/>
+        <details xmi:id="_waa4kHUUEfCgLPzscxyopw" key="AssociatedSourceCode" value="/Admin-Mirco-Service/src/main/java/training/iqgateway/AdminMircoServiceApplication.java;196897298/1;/Admin-Mirco-Service/src/main/java/training/iqgateway/ServiceImpl/EmployeeServiceImpl.java;2751352797/1;/Admin-Mirco-Service/src/main/java/training/iqgateway/ServiceImpl/RolesServiceImpl.java;2036178107/1;/Admin-Mirco-Service/src/main/java/training/iqgateway/config/MongoConfig.java;1478760013/1;/Admin-Mirco-Service/src/main/java/training/iqgateway/controller/AdminController.java;209248283/1;/Admin-Mirco-Service/src/main/java/training/iqgateway/entities/EmployeesEO.java;3954995707/1;/Admin-Mirco-Service/src/main/java/training/iqgateway/entities/RolesEO.java;1902453544/1;/Admin-Mirco-Service/src/main/java/training/iqgateway/repositories/EmployeeRepository.java;3079838907/1;/Admin-Mirco-Service/src/main/java/training/iqgateway/repositories/RolesRepository.java;2192820521/1;/Admin-Mirco-Service/src/main/java/training/iqgateway/services/EmployeeService.java;3041884071/1;/Admin-Mirco-Service/src/main/java/training/iqgateway/services/RolesService.java;1118570828/1;/Admin-Mirco-Service/src/test/java/training/iqgateway/AdminMircoServiceApplicationTests.java;3655458221/1;/Admin-Mirco-Service/src/test/java/training/iqgateway/controller/AdminControllerTest.java;3313627271/1;"/>
+      </contents>
+    </eAnnotations>
+    <elementImport xmi:id="_vTz10HUUEfCgLPzscxyopw">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+    </elementImport>
+    <elementImport xmi:id="_vT1D8HUUEfCgLPzscxyopw">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#byte"/>
+    </elementImport>
+    <elementImport xmi:id="_vT1D8XUUEfCgLPzscxyopw">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#char"/>
+    </elementImport>
+    <elementImport xmi:id="_vT1D8nUUEfCgLPzscxyopw">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#double"/>
+    </elementImport>
+    <elementImport xmi:id="_vT1D83UUEfCgLPzscxyopw">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+    </elementImport>
+    <elementImport xmi:id="_vT1rAHUUEfCgLPzscxyopw">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+    </elementImport>
+    <elementImport xmi:id="_vT1rAXUUEfCgLPzscxyopw">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#long"/>
+    </elementImport>
+    <elementImport xmi:id="_vT1rAnUUEfCgLPzscxyopw">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#short"/>
+    </elementImport>
+    <elementImport xmi:id="_vT2SEHUUEfCgLPzscxyopw">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </elementImport>
+    <packagedElement xmi:type="uml:Package" xmi:id="_vPy4gHUUEfCgLPzscxyopw" name="training">
+      <packagedElement xmi:type="uml:Package" xmi:id="_vQJd0HUUEfCgLPzscxyopw" name="iqgateway">
+        <packagedElement xmi:type="uml:Package" xmi:id="_vQYHUHUUEfCgLPzscxyopw" name="entities">
+          <packagedElement xmi:type="uml:Class" xmi:id="_vX32cHUUEfCgLPzscxyopw" name="EmployeesEO">
+            <ownedAttribute xmi:id="_v4tSoHUUEfCgLPzscxyopw" name="id" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+            <ownedAttribute xmi:id="_v4ugwHUUEfCgLPzscxyopw" name="employeeId" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+            <ownedAttribute xmi:id="_v4vu4nUUEfCgLPzscxyopw" name="firstname" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+            <ownedAttribute xmi:id="_v4w9A3UUEfCgLPzscxyopw" name="lastname" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+            <ownedAttribute xmi:id="_v4yyM3UUEfCgLPzscxyopw" name="password" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+            <ownedAttribute xmi:id="_v40nYnUUEfCgLPzscxyopw" name="email" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+            <ownedAttribute xmi:id="_v411h3UUEfCgLPzscxyopw" name="roleName" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Class" xmi:id="_vYGf8HUUEfCgLPzscxyopw" name="RolesEO">
+            <ownedAttribute xmi:id="_v4440HUUEfCgLPzscxyopw" name="id" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+            <ownedAttribute xmi:id="_v45f4nUUEfCgLPzscxyopw" name="name" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+            <ownedAttribute xmi:id="_v48jMHUUEfCgLPzscxyopw" name="description" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_vQYuYHUUEfCgLPzscxyopw" name="repositories">
+          <packagedElement xmi:type="uml:Interface" xmi:id="_vYMmkHUUEfCgLPzscxyopw" name="EmployeeRepository">
+            <generalization xmi:id="_v4J5AHUUEfCgLPzscxyopw" general="_v2wK0HUUEfCgLPzscxyopw"/>
+            <ownedOperation xmi:id="_vYPC0HUUEfCgLPzscxyopw" name="findByEmployeeId">
+              <ownedParameter xmi:id="_vYPp4HUUEfCgLPzscxyopw" name="employeeId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_v4MVQHUUEfCgLPzscxyopw" type="_vzwhMXUUEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_vYRfEXUUEfCgLPzscxyopw" name="findByEmail">
+              <ownedParameter xmi:id="_vYStMHUUEfCgLPzscxyopw" name="email">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_v4MVQXUUEfCgLPzscxyopw" type="_vzwhMXUUEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_vYWXkHUUEfCgLPzscxyopw" name="existsByEmail">
+              <ownedParameter xmi:id="_vYWXkXUUEfCgLPzscxyopw" name="email">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_vYW-oHUUEfCgLPzscxyopw" direction="return">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+              </ownedParameter>
+            </ownedOperation>
+            <ownedOperation xmi:id="_vYYMwHUUEfCgLPzscxyopw" name="existsByEmployeeId">
+              <ownedParameter xmi:id="_vYYz0HUUEfCgLPzscxyopw" name="employeeId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_vYYz0XUUEfCgLPzscxyopw" direction="return">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+              </ownedParameter>
+            </ownedOperation>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Interface" xmi:id="_vYdFQHUUEfCgLPzscxyopw" name="RolesRepository">
+            <generalization xmi:id="_v4M8UHUUEfCgLPzscxyopw" general="_v2wK0HUUEfCgLPzscxyopw"/>
+            <ownedOperation xmi:id="_vYfhgHUUEfCgLPzscxyopw" name="findByName">
+              <ownedParameter xmi:id="_vYfhgXUUEfCgLPzscxyopw" name="name">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_v23fkHUUEfCgLPzscxyopw" type="_vYGf8HUUEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_vQZVcHUUEfCgLPzscxyopw" name="services">
+          <packagedElement xmi:type="uml:Interface" xmi:id="_vYjy8HUUEfCgLPzscxyopw" name="EmployeeService">
+            <ownedAttribute xmi:id="_vYtj8HUUEfCgLPzscxyopw" name="allEmployees" visibility="package" type="_vX32cHUUEfCgLPzscxyopw" isOrdered="true" association="_v6TOEHUUEfCgLPzscxyopw">
+              <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_vYuLAHUUEfCgLPzscxyopw" value="*"/>
+            </ownedAttribute>
+            <ownedOperation xmi:id="_vYloIHUUEfCgLPzscxyopw" name="deleteById">
+              <ownedParameter xmi:id="_vYloIXUUEfCgLPzscxyopw" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+            </ownedOperation>
+            <ownedOperation xmi:id="_vYmPMHUUEfCgLPzscxyopw" name="findByEmployeeId">
+              <ownedParameter xmi:id="_vYm2QHUUEfCgLPzscxyopw" name="employeeId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_v4RNwHUUEfCgLPzscxyopw" type="_vzwhMXUUEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_vYorcHUUEfCgLPzscxyopw" name="findByEmail">
+              <ownedParameter xmi:id="_vYpSgHUUEfCgLPzscxyopw" name="email">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_v4R00HUUEfCgLPzscxyopw" type="_vzwhMXUUEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_vYsV0HUUEfCgLPzscxyopw" name="findById">
+              <ownedParameter xmi:id="_vYsV0XUUEfCgLPzscxyopw" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_v28YEHUUEfCgLPzscxyopw" type="_vX32cHUUEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_v24tsHUUEfCgLPzscxyopw" name="createEmployee">
+              <ownedParameter xmi:id="_v25UwHUUEfCgLPzscxyopw" name="employee" type="_vX32cHUUEfCgLPzscxyopw"/>
+              <ownedParameter xmi:id="_v25UwXUUEfCgLPzscxyopw" type="_vX32cHUUEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_v2570HUUEfCgLPzscxyopw" name="updateEmployee">
+              <ownedParameter xmi:id="_v27J8HUUEfCgLPzscxyopw" name="employeeId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_v27J8XUUEfCgLPzscxyopw" name="employee" type="_vX32cHUUEfCgLPzscxyopw"/>
+              <ownedParameter xmi:id="_v27xAHUUEfCgLPzscxyopw" type="_vX32cHUUEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Interface" xmi:id="_vYzqkHUUEfCgLPzscxyopw" name="RolesService">
+            <ownedOperation xmi:id="_vY04sHUUEfCgLPzscxyopw" name="findById">
+              <ownedParameter xmi:id="_vY04sXUUEfCgLPzscxyopw" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_v4TC8HUUEfCgLPzscxyopw" type="_vzwhMXUUEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_vY3U8HUUEfCgLPzscxyopw" name="findAllRoles">
+              <ownedParameter xmi:id="_vY38AHUUEfCgLPzscxyopw" type="_vYGf8HUUEfCgLPzscxyopw" isOrdered="true" direction="return">
+                <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_vY38AXUUEfCgLPzscxyopw" value="*"/>
+              </ownedParameter>
+            </ownedOperation>
+            <ownedOperation xmi:id="_vY5KIHUUEfCgLPzscxyopw" name="findByName">
+              <ownedParameter xmi:id="_vY5xMHUUEfCgLPzscxyopw" name="name">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_v4TqAHUUEfCgLPzscxyopw" type="_vzwhMXUUEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_vY80gHUUEfCgLPzscxyopw" name="deleteById">
+              <ownedParameter xmi:id="_vY80gXUUEfCgLPzscxyopw" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+            </ownedOperation>
+            <ownedOperation xmi:id="_v3ApgHUUEfCgLPzscxyopw" name="createRole">
+              <ownedParameter xmi:id="_v3BQkHUUEfCgLPzscxyopw" name="role" type="_vYGf8HUUEfCgLPzscxyopw"/>
+              <ownedParameter xmi:id="_v3B3oHUUEfCgLPzscxyopw" type="_vYGf8HUUEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_v3Ds0HUUEfCgLPzscxyopw" name="updateRole">
+              <ownedParameter xmi:id="_v3Ds0XUUEfCgLPzscxyopw" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_v3ET4HUUEfCgLPzscxyopw" name="updatedRole" type="_vYGf8HUUEfCgLPzscxyopw"/>
+              <ownedParameter xmi:id="_v3ET4XUUEfCgLPzscxyopw" type="_vYGf8HUUEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_v6TOEHUUEfCgLPzscxyopw" name="" memberEnd="_vYtj8HUUEfCgLPzscxyopw _v6T1IHUUEfCgLPzscxyopw">
+            <ownedEnd xmi:id="_v6T1IHUUEfCgLPzscxyopw" name="" type="_vYjy8HUUEfCgLPzscxyopw" association="_v6TOEHUUEfCgLPzscxyopw"/>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_vQ2BYHUUEfCgLPzscxyopw" name="ServiceImpl">
+          <packagedElement xmi:type="uml:Class" xmi:id="_vUHX0HUUEfCgLPzscxyopw" name="EmployeeServiceImpl">
+            <ownedAttribute xmi:id="_v4f3QHUUEfCgLPzscxyopw" name="employeeRepository" visibility="private" type="_vYMmkHUUEfCgLPzscxyopw" association="_v65D8HUUEfCgLPzscxyopw"/>
+            <interfaceRealization xmi:id="_v0XlMHUUEfCgLPzscxyopw" client="_vUHX0HUUEfCgLPzscxyopw" supplier="_vYjy8HUUEfCgLPzscxyopw" contract="_vYjy8HUUEfCgLPzscxyopw"/>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_v5n4oHUUEfCgLPzscxyopw" name="createEmployee" specification="_v0aBcHUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_v5n4oXUUEfCgLPzscxyopw" name="employee" type="_vX32cHUUEfCgLPzscxyopw"/>
+              <ownedParameter xmi:id="_v5n4onUUEfCgLPzscxyopw" type="_vX32cHUUEfCgLPzscxyopw" direction="return"/>
+              <language>java</language>
+              <body>if (employee.getEmployeeId() == null || employee.getEmployeeId().isEmpty()) {&#xD;
+         LocalDateTime now = LocalDateTime.now();&#xD;
+         DateTimeFormatter formatter = DateTimeFormatter.ofPattern(&quot;ddMMyyyyHHmmss&quot;);&#xD;
+         employee.setEmployeeId(&quot;EMP&quot; + now.format(formatter));&#xD;
+     }&#xD;
+&#xD;
+     // Validate email uniqueness&#xD;
+     if (employeeRepository.findByEmail(employee.getEmail()).isPresent()) {&#xD;
+         throw new RuntimeException(&quot;Email already exists&quot;);&#xD;
+     }&#xD;
+&#xD;
+     // Set unique ID if not exists&#xD;
+     if (employee.getId() == null || employee.getId().isEmpty()) {&#xD;
+         employee.setId(UUID.randomUUID().toString());&#xD;
+     }&#xD;
+&#xD;
+     return employeeRepository.save(employee);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_v5ofsHUUEfCgLPzscxyopw" name="updateEmployee" specification="_v0dEwHUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_v5ofsXUUEfCgLPzscxyopw" name="employeeId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_v5ofsnUUEfCgLPzscxyopw" name="updatedEmployee" type="_vX32cHUUEfCgLPzscxyopw"/>
+              <ownedParameter xmi:id="_v5ofs3UUEfCgLPzscxyopw" type="_vX32cHUUEfCgLPzscxyopw" direction="return"/>
+              <language>java</language>
+              <body>System.out.println(&quot;Updating employee with ID: &quot; + employeeId);&#xD;
+ 	System.out.println(&quot;Updated employee details: &quot; + updatedEmployee);&#xD;
+     EmployeesEO existingEmployee = employeeRepository.findByEmployeeId(employeeId)&#xD;
+             .orElseThrow(() -> new RuntimeException(&quot;Employee not found with ID: &quot; + employeeId));&#xD;
+&#xD;
+     // Update basic details&#xD;
+     existingEmployee.setFirstname(updatedEmployee.getFirstname());&#xD;
+     existingEmployee.setLastname(updatedEmployee.getLastname());&#xD;
+&#xD;
+     // Update email if changed&#xD;
+     if (!existingEmployee.getEmail().equals(updatedEmployee.getEmail())) {&#xD;
+         // Check if new email is unique&#xD;
+         if (employeeRepository.findByEmail(updatedEmployee.getEmail()).isPresent()) {&#xD;
+             throw new RuntimeException(&quot;Email already in use&quot;);&#xD;
+         }&#xD;
+         existingEmployee.setEmail(updatedEmployee.getEmail());&#xD;
+     }&#xD;
+&#xD;
+     // Update role if provided&#xD;
+     if (updatedEmployee.getRoleName() != null) {&#xD;
+         existingEmployee.setRoleName(updatedEmployee.getRoleName());&#xD;
+     }&#xD;
+&#xD;
+     // Update password if provided&#xD;
+     if (updatedEmployee.getPassword() != null &amp;&amp; !updatedEmployee.getPassword().isEmpty()) {&#xD;
+         existingEmployee.setPassword(updatedEmployee.getPassword());&#xD;
+     }&#xD;
+&#xD;
+     return employeeRepository.save(existingEmployee);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_v5pGwHUUEfCgLPzscxyopw" name="deleteById" specification="_vUM3YHUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_v5pGwXUUEfCgLPzscxyopw" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <language>java</language>
+              <body>if (employeeRepository.existsById(id)) {&#xD;
+     	employeeRepository.deleteById(id);&#xD;
+     } else {&#xD;
+         throw new RuntimeException(&quot;Employee not found with id: &quot; + id);&#xD;
+     }&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_v5pt0HUUEfCgLPzscxyopw" name="findByEmployeeId" specification="_vURI0HUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_v5pt0XUUEfCgLPzscxyopw" name="employeeId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_v5pt0nUUEfCgLPzscxyopw" type="_vzwhMXUUEfCgLPzscxyopw" direction="return"/>
+              <language>java</language>
+              <body>return employeeRepository.findByEmployeeId(employeeId);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_v5qU4HUUEfCgLPzscxyopw" name="findByEmail" specification="_vUbg4HUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_v5qU4XUUEfCgLPzscxyopw" name="email">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_v5qU4nUUEfCgLPzscxyopw" type="_vzwhMXUUEfCgLPzscxyopw" direction="return"/>
+              <language>java</language>
+              <body>return employeeRepository.findByEmail(email);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_v5q78HUUEfCgLPzscxyopw" name="findById" specification="_vUi1oHUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_v5q78XUUEfCgLPzscxyopw" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_v5q78nUUEfCgLPzscxyopw" type="_vX32cHUUEfCgLPzscxyopw" direction="return"/>
+              <language>java</language>
+              <body>return employeeRepository.findById(id)&#xD;
+             .orElseThrow(() -> new RuntimeException(&quot;Employee not found with ID: &quot; + id));&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_v5rjAHUUEfCgLPzscxyopw" name="getAllEmployees" specification="_vUnuIHUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_v5rjAXUUEfCgLPzscxyopw" type="_vX32cHUUEfCgLPzscxyopw" isOrdered="true" direction="return">
+                <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_v5rjAnUUEfCgLPzscxyopw" value="*"/>
+              </ownedParameter>
+              <language>java</language>
+              <body>return employeeRepository.findAll();&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedOperation xmi:id="_vUM3YHUUEfCgLPzscxyopw" name="deleteById" method="_v5pGwHUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_vUNecHUUEfCgLPzscxyopw" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+            </ownedOperation>
+            <ownedOperation xmi:id="_vURI0HUUEfCgLPzscxyopw" name="findByEmployeeId" method="_v5pt0HUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_vUSW8HUUEfCgLPzscxyopw" name="employeeId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_v3z6wHUUEfCgLPzscxyopw" type="_vzwhMXUUEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_vUbg4HUUEfCgLPzscxyopw" name="findByEmail" method="_v5qU4HUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_vUcH8HUUEfCgLPzscxyopw" name="email">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_v30h0HUUEfCgLPzscxyopw" type="_vzwhMXUUEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_vUi1oHUUEfCgLPzscxyopw" name="findById" method="_v5q78HUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_vUjcsHUUEfCgLPzscxyopw" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_v0fhAHUUEfCgLPzscxyopw" type="_vX32cHUUEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_vUnuIHUUEfCgLPzscxyopw" name="getAllEmployees" method="_v5rjAHUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_vUoVMHUUEfCgLPzscxyopw" type="_vX32cHUUEfCgLPzscxyopw" isOrdered="true" direction="return">
+                <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_vUoVMXUUEfCgLPzscxyopw" value="*"/>
+              </ownedParameter>
+            </ownedOperation>
+            <ownedOperation xmi:id="_v0aBcHUUEfCgLPzscxyopw" name="createEmployee" method="_v5n4oHUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_v0aogHUUEfCgLPzscxyopw" name="employee" type="_vX32cHUUEfCgLPzscxyopw"/>
+              <ownedParameter xmi:id="_v0aogXUUEfCgLPzscxyopw" type="_vX32cHUUEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_v0dEwHUUEfCgLPzscxyopw" name="updateEmployee" method="_v5ofsHUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_v0dr0HUUEfCgLPzscxyopw" name="employeeId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_v0dr0XUUEfCgLPzscxyopw" name="updatedEmployee" type="_vX32cHUUEfCgLPzscxyopw"/>
+              <ownedParameter xmi:id="_v0eS4HUUEfCgLPzscxyopw" type="_vX32cHUUEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Class" xmi:id="_vU_hkHUUEfCgLPzscxyopw" name="RolesServiceImpl">
+            <ownedAttribute xmi:id="_v4jhoHUUEfCgLPzscxyopw" name="rolesRepository" visibility="private" type="_vYdFQHUUEfCgLPzscxyopw" association="_v6-jgHUUEfCgLPzscxyopw"/>
+            <interfaceRealization xmi:id="_v0jLYHUUEfCgLPzscxyopw" client="_vU_hkHUUEfCgLPzscxyopw" supplier="_vYzqkHUUEfCgLPzscxyopw" contract="_vYzqkHUUEfCgLPzscxyopw"/>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_v5sxIHUUEfCgLPzscxyopw" name="createRole" specification="_v0jycHUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_v5sxIXUUEfCgLPzscxyopw" name="role" type="_vYGf8HUUEfCgLPzscxyopw"/>
+              <ownedParameter xmi:id="_v5sxInUUEfCgLPzscxyopw" type="_vYGf8HUUEfCgLPzscxyopw" direction="return"/>
+              <language>java</language>
+              <body>return rolesRepository.save(role);&#xD;
+	</body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_v5t_QHUUEfCgLPzscxyopw" name="findAllRoles" specification="_vVGPQHUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_v5t_QXUUEfCgLPzscxyopw" type="_vYGf8HUUEfCgLPzscxyopw" isOrdered="true" direction="return">
+                <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_v5t_QnUUEfCgLPzscxyopw" value="*"/>
+              </ownedParameter>
+              <language>java</language>
+              <body>return rolesRepository.findAll();&#xD;
+	</body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_v5umUHUUEfCgLPzscxyopw" name="findById" specification="_vVJ5oHUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_v5umUXUUEfCgLPzscxyopw" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_v5umUnUUEfCgLPzscxyopw" type="_vzwhMXUUEfCgLPzscxyopw" direction="return"/>
+              <language>java</language>
+              <body>return rolesRepository.findById(id);&#xD;
+	</body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_v5umU3UUEfCgLPzscxyopw" name="findByName" specification="_vVScgHUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_v5umVHUUEfCgLPzscxyopw" name="name">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_v5umVXUUEfCgLPzscxyopw" type="_vzwhMXUUEfCgLPzscxyopw" direction="return"/>
+              <language>java</language>
+              <body>System.out.println(&quot;Finding role by name: &quot; + name);&#xD;
+		return rolesRepository.findByName(name) != null ? 
+				Optional.of(rolesRepository.findByName(name)) : Optional.empty();&#xD;
+	</body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_v5vNYHUUEfCgLPzscxyopw" name="updateRole" specification="_v0mOsHUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_v5vNYXUUEfCgLPzscxyopw" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_v5vNYnUUEfCgLPzscxyopw" name="updatedRole" type="_vYGf8HUUEfCgLPzscxyopw"/>
+              <ownedParameter xmi:id="_v5vNY3UUEfCgLPzscxyopw" type="_vYGf8HUUEfCgLPzscxyopw" direction="return"/>
+              <language>java</language>
+              <body>RolesEO existingRole= rolesRepository.findById(id)
+				.orElseThrow(() -> new RuntimeException(&quot;Role not found with id: &quot; + id));&#xD;
+		 existingRole.setDescription(updatedRole.getDescription());&#xD;
+		 return rolesRepository.save(existingRole);&#xD;
+	</body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_v5v0cHUUEfCgLPzscxyopw" name="deleteById" specification="_vVaYUHUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_v5v0cXUUEfCgLPzscxyopw" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <language>java</language>
+              <body>rolesRepository.deleteById(id);&#xD;
+		&#xD;
+	</body>
+            </ownedBehavior>
+            <ownedOperation xmi:id="_vVGPQHUUEfCgLPzscxyopw" name="findAllRoles" method="_v5t_QHUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_vVG2UHUUEfCgLPzscxyopw" type="_vYGf8HUUEfCgLPzscxyopw" isOrdered="true" direction="return">
+                <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_vVG2UXUUEfCgLPzscxyopw" value="*"/>
+              </ownedParameter>
+            </ownedOperation>
+            <ownedOperation xmi:id="_vVJ5oHUUEfCgLPzscxyopw" name="findById" method="_v5umUHUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_vVKgsHUUEfCgLPzscxyopw" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_v32-EHUUEfCgLPzscxyopw" type="_vzwhMXUUEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_vVScgHUUEfCgLPzscxyopw" name="findByName" method="_v5umU3UUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_vVTDkHUUEfCgLPzscxyopw" name="name">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_v34MMHUUEfCgLPzscxyopw" type="_vzwhMXUUEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_vVaYUHUUEfCgLPzscxyopw" name="deleteById" method="_v5v0cHUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_vVa_YHUUEfCgLPzscxyopw" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+            </ownedOperation>
+            <ownedOperation xmi:id="_v0jycHUUEfCgLPzscxyopw" name="createRole" method="_v5sxIHUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_v0kZgHUUEfCgLPzscxyopw" name="role" type="_vYGf8HUUEfCgLPzscxyopw"/>
+              <ownedParameter xmi:id="_v0kZgXUUEfCgLPzscxyopw" type="_vYGf8HUUEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_v0mOsHUUEfCgLPzscxyopw" name="updateRole" method="_v5vNYHUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_v0m1wHUUEfCgLPzscxyopw" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_v0m1wXUUEfCgLPzscxyopw" name="updatedRole" type="_vYGf8HUUEfCgLPzscxyopw"/>
+              <ownedParameter xmi:id="_v0nc0HUUEfCgLPzscxyopw" type="_vYGf8HUUEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_v65D8HUUEfCgLPzscxyopw" name="" memberEnd="_v65rAHUUEfCgLPzscxyopw _v4f3QHUUEfCgLPzscxyopw">
+            <ownedEnd xmi:id="_v65rAHUUEfCgLPzscxyopw" name="" type="_vUHX0HUUEfCgLPzscxyopw" association="_v65D8HUUEfCgLPzscxyopw"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_v6-jgHUUEfCgLPzscxyopw" name="" memberEnd="_v6-jgXUUEfCgLPzscxyopw _v4jhoHUUEfCgLPzscxyopw">
+            <ownedEnd xmi:id="_v6-jgXUUEfCgLPzscxyopw" name="" type="_vU_hkHUUEfCgLPzscxyopw" association="_v6-jgHUUEfCgLPzscxyopw"/>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_vRapIHUUEfCgLPzscxyopw" name="config"/>
+        <packagedElement xmi:type="uml:Package" xmi:id="_vR2G8HUUEfCgLPzscxyopw" name="controller">
+          <packagedElement xmi:type="uml:Class" xmi:id="_vV4SYHUUEfCgLPzscxyopw" name="AdminController">
+            <ownedAttribute xmi:id="_v4nzEHUUEfCgLPzscxyopw" name="roleService" visibility="private" type="_vYzqkHUUEfCgLPzscxyopw" association="_v7Bm0XUUEfCgLPzscxyopw"/>
+            <ownedAttribute xmi:id="_v4poQHUUEfCgLPzscxyopw" name="employeeService" visibility="private" type="_vYjy8HUUEfCgLPzscxyopw" association="_v7EDEHUUEfCgLPzscxyopw"/>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_v5xCkHUUEfCgLPzscxyopw" name="fetAllRoles" specification="_vWEfoHUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_v5xCkXUUEfCgLPzscxyopw" type="_v08M8HUUEfCgLPzscxyopw" direction="return"/>
+              <language>java</language>
+              <body>List&lt;RolesEO> roles= roleService.findAllRoles();&#xD;
+		return ResponseEntity.ok(roles);&#xD;
+	</body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_v5yQsHUUEfCgLPzscxyopw" name="fetchbyRoleName" specification="_vWJ_MHUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_v5yQsXUUEfCgLPzscxyopw" name="roleName">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_v5yQsnUUEfCgLPzscxyopw" type="_v08M8HUUEfCgLPzscxyopw" direction="return"/>
+              <language>java</language>
+              <body>Optional&lt;RolesEO> role = roleService.findByName(roleName);&#xD;
+	       return role.map(ResponseEntity::ok)
+	               .orElseGet(() -> ResponseEntity.notFound().build());&#xD;
+		&#xD;
+	</body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_v5y3wHUUEfCgLPzscxyopw" name="fetchbyId" specification="_vWRT8HUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_v5y3wXUUEfCgLPzscxyopw" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_v5y3wnUUEfCgLPzscxyopw" type="_v08M8HUUEfCgLPzscxyopw" direction="return"/>
+              <language>java</language>
+              <body>return roleService.findById(id)&#xD;
+             .map(ResponseEntity::ok)&#xD;
+             .orElse(ResponseEntity.notFound().build());&#xD;
+		&#xD;
+	</body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_v5ze0HUUEfCgLPzscxyopw" name="createRole" specification="_v1YR0HUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_v5ze0XUUEfCgLPzscxyopw" name="role" type="_vYGf8HUUEfCgLPzscxyopw"/>
+              <ownedParameter xmi:id="_v5ze0nUUEfCgLPzscxyopw" type="_v08M8HUUEfCgLPzscxyopw" direction="return"/>
+              <language>java</language>
+              <body>RolesEO createdRole = roleService.createRole(role);
+		if (createdRole == null) {	
+			return ResponseEntity.status(HttpStatus.SC_BAD_REQUEST).build();
+		}&#xD;
+     return ResponseEntity.ok(createdRole);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_v50F4HUUEfCgLPzscxyopw" name="updateRole" specification="_v1eYcHUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_v50F4XUUEfCgLPzscxyopw" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_v50F4nUUEfCgLPzscxyopw" name="role" type="_vYGf8HUUEfCgLPzscxyopw"/>
+              <ownedParameter xmi:id="_v50F43UUEfCgLPzscxyopw" type="_v08M8HUUEfCgLPzscxyopw" direction="return"/>
+              <language>java</language>
+              <body>RolesEO updatedRole = roleService.updateRole(id, role);&#xD;
+     return ResponseEntity.ok(updatedRole);&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_v50s8HUUEfCgLPzscxyopw" name="deleteRoleById" specification="_vWbsAHUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_v50s8XUUEfCgLPzscxyopw" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_v50s8nUUEfCgLPzscxyopw" type="_v08M8HUUEfCgLPzscxyopw" direction="return"/>
+              <language>java</language>
+              <body>if(roleService.findById(id) == null) {&#xD;
+			return ResponseEntity.notFound().build();&#xD;
+		}&#xD;
+		roleService.deleteById(id);&#xD;
+		return ResponseEntity.noContent().build();&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_v50s83UUEfCgLPzscxyopw" name="getAllEmployees" specification="_vWldAXUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_v50s9HUUEfCgLPzscxyopw" type="_v08M8HUUEfCgLPzscxyopw" direction="return"/>
+              <language>java</language>
+              <body>List&lt;EmployeesEO> employees = employeeService.getAllEmployees();
+		return ResponseEntity.ok(employees);
+	</body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_v51UAHUUEfCgLPzscxyopw" name="createEmployee" specification="_v1lGIHUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_v51UAXUUEfCgLPzscxyopw" name="employee" type="_vX32cHUUEfCgLPzscxyopw"/>
+              <ownedParameter xmi:id="_v51UAnUUEfCgLPzscxyopw" type="_v08M8HUUEfCgLPzscxyopw" direction="return"/>
+              <language>java</language>
+              <body>EmployeesEO createdEmployee = employeeService.createEmployee(employee);
+		if (createdEmployee == null) {
+			return ResponseEntity.status(HttpStatus.SC_BAD_REQUEST).build();
+		}
+		return ResponseEntity.ok(createdEmployee);
+	</body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_v517EHUUEfCgLPzscxyopw" name="updateEmployee" specification="_v2ByEHUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_v517EXUUEfCgLPzscxyopw" name="employeeId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_v517EnUUEfCgLPzscxyopw" name="employee" type="_vX32cHUUEfCgLPzscxyopw"/>
+              <ownedParameter xmi:id="_v517E3UUEfCgLPzscxyopw" type="_v08M8HUUEfCgLPzscxyopw" direction="return"/>
+              <language>java</language>
+              <body>EmployeesEO updatedEmployee = employeeService.updateEmployee(employeeId, employee);
+		return ResponseEntity.ok(updatedEmployee);
+	</body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_v517FHUUEfCgLPzscxyopw" name="deleteEmployeeById" specification="_vW3w4HUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_v517FXUUEfCgLPzscxyopw" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_v517FnUUEfCgLPzscxyopw" type="_v08M8HUUEfCgLPzscxyopw" direction="return"/>
+              <language>java</language>
+              <body>if(employeeService.findById(id) == null) {
+			return ResponseEntity.notFound().build();
+		}
+		employeeService.deleteById(id);
+		return ResponseEntity.noContent().build();
+	</body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_v52iIHUUEfCgLPzscxyopw" name="getEmployeeByEmail" specification="_vXI2oHUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_v52iIXUUEfCgLPzscxyopw" name="email">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_v52iInUUEfCgLPzscxyopw" type="_v08M8HUUEfCgLPzscxyopw" direction="return"/>
+              <language>java</language>
+              <body>Optional&lt;EmployeesEO> employee = employeeService.findByEmail(email);
+		return employee.map(ResponseEntity::ok)
+				.orElse(ResponseEntity.notFound().build());
+	</body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_v53JMHUUEfCgLPzscxyopw" name="getEmployeebyId" specification="_vXPkUHUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_v53JMXUUEfCgLPzscxyopw" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_v53JMnUUEfCgLPzscxyopw" type="_v08M8HUUEfCgLPzscxyopw" direction="return"/>
+              <language>java</language>
+              <body>EmployeesEO employee = employeeService.findById(id);
+		if (employee == null) {
+			return ResponseEntity.notFound().build();
+		}
+		return ResponseEntity.ok(employee);
+	</body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_v53JM3UUEfCgLPzscxyopw" name="getEmployeeByEmployeeId" specification="_vXYuQHUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_v53JNHUUEfCgLPzscxyopw" name="employeeId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_v53JNXUUEfCgLPzscxyopw" type="_v08M8HUUEfCgLPzscxyopw" direction="return"/>
+              <language>java</language>
+              <body>Optional&lt;EmployeesEO> employee = employeeService.findByEmployeeId(employeeId);
+		return employee.map(ResponseEntity::ok)
+				.orElse(ResponseEntity.notFound().build());
+	</body>
+            </ownedBehavior>
+            <ownedOperation xmi:id="_vWEfoHUUEfCgLPzscxyopw" name="fetAllRoles" method="_v5xCkHUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_v38doHUUEfCgLPzscxyopw" type="_v08M8HUUEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_vWJ_MHUUEfCgLPzscxyopw" name="fetchbyRoleName" method="_v5yQsHUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_vWKmQHUUEfCgLPzscxyopw" name="roleName">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_v39EsHUUEfCgLPzscxyopw" type="_v08M8HUUEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_vWRT8HUUEfCgLPzscxyopw" name="fetchbyId" method="_v5y3wHUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_vWRT8XUUEfCgLPzscxyopw" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_v3_g8HUUEfCgLPzscxyopw" type="_v08M8HUUEfCgLPzscxyopw" direction="return"/>
+              <ownedParameter xmi:id="_vWcTEHUUEfCgLPzscxyopw" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+            </ownedOperation>
+            <ownedOperation xmi:id="_vWbsAHUUEfCgLPzscxyopw" name="deleteRoleById" method="_v50s8HUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_v4CkQHUUEfCgLPzscxyopw" type="_v08M8HUUEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_vWldAXUUEfCgLPzscxyopw" name="getAllEmployees" method="_v50s83UUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_v4DyYHUUEfCgLPzscxyopw" type="_v08M8HUUEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_vW3w4HUUEfCgLPzscxyopw" name="deleteEmployeeById" method="_v517FHUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_vW3w4XUUEfCgLPzscxyopw" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_v4FnkHUUEfCgLPzscxyopw" type="_v08M8HUUEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_vXI2oHUUEfCgLPzscxyopw" name="getEmployeeByEmail" method="_v52iIHUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_vXJdsHUUEfCgLPzscxyopw" name="email">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_v4GOoHUUEfCgLPzscxyopw" type="_v08M8HUUEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_vXPkUHUUEfCgLPzscxyopw" name="getEmployeebyId" method="_v53JMHUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_vXRZgHUUEfCgLPzscxyopw" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_v4GOoXUUEfCgLPzscxyopw" type="_v08M8HUUEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_vXYuQHUUEfCgLPzscxyopw" name="getEmployeeByEmployeeId" method="_v53JM3UUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_vXYuQXUUEfCgLPzscxyopw" name="employeeId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_v4G1sHUUEfCgLPzscxyopw" type="_v08M8HUUEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_v1YR0HUUEfCgLPzscxyopw" name="createRole" method="_v5ze0HUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_v1Y44HUUEfCgLPzscxyopw" name="role" type="_vYGf8HUUEfCgLPzscxyopw"/>
+              <ownedParameter xmi:id="_v4AIAHUUEfCgLPzscxyopw" type="_v08M8HUUEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_v1eYcHUUEfCgLPzscxyopw" name="updateRole" method="_v50F4HUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_v1eYcXUUEfCgLPzscxyopw" name="id">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_v1eYcnUUEfCgLPzscxyopw" name="role" type="_vYGf8HUUEfCgLPzscxyopw"/>
+              <ownedParameter xmi:id="_v4B9MHUUEfCgLPzscxyopw" type="_v08M8HUUEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_v1lGIHUUEfCgLPzscxyopw" name="createEmployee" method="_v51UAHUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_v1ltMHUUEfCgLPzscxyopw" name="employee" type="_vX32cHUUEfCgLPzscxyopw"/>
+              <ownedParameter xmi:id="_v4EZcHUUEfCgLPzscxyopw" type="_v08M8HUUEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_v2ByEHUUEfCgLPzscxyopw" name="updateEmployee" method="_v517EHUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_v2CZIHUUEfCgLPzscxyopw" name="employeeId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_v2DAMHUUEfCgLPzscxyopw" name="employee" type="_vX32cHUUEfCgLPzscxyopw"/>
+              <ownedParameter xmi:id="_v4FAgHUUEfCgLPzscxyopw" type="_v08M8HUUEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Class" xmi:id="_vZGlgHUUEfCgLPzscxyopw" name="AdminControllerTest">
+            <eAnnotations xmi:id="_vZHMkHUUEfCgLPzscxyopw" source="http://ns.yatta.de/umllab">
+              <contents xmi:type="ecore:EAnnotation" xmi:id="_vZHMkXUUEfCgLPzscxyopw" source="codegen">
+                <details xmi:id="_vZHMknUUEfCgLPzscxyopw" key="codegenDirectory" value="/Admin-Mirco-Service/src/test/java"/>
+              </contents>
+            </eAnnotations>
+            <ownedAttribute xmi:id="_v4-_cHUUEfCgLPzscxyopw" name="mockMvc" visibility="private" type="_v3P6EXUUEfCgLPzscxyopw" association="_v7KwwXUUEfCgLPzscxyopw"/>
+            <ownedAttribute xmi:id="_v5ANkHUUEfCgLPzscxyopw" name="objectMapper" visibility="private" type="_v3JMYHUUEfCgLPzscxyopw" association="_v7NNAHUUEfCgLPzscxyopw"/>
+            <ownedAttribute xmi:id="_v5BbsHUUEfCgLPzscxyopw" name="roleService" visibility="private" type="_vYzqkHUUEfCgLPzscxyopw" association="_v7hWEHUUEfCgLPzscxyopw"/>
+            <ownedAttribute xmi:id="_v5Cp0nUUEfCgLPzscxyopw" name="employeeService" visibility="private" type="_vYjy8HUUEfCgLPzscxyopw" association="_v7lAcHUUEfCgLPzscxyopw"/>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_v59P0HUUEfCgLPzscxyopw" name="createSampleRole" specification="_vZKP4HUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_v59P0XUUEfCgLPzscxyopw" type="_vYGf8HUUEfCgLPzscxyopw" direction="return"/>
+              <language>java</language>
+              <body>RolesEO role = new RolesEO();&#xD;
+     role.setId(&quot;role1&quot;);&#xD;
+     role.setName(&quot;ADMIN&quot;);&#xD;
+     role.setDescription(&quot;Administrator Role&quot;);&#xD;
+     return role;&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_v5924HUUEfCgLPzscxyopw" name="createSampleEmployee" specification="_vZLeAHUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_v5924XUUEfCgLPzscxyopw" type="_vX32cHUUEfCgLPzscxyopw" direction="return"/>
+              <language>java</language>
+              <body>EmployeesEO employee = new EmployeesEO();&#xD;
+     employee.setId(&quot;emp1&quot;);&#xD;
+     employee.setEmployeeId(&quot;EMP001&quot;);&#xD;
+     employee.setFirstname(&quot;John&quot;);&#xD;
+     employee.setLastname(&quot;Doe&quot;);&#xD;
+     employee.setEmail(&quot;john.doe@example.com&quot;);&#xD;
+     employee.setPassword(&quot;password123&quot;);&#xD;
+     employee.setRoleName(&quot;ADMIN&quot;);&#xD;
+     return employee;&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_v5-d8HUUEfCgLPzscxyopw" name="testFetchAllRoles" specification="_vZMFEXUUEfCgLPzscxyopw">
+              <language>java</language>
+              <body>RolesEO role = createSampleRole();&#xD;
+     Mockito.when(roleService.findAllRoles()).thenReturn(Collections.singletonList(role));&#xD;
+&#xD;
+     mockMvc.perform(get(&quot;/admin/roles&quot;)&#xD;
+             .contentType(MediaType.APPLICATION_JSON))&#xD;
+             .andExpect(status().isOk())&#xD;
+             .andExpect(jsonPath(&quot;$[0].name&quot;, is(role.getName())));&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_v5-d8XUUEfCgLPzscxyopw" name="testFetchRoleByName" specification="_vZN6QHUUEfCgLPzscxyopw">
+              <language>java</language>
+              <body>RolesEO role = createSampleRole();&#xD;
+     Mockito.when(roleService.findByName(&quot;ADMIN&quot;)).thenReturn(Optional.of(role));&#xD;
+&#xD;
+     mockMvc.perform(get(&quot;/admin/role/name/ADMIN&quot;)&#xD;
+             .contentType(MediaType.APPLICATION_JSON))&#xD;
+             .andExpect(status().isOk())&#xD;
+             .andExpect(jsonPath(&quot;$.name&quot;, is(role.getName())));&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_v5-d8nUUEfCgLPzscxyopw" name="testFetchRoleById" specification="_vZPvcHUUEfCgLPzscxyopw">
+              <language>java</language>
+              <body>RolesEO role = createSampleRole();&#xD;
+     Mockito.when(roleService.findById(&quot;role1&quot;)).thenReturn(Optional.of(role));&#xD;
+&#xD;
+     mockMvc.perform(get(&quot;/admin/role/id/role1&quot;)&#xD;
+             .contentType(MediaType.APPLICATION_JSON))&#xD;
+             .andExpect(status().isOk())&#xD;
+             .andExpect(jsonPath(&quot;$.name&quot;, is(role.getName())));&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_v6ATIHUUEfCgLPzscxyopw" name="testCreateRole" specification="_vZQ9kXUUEfCgLPzscxyopw">
+              <language>java</language>
+              <body>RolesEO role = createSampleRole();&#xD;
+     Mockito.when(roleService.createRole(Mockito.any(RolesEO.class))).thenReturn(role);&#xD;
+&#xD;
+     mockMvc.perform(post(&quot;/admin/role/add&quot;)&#xD;
+             .contentType(MediaType.APPLICATION_JSON)&#xD;
+             .content(objectMapper.writeValueAsString(role)))&#xD;
+             .andExpect(status().isOk())&#xD;
+             .andExpect(jsonPath(&quot;$.name&quot;, is(role.getName())));&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_v6A6MHUUEfCgLPzscxyopw" name="testUpdateRole" specification="_vZSywHUUEfCgLPzscxyopw">
+              <language>java</language>
+              <body>RolesEO role = createSampleRole();&#xD;
+     role.setDescription(&quot;Updated Description&quot;);&#xD;
+     Mockito.when(roleService.updateRole(Mockito.eq(&quot;role1&quot;), Mockito.any(RolesEO.class))).thenReturn(role);&#xD;
+&#xD;
+     mockMvc.perform(put(&quot;/admin/role/role1&quot;)&#xD;
+             .contentType(MediaType.APPLICATION_JSON)&#xD;
+             .content(objectMapper.writeValueAsString(role)))&#xD;
+             .andExpect(status().isOk())&#xD;
+             .andExpect(jsonPath(&quot;$.description&quot;, is(&quot;Updated Description&quot;)));&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_v6BhQHUUEfCgLPzscxyopw" name="testDeleteRole" specification="_vZUA4XUUEfCgLPzscxyopw">
+              <language>java</language>
+              <body>RolesEO role = createSampleRole();&#xD;
+     Mockito.when(roleService.findById(&quot;role1&quot;)).thenReturn(Optional.of(role));&#xD;
+     Mockito.doNothing().when(roleService).deleteById(&quot;role1&quot;);&#xD;
+&#xD;
+     mockMvc.perform(delete(&quot;/admin/roles/role1&quot;))&#xD;
+             .andExpect(status().isNoContent());&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_v6BhQXUUEfCgLPzscxyopw" name="testGetAllEmployees" specification="_vZVPAXUUEfCgLPzscxyopw">
+              <language>java</language>
+              <body>EmployeesEO employee = createSampleEmployee();&#xD;
+     Mockito.when(employeeService.getAllEmployees()).thenReturn(Collections.singletonList(employee));&#xD;
+&#xD;
+     mockMvc.perform(get(&quot;/admin/employees&quot;)&#xD;
+             .contentType(MediaType.APPLICATION_JSON))&#xD;
+             .andExpect(status().isOk())&#xD;
+             .andExpect(jsonPath(&quot;$[0].email&quot;, is(employee.getEmail())));&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_v6CIUHUUEfCgLPzscxyopw" name="testCreateEmployee" specification="_vZXEMHUUEfCgLPzscxyopw">
+              <language>java</language>
+              <body>EmployeesEO employee = createSampleEmployee();&#xD;
+     Mockito.when(employeeService.createEmployee(Mockito.any(EmployeesEO.class))).thenReturn(employee);&#xD;
+&#xD;
+     mockMvc.perform(post(&quot;/admin/employee/add&quot;)&#xD;
+             .contentType(MediaType.APPLICATION_JSON)&#xD;
+             .content(objectMapper.writeValueAsString(employee)))&#xD;
+             .andExpect(status().isOk())&#xD;
+             .andExpect(jsonPath(&quot;$.email&quot;, is(employee.getEmail())));&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_v6CIUXUUEfCgLPzscxyopw" name="testUpdateEmployee" specification="_vZYSUnUUEfCgLPzscxyopw">
+              <language>java</language>
+              <body>EmployeesEO employee = createSampleEmployee();&#xD;
+     employee.setFirstname(&quot;Updated&quot;);&#xD;
+     Mockito.when(employeeService.updateEmployee(Mockito.eq(&quot;emp1&quot;), Mockito.any(EmployeesEO.class))).thenReturn(employee);&#xD;
+&#xD;
+     mockMvc.perform(put(&quot;/admin/employee/emp1&quot;)&#xD;
+             .contentType(MediaType.APPLICATION_JSON)&#xD;
+             .content(objectMapper.writeValueAsString(employee)))&#xD;
+             .andExpect(status().isOk())&#xD;
+             .andExpect(jsonPath(&quot;$.firstname&quot;, is(&quot;Updated&quot;)));&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_v6CIUnUUEfCgLPzscxyopw" name="testGetEmployeeByEmail" specification="_vZbVoHUUEfCgLPzscxyopw">
+              <language>java</language>
+              <body>EmployeesEO employee = createSampleEmployee();&#xD;
+     Mockito.when(employeeService.findByEmail(&quot;john.doe@example.com&quot;)).thenReturn(Optional.of(employee));&#xD;
+&#xD;
+     mockMvc.perform(get(&quot;/admin/employee/email/john.doe@example.com&quot;)&#xD;
+             .contentType(MediaType.APPLICATION_JSON))&#xD;
+             .andExpect(status().isOk())&#xD;
+             .andExpect(jsonPath(&quot;$.email&quot;, is(employee.getEmail())));&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_v6CIU3UUEfCgLPzscxyopw" name="testGetEmployeeById" specification="_vZfnEHUUEfCgLPzscxyopw">
+              <language>java</language>
+              <body>EmployeesEO employee = createSampleEmployee();&#xD;
+     Mockito.when(employeeService.findById(&quot;emp1&quot;)).thenReturn(employee);&#xD;
+&#xD;
+     mockMvc.perform(get(&quot;/admin/employee/id/emp1&quot;)&#xD;
+             .contentType(MediaType.APPLICATION_JSON))&#xD;
+             .andExpect(status().isOk())&#xD;
+             .andExpect(jsonPath(&quot;$.email&quot;, is(employee.getEmail())));&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_v6CvYHUUEfCgLPzscxyopw" name="testGetEmployeeByEmployeeId" specification="_vZiqYHUUEfCgLPzscxyopw">
+              <language>java</language>
+              <body>EmployeesEO employee = createSampleEmployee();&#xD;
+     Mockito.when(employeeService.findByEmployeeId(&quot;EMP001&quot;)).thenReturn(Optional.of(employee));&#xD;
+&#xD;
+     mockMvc.perform(get(&quot;/admin/employee/employeeId/EMP001&quot;)&#xD;
+             .contentType(MediaType.APPLICATION_JSON))&#xD;
+             .andExpect(status().isOk())&#xD;
+             .andExpect(jsonPath(&quot;$.employeeId&quot;, is(employee.getEmployeeId())));&#xD;
+ </body>
+            </ownedBehavior>
+            <ownedOperation xmi:id="_vZKP4HUUEfCgLPzscxyopw" name="createSampleRole" visibility="private" method="_v59P0HUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_v3dVcHUUEfCgLPzscxyopw" type="_vYGf8HUUEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_vZLeAHUUEfCgLPzscxyopw" name="createSampleEmployee" visibility="private" method="_v5924HUUEfCgLPzscxyopw">
+              <ownedParameter xmi:id="_v3d8gHUUEfCgLPzscxyopw" type="_vX32cHUUEfCgLPzscxyopw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_vZMFEXUUEfCgLPzscxyopw" name="testFetchAllRoles" method="_v5-d8HUUEfCgLPzscxyopw"/>
+            <ownedOperation xmi:id="_vZN6QHUUEfCgLPzscxyopw" name="testFetchRoleByName" method="_v5-d8XUUEfCgLPzscxyopw"/>
+            <ownedOperation xmi:id="_vZPvcHUUEfCgLPzscxyopw" name="testFetchRoleById" method="_v5-d8nUUEfCgLPzscxyopw"/>
+            <ownedOperation xmi:id="_vZQ9kXUUEfCgLPzscxyopw" name="testCreateRole" method="_v6ATIHUUEfCgLPzscxyopw"/>
+            <ownedOperation xmi:id="_vZSywHUUEfCgLPzscxyopw" name="testUpdateRole" method="_v6A6MHUUEfCgLPzscxyopw"/>
+            <ownedOperation xmi:id="_vZUA4XUUEfCgLPzscxyopw" name="testDeleteRole" method="_v6BhQHUUEfCgLPzscxyopw"/>
+            <ownedOperation xmi:id="_vZVPAXUUEfCgLPzscxyopw" name="testGetAllEmployees" method="_v6BhQXUUEfCgLPzscxyopw"/>
+            <ownedOperation xmi:id="_vZXEMHUUEfCgLPzscxyopw" name="testCreateEmployee" method="_v6CIUHUUEfCgLPzscxyopw"/>
+            <ownedOperation xmi:id="_vZYSUnUUEfCgLPzscxyopw" name="testUpdateEmployee" method="_v6CIUXUUEfCgLPzscxyopw"/>
+            <ownedOperation xmi:id="_vZbVoHUUEfCgLPzscxyopw" name="testGetEmployeeByEmail" method="_v6CIUnUUEfCgLPzscxyopw"/>
+            <ownedOperation xmi:id="_vZfnEHUUEfCgLPzscxyopw" name="testGetEmployeeById" method="_v6CIU3UUEfCgLPzscxyopw"/>
+            <ownedOperation xmi:id="_vZiqYHUUEfCgLPzscxyopw" name="testGetEmployeeByEmployeeId" method="_v6CvYHUUEfCgLPzscxyopw"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_v7Bm0XUUEfCgLPzscxyopw" name="" memberEnd="_v7Bm0nUUEfCgLPzscxyopw _v4nzEHUUEfCgLPzscxyopw">
+            <ownedEnd xmi:id="_v7Bm0nUUEfCgLPzscxyopw" name="" type="_vV4SYHUUEfCgLPzscxyopw" association="_v7Bm0XUUEfCgLPzscxyopw"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_v7EDEHUUEfCgLPzscxyopw" name="" memberEnd="_v7EDEXUUEfCgLPzscxyopw _v4poQHUUEfCgLPzscxyopw">
+            <ownedEnd xmi:id="_v7EDEXUUEfCgLPzscxyopw" name="" type="_vV4SYHUUEfCgLPzscxyopw" association="_v7EDEHUUEfCgLPzscxyopw"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_v7KwwXUUEfCgLPzscxyopw" name="" memberEnd="_v7KwwnUUEfCgLPzscxyopw _v4-_cHUUEfCgLPzscxyopw">
+            <ownedEnd xmi:id="_v7KwwnUUEfCgLPzscxyopw" name="" type="_vZGlgHUUEfCgLPzscxyopw" association="_v7KwwXUUEfCgLPzscxyopw"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_v7NNAHUUEfCgLPzscxyopw" name="" memberEnd="_v7NNAXUUEfCgLPzscxyopw _v5ANkHUUEfCgLPzscxyopw">
+            <ownedEnd xmi:id="_v7NNAXUUEfCgLPzscxyopw" name="" type="_vZGlgHUUEfCgLPzscxyopw" association="_v7NNAHUUEfCgLPzscxyopw"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_v7hWEHUUEfCgLPzscxyopw" name="" memberEnd="_v7hWEXUUEfCgLPzscxyopw _v5BbsHUUEfCgLPzscxyopw">
+            <ownedEnd xmi:id="_v7hWEXUUEfCgLPzscxyopw" name="" type="_vZGlgHUUEfCgLPzscxyopw" association="_v7hWEHUUEfCgLPzscxyopw"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_v7lAcHUUEfCgLPzscxyopw" name="" memberEnd="_v7lAcXUUEfCgLPzscxyopw _v5Cp0nUUEfCgLPzscxyopw">
+            <ownedEnd xmi:id="_v7lAcXUUEfCgLPzscxyopw" name="" type="_vZGlgHUUEfCgLPzscxyopw" association="_v7lAcHUUEfCgLPzscxyopw"/>
+          </packagedElement>
+        </packagedElement>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Package" xmi:id="_vP5mMHUUEfCgLPzscxyopw" name="org">
+      <packagedElement xmi:type="uml:Package" xmi:id="_vP5mMXUUEfCgLPzscxyopw" name="springframework">
+        <packagedElement xmi:type="uml:Package" xmi:id="_vP6NQHUUEfCgLPzscxyopw" name="boot">
+          <packagedElement xmi:type="uml:Package" xmi:id="_vP7bYHUUEfCgLPzscxyopw" name="autoconfigure">
+            <packagedElement xmi:type="uml:Package" xmi:id="_vP8CcHUUEfCgLPzscxyopw" name="jdbc">
+              <packagedElement xmi:type="uml:Class" xmi:id="_vznXQXUUEfCgLPzscxyopw" name="DataSourceAutoConfiguration"/>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Interface" xmi:id="_vzliEHUUEfCgLPzscxyopw" name="SpringBootApplication"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Package" xmi:id="_vSnjAHUUEfCgLPzscxyopw" name="test">
+            <packagedElement xmi:type="uml:Package" xmi:id="_vSnjAXUUEfCgLPzscxyopw" name="context">
+              <packagedElement xmi:type="uml:Interface" xmi:id="_v3HXMXUUEfCgLPzscxyopw" name="SpringBootTest"/>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Package" xmi:id="_vSu3wHUUEfCgLPzscxyopw" name="autoconfigure">
+              <packagedElement xmi:type="uml:Package" xmi:id="_vSu3wXUUEfCgLPzscxyopw" name="web">
+                <packagedElement xmi:type="uml:Package" xmi:id="_vSwF4HUUEfCgLPzscxyopw" name="servlet">
+                  <packagedElement xmi:type="uml:Interface" xmi:id="_v3LooHUUEfCgLPzscxyopw" name="WebMvcTest"/>
+                </packagedElement>
+              </packagedElement>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Package" xmi:id="_vSwF4XUUEfCgLPzscxyopw" name="mock">
+              <packagedElement xmi:type="uml:Package" xmi:id="_vSws8HUUEfCgLPzscxyopw" name="mockito">
+                <packagedElement xmi:type="uml:Interface" xmi:id="_v3Nd0HUUEfCgLPzscxyopw" name="MockBean"/>
+              </packagedElement>
+            </packagedElement>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Class" xmi:id="_vzh3sHUUEfCgLPzscxyopw" name="SpringApplication"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_vP8pgHUUEfCgLPzscxyopw" name="cloud">
+          <packagedElement xmi:type="uml:Package" xmi:id="_vP9QkHUUEfCgLPzscxyopw" name="client">
+            <packagedElement xmi:type="uml:Package" xmi:id="_vP9QkXUUEfCgLPzscxyopw" name="discovery">
+              <packagedElement xmi:type="uml:Interface" xmi:id="_vzqakHUUEfCgLPzscxyopw" name="EnableDiscoveryClient"/>
+            </packagedElement>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_vQSnwHUUEfCgLPzscxyopw" name="beans">
+          <packagedElement xmi:type="uml:Package" xmi:id="_vQUc8HUUEfCgLPzscxyopw" name="factory">
+            <packagedElement xmi:type="uml:Package" xmi:id="_vQVrEHUUEfCgLPzscxyopw" name="annotation">
+              <packagedElement xmi:type="uml:Interface" xmi:id="_vz5rIHUUEfCgLPzscxyopw" name="Autowired"/>
+            </packagedElement>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_vQWSIHUUEfCgLPzscxyopw" name="stereotype">
+          <packagedElement xmi:type="uml:Interface" xmi:id="_vz65QXUUEfCgLPzscxyopw" name="Service"/>
+          <packagedElement xmi:type="uml:Interface" xmi:id="_v2xY8XUUEfCgLPzscxyopw" name="Repository"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_vRQ4IHUUEfCgLPzscxyopw" name="context">
+          <packagedElement xmi:type="uml:Package" xmi:id="_vRRfMHUUEfCgLPzscxyopw" name="annotation">
+            <packagedElement xmi:type="uml:Interface" xmi:id="_v0s8YHUUEfCgLPzscxyopw" name="Configuration"/>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_vRStUHUUEfCgLPzscxyopw" name="data">
+          <packagedElement xmi:type="uml:Package" xmi:id="_vRTUYHUUEfCgLPzscxyopw" name="mongodb">
+            <packagedElement xmi:type="uml:Package" xmi:id="_vRVwoHUUEfCgLPzscxyopw" name="core">
+              <packagedElement xmi:type="uml:Package" xmi:id="_vRWXsHUUEfCgLPzscxyopw" name="convert">
+                <packagedElement xmi:type="uml:Class" xmi:id="_v0yb8HUUEfCgLPzscxyopw" name="DefaultMongoTypeMapper"/>
+                <packagedElement xmi:type="uml:Class" xmi:id="_v02GUHUUEfCgLPzscxyopw" name="MappingMongoConverter"/>
+              </packagedElement>
+              <packagedElement xmi:type="uml:Package" xmi:id="_vSBGEHUUEfCgLPzscxyopw" name="index">
+                <packagedElement xmi:type="uml:Interface" xmi:id="_v2Y-cHUUEfCgLPzscxyopw" name="Indexed"/>
+              </packagedElement>
+              <packagedElement xmi:type="uml:Package" xmi:id="_vSBtIHUUEfCgLPzscxyopw" name="mapping">
+                <packagedElement xmi:type="uml:Interface" xmi:id="_v2basXUUEfCgLPzscxyopw" name="Document"/>
+                <packagedElement xmi:type="uml:Interface" xmi:id="_v2fsIHUUEfCgLPzscxyopw" name="Field"/>
+              </packagedElement>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Package" xmi:id="_vSQ9sHUUEfCgLPzscxyopw" name="repository">
+              <packagedElement xmi:type="uml:Interface" xmi:id="_v2wK0HUUEfCgLPzscxyopw" name="MongoRepository"/>
+            </packagedElement>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Package" xmi:id="_vR_Q4HUUEfCgLPzscxyopw" name="annotation">
+            <packagedElement xmi:type="uml:Interface" xmi:id="_v2XwUHUUEfCgLPzscxyopw" name="Id"/>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_vRgIsHUUEfCgLPzscxyopw" name="http">
+          <packagedElement xmi:type="uml:Class" xmi:id="_v08M8HUUEfCgLPzscxyopw" name="ResponseEntity"/>
+          <packagedElement xmi:type="uml:Class" xmi:id="_v3Or8HUUEfCgLPzscxyopw" name="MediaType"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_vRgvwHUUEfCgLPzscxyopw" name="web">
+          <packagedElement xmi:type="uml:Package" xmi:id="_vRgvwXUUEfCgLPzscxyopw" name="bind">
+            <packagedElement xmi:type="uml:Package" xmi:id="_vRhW0HUUEfCgLPzscxyopw" name="annotation">
+              <packagedElement xmi:type="uml:Interface" xmi:id="_v1BFcHUUEfCgLPzscxyopw" name="CrossOrigin"/>
+              <packagedElement xmi:type="uml:Interface" xmi:id="_v1C6oHUUEfCgLPzscxyopw" name="DeleteMapping"/>
+              <packagedElement xmi:type="uml:Interface" xmi:id="_v1JoUHUUEfCgLPzscxyopw" name="GetMapping"/>
+              <packagedElement xmi:type="uml:Interface" xmi:id="_v1MEkHUUEfCgLPzscxyopw" name="PathVariable"/>
+              <packagedElement xmi:type="uml:Interface" xmi:id="_v1N5wHUUEfCgLPzscxyopw" name="PostMapping"/>
+              <packagedElement xmi:type="uml:Interface" xmi:id="_v1PH4HUUEfCgLPzscxyopw" name="PutMapping"/>
+              <packagedElement xmi:type="uml:Interface" xmi:id="_v1QWAHUUEfCgLPzscxyopw" name="RequestBody"/>
+              <packagedElement xmi:type="uml:Interface" xmi:id="_v1RkIHUUEfCgLPzscxyopw" name="RequestMapping"/>
+              <packagedElement xmi:type="uml:Interface" xmi:id="_v1SyQXUUEfCgLPzscxyopw" name="RestController"/>
+            </packagedElement>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_vSxUAHUUEfCgLPzscxyopw" name="test">
+          <packagedElement xmi:type="uml:Package" xmi:id="_vSx7EHUUEfCgLPzscxyopw" name="web">
+            <packagedElement xmi:type="uml:Package" xmi:id="_vSx7EXUUEfCgLPzscxyopw" name="servlet">
+              <packagedElement xmi:type="uml:Package" xmi:id="_vSyiIXUUEfCgLPzscxyopw" name="request">
+                <packagedElement xmi:type="uml:Class" xmi:id="_v3UykHUUEfCgLPzscxyopw" name="MockMvcRequestBuilders"/>
+              </packagedElement>
+              <packagedElement xmi:type="uml:Package" xmi:id="_vSzwQHUUEfCgLPzscxyopw" name="result">
+                <packagedElement xmi:type="uml:Class" xmi:id="_v3a5MHUUEfCgLPzscxyopw" name="MockMvcResultMatchers"/>
+              </packagedElement>
+              <packagedElement xmi:type="uml:Class" xmi:id="_v3P6EXUUEfCgLPzscxyopw" name="MockMvc"/>
+            </packagedElement>
+          </packagedElement>
+        </packagedElement>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="_vReTgHUUEfCgLPzscxyopw" name="apache">
+        <packagedElement xmi:type="uml:Package" xmi:id="_vRe6kHUUEfCgLPzscxyopw" name="hc">
+          <packagedElement xmi:type="uml:Package" xmi:id="_vRe6kXUUEfCgLPzscxyopw" name="core5">
+            <packagedElement xmi:type="uml:Package" xmi:id="_vRfhoHUUEfCgLPzscxyopw" name="http">
+              <packagedElement xmi:type="uml:Class" xmi:id="_v05wsHUUEfCgLPzscxyopw" name="HttpStatus"/>
+            </packagedElement>
+          </packagedElement>
+        </packagedElement>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="_vSmU4HUUEfCgLPzscxyopw" name="junit">
+        <packagedElement xmi:type="uml:Package" xmi:id="_vSmU4XUUEfCgLPzscxyopw" name="jupiter">
+          <packagedElement xmi:type="uml:Package" xmi:id="_vSm78HUUEfCgLPzscxyopw" name="api">
+            <packagedElement xmi:type="uml:Interface" xmi:id="_v3FiAHUUEfCgLPzscxyopw" name="Test"/>
+          </packagedElement>
+        </packagedElement>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="_vStpoHUUEfCgLPzscxyopw" name="mockito">
+        <packagedElement xmi:type="uml:Class" xmi:id="_v3KagHUUEfCgLPzscxyopw" name="Mockito"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="_vSyiIHUUEfCgLPzscxyopw" name="hamcrest">
+        <packagedElement xmi:type="uml:Class" xmi:id="_v3S9YHUUEfCgLPzscxyopw" name="Matchers"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Package" xmi:id="_vQOWUHUUEfCgLPzscxyopw" name="java">
+      <packagedElement xmi:type="uml:Package" xmi:id="_vQO9YHUUEfCgLPzscxyopw" name="time">
+        <packagedElement xmi:type="uml:Package" xmi:id="_vQQykHUUEfCgLPzscxyopw" name="format">
+          <packagedElement xmi:type="uml:Class" xmi:id="_vzuE8HUUEfCgLPzscxyopw" name="DateTimeFormatter"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="_vzsPwHUUEfCgLPzscxyopw" name="LocalDateTime"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="_vQRZoHUUEfCgLPzscxyopw" name="util">
+        <packagedElement xmi:type="uml:Interface" xmi:id="_vzvTEXUUEfCgLPzscxyopw" name="List"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_vzwhMXUUEfCgLPzscxyopw" name="Optional"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_vz318HUUEfCgLPzscxyopw" name="UUID"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_v3RIMXUUEfCgLPzscxyopw" name="Collections"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="_v4WGQHUUEfCgLPzscxyopw" name="lang"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Package" xmi:id="_vRW-wHUUEfCgLPzscxyopw" name="jakarta">
+      <packagedElement xmi:type="uml:Package" xmi:id="_vRXl0HUUEfCgLPzscxyopw" name="annotation">
+        <packagedElement xmi:type="uml:Interface" xmi:id="_v03UcHUUEfCgLPzscxyopw" name="PostConstruct"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="_vRjMAHUUEfCgLPzscxyopw" name="validation">
+        <packagedElement xmi:type="uml:Package" xmi:id="_vSCUMHUUEfCgLPzscxyopw" name="constraints">
+          <packagedElement xmi:type="uml:Interface" xmi:id="_v2g6QHUUEfCgLPzscxyopw" name="Email"/>
+          <packagedElement xmi:type="uml:Interface" xmi:id="_v2ivcHUUEfCgLPzscxyopw" name="NotBlank"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Interface" xmi:id="_v1UAYXUUEfCgLPzscxyopw" name="Valid"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Package" xmi:id="_vSC7QHUUEfCgLPzscxyopw" name="lombok">
+      <packagedElement xmi:type="uml:Interface" xmi:id="_v2kkoXUUEfCgLPzscxyopw" name="AllArgsConstructor"/>
+      <packagedElement xmi:type="uml:Interface" xmi:id="_v2nA4XUUEfCgLPzscxyopw" name="Data"/>
+      <packagedElement xmi:type="uml:Interface" xmi:id="_v2o2EXUUEfCgLPzscxyopw" name="NoArgsConstructor"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Package" xmi:id="_vSr0cHUUEfCgLPzscxyopw" name="com">
+      <packagedElement xmi:type="uml:Package" xmi:id="_vSsbgHUUEfCgLPzscxyopw" name="fasterxml">
+        <packagedElement xmi:type="uml:Package" xmi:id="_vSsbgXUUEfCgLPzscxyopw" name="jackson">
+          <packagedElement xmi:type="uml:Package" xmi:id="_vSsbgnUUEfCgLPzscxyopw" name="databind">
+            <packagedElement xmi:type="uml:Class" xmi:id="_v3JMYHUUEfCgLPzscxyopw" name="ObjectMapper"/>
+          </packagedElement>
+        </packagedElement>
+      </packagedElement>
+    </packagedElement>
+    <profileApplication xmi:id="_uxiPMHUUEfCgLPzscxyopw">
+      <eAnnotations xmi:id="_uxnuwHUUEfCgLPzscxyopw" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="pathmap://UMLLAB_PROFILES/UMLLab.profile.uml#UMLLabProfile-Annotation_2-UMLLabProfile"/>
+      </eAnnotations>
+      <appliedProfile href="pathmap://UMLLAB_PROFILES/UMLLab.profile.uml#UMLLabProfile"/>
+    </profileApplication>
+  </uml:Model>
+  <UMLLabProfile:TargetLanguage xmi:id="_uxvqkHUUEfCgLPzscxyopw" base_Package="_ufv7oHUUEfCgLPzscxyopw">
+    <languageName>java</languageName>
+  </UMLLabProfile:TargetLanguage>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_vUJNAHUUEfCgLPzscxyopw" base_Element="_vUHX0HUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Annotations xmi:id="_vUP6sHUUEfCgLPzscxyopw" base_Element="_vUM3YHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vUP6sXUUEfCgLPzscxyopw" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_vUVaQHUUEfCgLPzscxyopw" genericsValue="EmployeesEO" base_Element="_vURI0HUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Annotations xmi:id="_vUZrsHUUEfCgLPzscxyopw" base_Element="_vURI0HUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vUaSwHUUEfCgLPzscxyopw" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_vUekMHUUEfCgLPzscxyopw" genericsValue="EmployeesEO" base_Element="_vUbg4HUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Annotations xmi:id="_vUfyUHUUEfCgLPzscxyopw" base_Element="_vUbg4HUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vUgZYHUUEfCgLPzscxyopw" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_vUl48HUUEfCgLPzscxyopw" base_Element="_vUi1oHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vUmgAHUUEfCgLPzscxyopw" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_vUpjUHUUEfCgLPzscxyopw" base_Element="_vUnuIHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vUqKYHUUEfCgLPzscxyopw" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_vUrYgHUUEfCgLPzscxyopw" base_Element="_vUHX0HUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vUrYgXUUEfCgLPzscxyopw" name="Service"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_vVFBIHUUEfCgLPzscxyopw" base_Element="_vU_hkHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Annotations xmi:id="_vVIrgHUUEfCgLPzscxyopw" base_Element="_vVGPQHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vVIrgXUUEfCgLPzscxyopw" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_vVOyIHUUEfCgLPzscxyopw" genericsValue="RolesEO" base_Element="_vVJ5oHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Annotations xmi:id="_vVQnUHUUEfCgLPzscxyopw" base_Element="_vVJ5oHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vVQnUXUUEfCgLPzscxyopw" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_vVXVAHUUEfCgLPzscxyopw" genericsValue="RolesEO" base_Element="_vVScgHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Annotations xmi:id="_vVYjIHUUEfCgLPzscxyopw" base_Element="_vVScgHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vVZKMHUUEfCgLPzscxyopw" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_vVbmcHUUEfCgLPzscxyopw" base_Element="_vVaYUHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vVbmcXUUEfCgLPzscxyopw" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_vVc0kHUUEfCgLPzscxyopw" base_Element="_vU_hkHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vVc0kXUUEfCgLPzscxyopw" name="Service"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_vWCqcHUUEfCgLPzscxyopw" base_Element="_vV4SYHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Generics xmi:id="_vWG74HUUEfCgLPzscxyopw" genericsValue="List&lt;RolesEO>" base_Element="_vWEfoHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Annotations xmi:id="_vWIKAHUUEfCgLPzscxyopw" base_Element="_vWEfoHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vWIxEHUUEfCgLPzscxyopw" name="GetMapping">
+      <annotationParameters xmi:id="_vWJYIHUUEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_v6KrMHUUEfCgLPzscxyopw" value="&quot;/roles&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_vWMbcHUUEfCgLPzscxyopw" genericsValue="RolesEO" base_Element="_vWJ_MHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Annotations xmi:id="_vWNCgHUUEfCgLPzscxyopw" base_Element="_vWKmQHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vWNCgXUUEfCgLPzscxyopw" name="PathVariable"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_vWOQoHUUEfCgLPzscxyopw" base_Element="_vWJ_MHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vWOQoXUUEfCgLPzscxyopw" name="GetMapping">
+      <annotationParameters xmi:id="_vWOQonUUEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_v6KrMXUUEfCgLPzscxyopw" value="&quot;/role/name/{roleName}&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_vWUXQHUUEfCgLPzscxyopw" genericsValue="RolesEO" base_Element="_vWRT8HUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Annotations xmi:id="_vWVlYHUUEfCgLPzscxyopw" base_Element="_vWRT8XUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vWVlYXUUEfCgLPzscxyopw" name="PathVariable"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_vWWMcHUUEfCgLPzscxyopw" base_Element="_vWRT8HUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vWWMcXUUEfCgLPzscxyopw" name="GetMapping">
+      <annotationParameters xmi:id="_vWWMcnUUEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_v6KrMnUUEfCgLPzscxyopw" value="&quot;/role/id/{id}&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_vWiZsHUUEfCgLPzscxyopw" genericsValue="Void" base_Element="_vWbsAHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Annotations xmi:id="_vWjn0HUUEfCgLPzscxyopw" base_Element="_vWcTEHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vWkO4HUUEfCgLPzscxyopw" name="PathVariable"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_vWk18HUUEfCgLPzscxyopw" base_Element="_vWbsAHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vWk18XUUEfCgLPzscxyopw" name="DeleteMapping">
+      <annotationParameters xmi:id="_vWldAHUUEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_v6LSQXUUEfCgLPzscxyopw" value="&quot;/roles/{id}&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_vWtY0HUUEfCgLPzscxyopw" genericsValue="List&lt;EmployeesEO>" base_Element="_vWldAXUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Annotations xmi:id="_vWwcIHUUEfCgLPzscxyopw" base_Element="_vWldAXUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vWwcIXUUEfCgLPzscxyopw" name="GetMapping">
+      <annotationParameters xmi:id="_vWwcInUUEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_v6LSQnUUEfCgLPzscxyopw" value="&quot;/employees&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_vXATwHUUEfCgLPzscxyopw" genericsValue="Void" base_Element="_vW3w4HUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Annotations xmi:id="_vXCI8HUUEfCgLPzscxyopw" base_Element="_vW3w4XUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vXCI8XUUEfCgLPzscxyopw" name="PathVariable"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_vXGaYHUUEfCgLPzscxyopw" base_Element="_vW3w4HUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vXGaYXUUEfCgLPzscxyopw" name="DeleteMapping">
+      <annotationParameters xmi:id="_vXHogHUUEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_v6L5UXUUEfCgLPzscxyopw" value="&quot;/employee/{id}&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_vXL58HUUEfCgLPzscxyopw" genericsValue="EmployeesEO" base_Element="_vXI2oHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Annotations xmi:id="_vXNIEHUUEfCgLPzscxyopw" base_Element="_vXJdsHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vXNIEXUUEfCgLPzscxyopw" name="PathVariable"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_vXOWMHUUEfCgLPzscxyopw" base_Element="_vXI2oHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vXOWMXUUEfCgLPzscxyopw" name="GetMapping">
+      <annotationParameters xmi:id="_vXOWMnUUEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_v6L5UnUUEfCgLPzscxyopw" value="&quot;/employee/email/{email}&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_vXUc0HUUEfCgLPzscxyopw" genericsValue="EmployeesEO" base_Element="_vXPkUHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Annotations xmi:id="_vXVq8HUUEfCgLPzscxyopw" base_Element="_vXRZgHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vXWSAHUUEfCgLPzscxyopw" name="PathVariable"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_vXW5EHUUEfCgLPzscxyopw" base_Element="_vXPkUHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vXW5EXUUEfCgLPzscxyopw" name="GetMapping">
+      <annotationParameters xmi:id="_vXW5EnUUEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_v6L5U3UUEfCgLPzscxyopw" value="&quot;/employee/id/{id}&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_vXbKgHUUEfCgLPzscxyopw" genericsValue="EmployeesEO" base_Element="_vXYuQHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Annotations xmi:id="_vXbxkHUUEfCgLPzscxyopw" base_Element="_vXYuQXUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vXcYoHUUEfCgLPzscxyopw" name="PathVariable"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_vXdmwHUUEfCgLPzscxyopw" base_Element="_vXYuQHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vXdmwXUUEfCgLPzscxyopw" name="GetMapping">
+      <annotationParameters xmi:id="_vXdmwnUUEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_v6MgYHUUEfCgLPzscxyopw" value="&quot;/employee/employeeId/{employeeId}&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_vXfb8HUUEfCgLPzscxyopw" base_Element="_vV4SYHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vXfb8XUUEfCgLPzscxyopw" name="RestController"/>
+    <annotations xmi:id="_vXfb8nUUEfCgLPzscxyopw" name="RequestMapping">
+      <annotationParameters xmi:id="_vXfb83UUEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_v6KEIHUUEfCgLPzscxyopw" value="&quot;/admin&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_vXfb9HUUEfCgLPzscxyopw" name="CrossOrigin">
+      <annotationParameters xmi:id="_vXgDAHUUEfCgLPzscxyopw" name="origins" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_v6KEIXUUEfCgLPzscxyopw" value="&quot;*&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_vX8H4HUUEfCgLPzscxyopw" base_Element="_vX32cHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Annotations xmi:id="_vYBAYHUUEfCgLPzscxyopw" base_Element="_vX32cHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vYBAYXUUEfCgLPzscxyopw" name="Data"/>
+    <annotations xmi:id="_vYBncHUUEfCgLPzscxyopw" name="AllArgsConstructor"/>
+    <annotations xmi:id="_vYBncXUUEfCgLPzscxyopw" name="NoArgsConstructor"/>
+    <annotations xmi:id="_vYBncnUUEfCgLPzscxyopw" name="Document">
+      <annotationParameters xmi:id="_vYBnc3UUEfCgLPzscxyopw" name="collection" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_v6MgYXUUEfCgLPzscxyopw" value="&quot;employees&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_vYHuEHUUEfCgLPzscxyopw" base_Element="_vYGf8HUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Annotations xmi:id="_vYKKUHUUEfCgLPzscxyopw" base_Element="_vYGf8HUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vYKKUXUUEfCgLPzscxyopw" name="Data"/>
+    <annotations xmi:id="_vYKKUnUUEfCgLPzscxyopw" name="AllArgsConstructor"/>
+    <annotations xmi:id="_vYKxYHUUEfCgLPzscxyopw" name="NoArgsConstructor"/>
+    <annotations xmi:id="_vYKxYXUUEfCgLPzscxyopw" name="Document">
+      <annotationParameters xmi:id="_vYKxYnUUEfCgLPzscxyopw" name="collection" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_v6QKw3UUEfCgLPzscxyopw" value="&quot;roles&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_vYObwHUUEfCgLPzscxyopw" base_Element="_vYMmkHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Generics xmi:id="_vYQ4AHUUEfCgLPzscxyopw" genericsValue="EmployeesEO" base_Element="_vYPC0HUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:StyledElement xmi:id="_vYRfEHUUEfCgLPzscxyopw" base_Element="_vYPC0HUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Generics xmi:id="_vYUiYHUUEfCgLPzscxyopw" genericsValue="EmployeesEO" base_Element="_vYRfEXUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:StyledElement xmi:id="_vYVJcHUUEfCgLPzscxyopw" base_Element="_vYRfEXUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:StyledElement xmi:id="_vYXlsHUUEfCgLPzscxyopw" base_Element="_vYWXkHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:StyledElement xmi:id="_vYZa4HUUEfCgLPzscxyopw" base_Element="_vYYMwHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Annotations xmi:id="_vYaB8HUUEfCgLPzscxyopw" base_Element="_vYMmkHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vYaB8XUUEfCgLPzscxyopw" name="Repository"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_vYeTYHUUEfCgLPzscxyopw" base_Element="_vYdFQHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:StyledElement xmi:id="_vYgvoHUUEfCgLPzscxyopw" base_Element="_vYfhgHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Annotations xmi:id="_vYhWsHUUEfCgLPzscxyopw" base_Element="_vYdFQHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vYhWsXUUEfCgLPzscxyopw" name="Repository"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_vYoEYHUUEfCgLPzscxyopw" genericsValue="EmployeesEO" base_Element="_vYmPMHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Generics xmi:id="_vYqgoHUUEfCgLPzscxyopw" genericsValue="EmployeesEO" base_Element="_vYorcHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Generics xmi:id="_vY2t4HUUEfCgLPzscxyopw" genericsValue="RolesEO" base_Element="_vY04sHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Generics xmi:id="_vY7mYHUUEfCgLPzscxyopw" genericsValue="RolesEO" base_Element="_vY5KIHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_vZHzoHUUEfCgLPzscxyopw" base_Element="_vZGlgHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:StyledElement xmi:id="_vZK28HUUEfCgLPzscxyopw" base_Element="_vZKP4HUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:StyledElement xmi:id="_vZMFEHUUEfCgLPzscxyopw" base_Element="_vZLeAHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Annotations xmi:id="_vZNTMHUUEfCgLPzscxyopw" base_Element="_vZMFEXUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vZNTMXUUEfCgLPzscxyopw" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_vZPIYHUUEfCgLPzscxyopw" base_Element="_vZN6QHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vZPIYXUUEfCgLPzscxyopw" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_vZQWgHUUEfCgLPzscxyopw" base_Element="_vZPvcHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vZQ9kHUUEfCgLPzscxyopw" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_vZSLsHUUEfCgLPzscxyopw" base_Element="_vZQ9kXUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vZSLsXUUEfCgLPzscxyopw" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_vZTZ0HUUEfCgLPzscxyopw" base_Element="_vZSywHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vZUA4HUUEfCgLPzscxyopw" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_vZUn8HUUEfCgLPzscxyopw" base_Element="_vZUA4XUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vZVPAHUUEfCgLPzscxyopw" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_vZWdIHUUEfCgLPzscxyopw" base_Element="_vZVPAXUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vZWdIXUUEfCgLPzscxyopw" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_vZYSUHUUEfCgLPzscxyopw" base_Element="_vZXEMHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vZYSUXUUEfCgLPzscxyopw" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_vZaHgHUUEfCgLPzscxyopw" base_Element="_vZYSUnUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vZaukHUUEfCgLPzscxyopw" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_vZeY8HUUEfCgLPzscxyopw" base_Element="_vZbVoHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vZfAAHUUEfCgLPzscxyopw" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_vZiDUHUUEfCgLPzscxyopw" base_Element="_vZfnEHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vZiDUXUUEfCgLPzscxyopw" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_vZkfkHUUEfCgLPzscxyopw" base_Element="_vZiqYHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vZkfkXUUEfCgLPzscxyopw" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_vZlGoHUUEfCgLPzscxyopw" base_Element="_vZGlgHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_vZltsHUUEfCgLPzscxyopw" name="WebMvcTest">
+      <annotationParameters xmi:id="_vZltsXUUEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_v6W4cHUUEfCgLPzscxyopw" value="AdminController.class"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Reference xmi:id="_vzjs4HUUEfCgLPzscxyopw" base_Element="_vzh3sHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_vznXQHUUEfCgLPzscxyopw" base_Element="_vzliEHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_vzpzgHUUEfCgLPzscxyopw" base_Element="_vznXQXUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_vzrBoHUUEfCgLPzscxyopw" base_Element="_vzqakHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_vztd4HUUEfCgLPzscxyopw" base_Element="_vzsPwHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_vzvTEHUUEfCgLPzscxyopw" base_Element="_vzuE8HUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_vzwhMHUUEfCgLPzscxyopw" base_Element="_vzvTEXUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_vz3O4HUUEfCgLPzscxyopw" base_Element="_vzwhMXUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_vz4dAHUUEfCgLPzscxyopw" base_Element="_vz318HUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_vz65QHUUEfCgLPzscxyopw" base_Element="_vz5rIHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_vz8HYHUUEfCgLPzscxyopw" base_Element="_vz65QXUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Annotations xmi:id="_v0cdsHUUEfCgLPzscxyopw" base_Element="_v0aBcHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_v0cdsXUUEfCgLPzscxyopw" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_v0e58HUUEfCgLPzscxyopw" base_Element="_v0dEwHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_v0e58XUUEfCgLPzscxyopw" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_v0lAkHUUEfCgLPzscxyopw" base_Element="_v0jycHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_v0lnoHUUEfCgLPzscxyopw" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_v0oq8HUUEfCgLPzscxyopw" base_Element="_v0mOsHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_v0pSAHUUEfCgLPzscxyopw" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Reference xmi:id="_v0x04HUUEfCgLPzscxyopw" base_Element="_v0s8YHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_v01fQHUUEfCgLPzscxyopw" base_Element="_v0yb8HUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_v02tYHUUEfCgLPzscxyopw" base_Element="_v02GUHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_v037gHUUEfCgLPzscxyopw" base_Element="_v03UcHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_v06-0HUUEfCgLPzscxyopw" base_Element="_v05wsHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_v1AeYHUUEfCgLPzscxyopw" base_Element="_v08M8HUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_v1CTkHUUEfCgLPzscxyopw" base_Element="_v1BFcHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_v1JBQHUUEfCgLPzscxyopw" base_Element="_v1C6oHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_v1LdgHUUEfCgLPzscxyopw" base_Element="_v1JoUHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_v1NSsHUUEfCgLPzscxyopw" base_Element="_v1MEkHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_v1Og0HUUEfCgLPzscxyopw" base_Element="_v1N5wHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_v1Pu8HUUEfCgLPzscxyopw" base_Element="_v1PH4HUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_v1Q9EHUUEfCgLPzscxyopw" base_Element="_v1QWAHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_v1SyQHUUEfCgLPzscxyopw" base_Element="_v1RkIHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_v1UAYHUUEfCgLPzscxyopw" base_Element="_v1SyQXUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_v1VOgHUUEfCgLPzscxyopw" base_Element="_v1UAYXUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Generics xmi:id="_v1bVIHUUEfCgLPzscxyopw" genericsValue="RolesEO" base_Element="_v1YR0HUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Annotations xmi:id="_v1b8MHUUEfCgLPzscxyopw" base_Element="_v1Y44HUUEfCgLPzscxyopw">
+    <annotations xmi:id="_v1b8MXUUEfCgLPzscxyopw" name="Valid"/>
+    <annotations xmi:id="_v1cjQHUUEfCgLPzscxyopw" name="RequestBody"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_v1dKUHUUEfCgLPzscxyopw" base_Element="_v1YR0HUUEfCgLPzscxyopw">
+    <annotations xmi:id="_v1dKUXUUEfCgLPzscxyopw" name="PostMapping">
+      <annotationParameters xmi:id="_v1dKUnUUEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_v6KrM3UUEfCgLPzscxyopw" value="&quot;/role/add&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_v1fmkHUUEfCgLPzscxyopw" genericsValue="RolesEO" base_Element="_v1eYcHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Annotations xmi:id="_v1g0sHUUEfCgLPzscxyopw" base_Element="_v1eYcXUUEfCgLPzscxyopw">
+    <annotations xmi:id="_v1g0sXUUEfCgLPzscxyopw" name="PathVariable"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_v1hbwHUUEfCgLPzscxyopw" base_Element="_v1eYcnUUEfCgLPzscxyopw">
+    <annotations xmi:id="_v1hbwXUUEfCgLPzscxyopw" name="Valid"/>
+    <annotations xmi:id="_v1hbwnUUEfCgLPzscxyopw" name="RequestBody"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_v1iC0HUUEfCgLPzscxyopw" base_Element="_v1eYcHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_v1ip4HUUEfCgLPzscxyopw" name="PutMapping">
+      <annotationParameters xmi:id="_v1ip4XUUEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_v6LSQHUUEfCgLPzscxyopw" value="&quot;/role/{id}&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_v1qlsHUUEfCgLPzscxyopw" genericsValue="EmployeesEO" base_Element="_v1lGIHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Annotations xmi:id="_v14oIHUUEfCgLPzscxyopw" base_Element="_v1ltMHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_v1_84HUUEfCgLPzscxyopw" name="Valid"/>
+    <annotations xmi:id="_v2Aj8HUUEfCgLPzscxyopw" name="RequestBody"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_v2BLAHUUEfCgLPzscxyopw" base_Element="_v1lGIHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_v2BLAXUUEfCgLPzscxyopw" name="PostMapping">
+      <annotationParameters xmi:id="_v2BLAnUUEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_v6LSQ3UUEfCgLPzscxyopw" value="&quot;/employee/add&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_v2E1YHUUEfCgLPzscxyopw" genericsValue="EmployeesEO" base_Element="_v2ByEHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Annotations xmi:id="_v2HRoHUUEfCgLPzscxyopw" base_Element="_v2CZIHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_v2IfwHUUEfCgLPzscxyopw" name="PathVariable"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_v2LjEHUUEfCgLPzscxyopw" base_Element="_v2DAMHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_v2MKIHUUEfCgLPzscxyopw" name="Valid"/>
+    <annotations xmi:id="_v2MKIXUUEfCgLPzscxyopw" name="RequestBody"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_v2NYQHUUEfCgLPzscxyopw" base_Element="_v2ByEHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_v2NYQXUUEfCgLPzscxyopw" name="PutMapping">
+      <annotationParameters xmi:id="_v2NYQnUUEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_v6L5UHUUEfCgLPzscxyopw" value="&quot;/employee/{employeeId}&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Reference xmi:id="_v2YXYHUUEfCgLPzscxyopw" base_Element="_v2XwUHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_v2basHUUEfCgLPzscxyopw" base_Element="_v2Y-cHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_v2fFEHUUEfCgLPzscxyopw" base_Element="_v2basXUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_v2gTMHUUEfCgLPzscxyopw" base_Element="_v2fsIHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_v2iIYHUUEfCgLPzscxyopw" base_Element="_v2g6QHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_v2kkoHUUEfCgLPzscxyopw" base_Element="_v2ivcHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_v2nA4HUUEfCgLPzscxyopw" base_Element="_v2kkoXUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_v2o2EHUUEfCgLPzscxyopw" base_Element="_v2nA4XUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_v2qEMHUUEfCgLPzscxyopw" base_Element="_v2o2EXUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_v2xY8HUUEfCgLPzscxyopw" base_Element="_v2wK0HUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_v2ynEHUUEfCgLPzscxyopw" base_Element="_v2xY8XUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_v3HXMHUUEfCgLPzscxyopw" base_Element="_v3FiAHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_v3IlUHUUEfCgLPzscxyopw" base_Element="_v3HXMXUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_v3JzcHUUEfCgLPzscxyopw" base_Element="_v3JMYHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_v3LBkHUUEfCgLPzscxyopw" base_Element="_v3KagHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_v3M2wHUUEfCgLPzscxyopw" base_Element="_v3LooHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_v3OE4HUUEfCgLPzscxyopw" base_Element="_v3Nd0HUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_v3P6EHUUEfCgLPzscxyopw" base_Element="_v3Or8HUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_v3RIMHUUEfCgLPzscxyopw" base_Element="_v3P6EXUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_v3SWUHUUEfCgLPzscxyopw" base_Element="_v3RIMXUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_v3ULgHUUEfCgLPzscxyopw" base_Element="_v3S9YHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_v3aSIHUUEfCgLPzscxyopw" base_Element="_v3UykHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_v3cHUHUUEfCgLPzscxyopw" base_Element="_v3a5MHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Generics xmi:id="_v4LHIHUUEfCgLPzscxyopw" genericsValue="EmployeesEO, String" base_Element="_v4J5AHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Generics xmi:id="_v4OKcHUUEfCgLPzscxyopw" genericsValue="RolesEO, String" base_Element="_v4M8UHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Annotations xmi:id="_v4hscHUUEfCgLPzscxyopw" base_Element="_v4f3QHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_v4iTgHUUEfCgLPzscxyopw" name="Autowired"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_v4kvwHUUEfCgLPzscxyopw" base_Element="_v4jhoHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_v4kvwXUUEfCgLPzscxyopw" name="Autowired"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_v4pBMHUUEfCgLPzscxyopw" base_Element="_v4nzEHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_v4pBMXUUEfCgLPzscxyopw" name="Autowired"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_v4q2YHUUEfCgLPzscxyopw" base_Element="_v4poQHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_v4q2YXUUEfCgLPzscxyopw" name="Autowired"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_v4t5sHUUEfCgLPzscxyopw" base_Element="_v4tSoHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_v4t5sXUUEfCgLPzscxyopw" name="Id"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_v4vH0HUUEfCgLPzscxyopw" base_Element="_v4ugwHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_v4vH0XUUEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_v4vH0nUUEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_v6MgYnUUEfCgLPzscxyopw" value="&quot;employeeId&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_v4vu4HUUEfCgLPzscxyopw" name="Indexed">
+      <annotationParameters xmi:id="_v4vu4XUUEfCgLPzscxyopw" name="unique" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_v6NHcHUUEfCgLPzscxyopw" value="true"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_v4wV8HUUEfCgLPzscxyopw" base_Element="_v4vu4nUUEfCgLPzscxyopw">
+    <annotations xmi:id="_v4wV8XUUEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_v4w9AHUUEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_v6NHcXUUEfCgLPzscxyopw" value="&quot;firstname&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_v4w9AXUUEfCgLPzscxyopw" name="NotBlank">
+      <annotationParameters xmi:id="_v4w9AnUUEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_v6NHcnUUEfCgLPzscxyopw" value="&quot;First name is required&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_v4yLIHUUEfCgLPzscxyopw" base_Element="_v4w9A3UUEfCgLPzscxyopw">
+    <annotations xmi:id="_v4yLIXUUEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_v4yyMHUUEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_v6NugHUUEfCgLPzscxyopw" value="&quot;lastname&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_v4yyMXUUEfCgLPzscxyopw" name="NotBlank">
+      <annotationParameters xmi:id="_v4yyMnUUEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_v6O8oHUUEfCgLPzscxyopw" value="&quot;Last name is required&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_v4zZQHUUEfCgLPzscxyopw" base_Element="_v4yyM3UUEfCgLPzscxyopw">
+    <annotations xmi:id="_v4zZQXUUEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_v4zZQnUUEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_v6O8oXUUEfCgLPzscxyopw" value="&quot;password&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_v40nYHUUEfCgLPzscxyopw" name="NotBlank">
+      <annotationParameters xmi:id="_v40nYXUUEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_v6PjsHUUEfCgLPzscxyopw" value="&quot;Password is required&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_v41OcHUUEfCgLPzscxyopw" base_Element="_v40nYnUUEfCgLPzscxyopw">
+    <annotations xmi:id="_v41OcXUUEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_v411gHUUEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_v6PjsXUUEfCgLPzscxyopw" value="&quot;email&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_v411gXUUEfCgLPzscxyopw" name="NotBlank">
+      <annotationParameters xmi:id="_v411gnUUEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_v6PjsnUUEfCgLPzscxyopw" value="&quot;Email is required&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_v411g3UUEfCgLPzscxyopw" name="Email">
+      <annotationParameters xmi:id="_v411hHUUEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_v6Pjs3UUEfCgLPzscxyopw" value="&quot;Invalid email format&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_v411hXUUEfCgLPzscxyopw" name="Indexed">
+      <annotationParameters xmi:id="_v411hnUUEfCgLPzscxyopw" name="unique" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_v6QKwHUUEfCgLPzscxyopw" value="true"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_v42ckHUUEfCgLPzscxyopw" base_Element="_v411h3UUEfCgLPzscxyopw">
+    <annotations xmi:id="_v42ckXUUEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_v43qsHUUEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_v6QKwXUUEfCgLPzscxyopw" value="&quot;roleName&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_v43qsXUUEfCgLPzscxyopw" name="NotBlank">
+      <annotationParameters xmi:id="_v43qsnUUEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_v6QKwnUUEfCgLPzscxyopw" value="&quot;Role name is required&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_v45f4HUUEfCgLPzscxyopw" base_Element="_v4440HUUEfCgLPzscxyopw">
+    <annotations xmi:id="_v45f4XUUEfCgLPzscxyopw" name="Id"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_v47VEHUUEfCgLPzscxyopw" base_Element="_v45f4nUUEfCgLPzscxyopw">
+    <annotations xmi:id="_v47VEXUUEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_v47VEnUUEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_v6Qx0HUUEfCgLPzscxyopw" value="&quot;name&quot;"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_v478IHUUEfCgLPzscxyopw" name="NotBlank">
+      <annotationParameters xmi:id="_v478IXUUEfCgLPzscxyopw" name="message" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_v6Qx0XUUEfCgLPzscxyopw" value="&quot;Role name is required&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_v49xUHUUEfCgLPzscxyopw" base_Element="_v48jMHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_v49xUXUUEfCgLPzscxyopw" name="Field">
+      <annotationParameters xmi:id="_v49xUnUUEfCgLPzscxyopw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_v6Qx0nUUEfCgLPzscxyopw" value="&quot;description&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_v4_mgHUUEfCgLPzscxyopw" base_Element="_v4-_cHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_v4_mgXUUEfCgLPzscxyopw" name="Autowired"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_v5A0oHUUEfCgLPzscxyopw" base_Element="_v5ANkHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_v5A0oXUUEfCgLPzscxyopw" name="Autowired"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_v5Cp0HUUEfCgLPzscxyopw" base_Element="_v5BbsHUUEfCgLPzscxyopw">
+    <annotations xmi:id="_v5Cp0XUUEfCgLPzscxyopw" name="MockBean"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_v5EfAHUUEfCgLPzscxyopw" base_Element="_v5Cp0nUUEfCgLPzscxyopw">
+    <annotations xmi:id="_v5FGEHUUEfCgLPzscxyopw" name="MockBean"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Reference xmi:id="_v698cHUUEfCgLPzscxyopw" base_Element="_v65D8HUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_v7AYsHUUEfCgLPzscxyopw" base_Element="_v6-jgHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_v7DcAHUUEfCgLPzscxyopw" base_Element="_v7Bm0XUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_v7KwwHUUEfCgLPzscxyopw" base_Element="_v7EDEHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_v7Ml8HUUEfCgLPzscxyopw" base_Element="_v7KwwXUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_v7fg4HUUEfCgLPzscxyopw" base_Element="_v7NNAHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_v7kZYHUUEfCgLPzscxyopw" base_Element="_v7hWEHUUEfCgLPzscxyopw"/>
+  <UMLLabProfile:Reference xmi:id="_v7sVMHUUEfCgLPzscxyopw" base_Element="_v7lAcHUUEfCgLPzscxyopw"/>
+</xmi:XMI>

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Delete resource &apos;PharmacyAdmin-Micro-Service-PMS&apos;" deleteContents="false" description="Delete resource &apos;PharmacyAdmin-Micro-Service-PMS&apos;" element1="/PharmacyAdmin-Micro-Service-PMS" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1753502771444"/>
+</session>

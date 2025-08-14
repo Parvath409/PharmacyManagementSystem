@@ -1,0 +1,1601 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<com.yattasolutions.uml.diagrams.classifier:ClassDiagram xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:com.yattasolutions.uml.diagrams.classifier="http://ns.yatta-solutions.com/umllab/diagrams/classifier/1.1.0" xmi:id="_7Q0IcHUWEfCgLPzscxyopw">
+  <modelElement href="Medicines-Micro-Service-PMS.uml#_7uTVsHUWEfCgLPzscxyopw"/>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_7-Wj4HUWEfCgLPzscxyopw" sourceAnchor="288.0,121.0" targetAnchor="0.0,123.0" target="_7-zP0HUWEfCgLPzscxyopw" source="_7-XK8HUWEfCgLPzscxyopw">
+    <modelElement href="Medicines-Micro-Service-PMS.uml#_72tDwHUWEfCgLPzscxyopw"/>
+    <stereotypes xmi:id="_7-Wj4XUWEfCgLPzscxyopw" name="Reference">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72tq0HUWEfCgLPzscxyopw"/>
+    </stereotypes>
+    <nameVisual xmi:id="_7-Wj4nUWEfCgLPzscxyopw" text="">
+      <visualProperties xmi:id="_8tlBYHUWEfCgLPzscxyopw" position="-4.0,40.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_7-Wj43UWEfCgLPzscxyopw" aggregationKind="NONE" name="">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72tDwXUWEfCgLPzscxyopw"/>
+      <visualProperties xmi:id="_8tkaVXUWEfCgLPzscxyopw" position="11.0,1.0"/>
+      <visibility xmi:id="_7-Wj5HUWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7-Wj5XUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_7-Wj5nUWEfCgLPzscxyopw" aggregationKind="NONE" name="medicineService" navigable="true">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72FYsHUWEfCgLPzscxyopw"/>
+      <visualProperties xmi:id="_8tlBYXUWEfCgLPzscxyopw" position="-84.0,-48.0"/>
+      <visibility xmi:id="_7-Wj53UWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7-Wj6HUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_7-fGwHUWEfCgLPzscxyopw" sourceAnchor="235.0,97.0" targetAnchor="5.0,249.0" target="_7-zP0HUWEfCgLPzscxyopw" source="_7-hjEnUWEfCgLPzscxyopw">
+    <modelElement href="Medicines-Micro-Service-PMS.uml#_72lH-XUWEfCgLPzscxyopw"/>
+    <bendpoints xmi:id="_a5wPoHUYEfCgLPzscxyopw" sourceX="202" targetX="-6" targetY="130"/>
+    <nameVisual xmi:id="_7-gU4HUWEfCgLPzscxyopw" text="">
+      <visualProperties xmi:id="_8tmPgXUWEfCgLPzscxyopw" position="-18.0,-91.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_7-gU4XUWEfCgLPzscxyopw" aggregationKind="NONE" name="allMedicines" navigable="true">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7wpfEHUWEfCgLPzscxyopw"/>
+      <visualProperties xmi:id="_8tmPgHUWEfCgLPzscxyopw" position="46.0,2.0"/>
+      <visibility xmi:id="_7-g78HUWEfCgLPzscxyopw" label="~"/>
+      <cardinality xmi:id="_7-gU5nUWEfCgLPzscxyopw" label="1..*" max="-1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_7-gU4nUWEfCgLPzscxyopw" aggregationKind="NONE" name="">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72lH-nUWEfCgLPzscxyopw"/>
+      <visualProperties xmi:id="_8tmPgnUWEfCgLPzscxyopw" position="-17.0,67.0"/>
+      <visibility xmi:id="_7-g78nUWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7-g78XUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_7-fGwXUWEfCgLPzscxyopw" sourceAnchor="235.0,69.0" targetAnchor="0.0,155.0" target="_7-zP0HUWEfCgLPzscxyopw" source="_7-hjEnUWEfCgLPzscxyopw">
+    <modelElement href="Medicines-Micro-Service-PMS.uml#_72lvAHUWEfCgLPzscxyopw"/>
+    <bendpoints xmi:id="_a5w2sHUYEfCgLPzscxyopw" sourceX="152" sourceY="1" targetX="-50" targetY="197"/>
+    <bendpoints xmi:id="_a5w2sXUYEfCgLPzscxyopw" sourceX="180" sourceY="-196" targetX="-22"/>
+    <nameVisual xmi:id="_7-gU43UWEfCgLPzscxyopw" text="">
+      <visualProperties xmi:id="_8tm2kHUWEfCgLPzscxyopw" position="-13.0,-1.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_7-gU5HUWEfCgLPzscxyopw" aggregationKind="NONE" name="expiredMedicines" navigable="true">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7wtwgnUWEfCgLPzscxyopw"/>
+      <visualProperties xmi:id="_8tmPg3UWEfCgLPzscxyopw" position="34.0,-46.0"/>
+      <visibility xmi:id="_7-g79HUWEfCgLPzscxyopw" label="~"/>
+      <cardinality xmi:id="_7-g783UWEfCgLPzscxyopw" label="1..*" max="-1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_7-gU5XUWEfCgLPzscxyopw" aggregationKind="NONE" name="">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72lvAXUWEfCgLPzscxyopw"/>
+      <visualProperties xmi:id="_8tm2kXUWEfCgLPzscxyopw" position="-21.0,40.0"/>
+      <visibility xmi:id="_7-g79nUWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7-g79XUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_7-hjAHUWEfCgLPzscxyopw" sourceAnchor="15.0,0.0" targetAnchor="140.0,240.0" target="_7-nCkHUWEfCgLPzscxyopw" source="_7-hjEnUWEfCgLPzscxyopw">
+    <modelElement href="Medicines-Micro-Service-PMS.uml#_72tq0XUWEfCgLPzscxyopw"/>
+    <stereotypes xmi:id="_7-hjAXUWEfCgLPzscxyopw" name="Reference">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72uR4HUWEfCgLPzscxyopw"/>
+    </stereotypes>
+    <nameVisual xmi:id="_7-hjAnUWEfCgLPzscxyopw" text="">
+      <visualProperties xmi:id="_8tndoHUWEfCgLPzscxyopw" position="2.0,-11.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_7-hjA3UWEfCgLPzscxyopw" aggregationKind="NONE" name="">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72tq0nUWEfCgLPzscxyopw"/>
+      <visualProperties xmi:id="_8tm2knUWEfCgLPzscxyopw" position="-37.0,-36.0"/>
+      <visibility xmi:id="_7-hjBHUWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7-hjBXUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_7-hjBnUWEfCgLPzscxyopw" aggregationKind="NONE" name="medicine" navigable="true">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72H08HUWEfCgLPzscxyopw"/>
+      <visualProperties xmi:id="_8tndoXUWEfCgLPzscxyopw" position="-70.0,-4.0"/>
+      <visibility xmi:id="_7-hjB3UWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7-hjCHUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_7-hjCXUWEfCgLPzscxyopw" sourceAnchor="0.0,81.0" targetAnchor="221.0,91.0" target="_7-rUAHUWEfCgLPzscxyopw" source="_7-hjEnUWEfCgLPzscxyopw">
+    <modelElement href="Medicines-Micro-Service-PMS.uml#_72uR4XUWEfCgLPzscxyopw"/>
+    <stereotypes xmi:id="_7-hjCnUWEfCgLPzscxyopw" name="Reference">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72u48XUWEfCgLPzscxyopw"/>
+    </stereotypes>
+    <nameVisual xmi:id="_7-hjC3UWEfCgLPzscxyopw" text="">
+      <visualProperties xmi:id="_8toEsHUWEfCgLPzscxyopw" position="-20.0,1.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_7-hjDHUWEfCgLPzscxyopw" aggregationKind="NONE" name="">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72u48HUWEfCgLPzscxyopw"/>
+      <visualProperties xmi:id="_8tndonUWEfCgLPzscxyopw" position="-16.0,40.0"/>
+      <visibility xmi:id="_7-hjDXUWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7-hjDnUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_7-hjD3UWEfCgLPzscxyopw" aggregationKind="NONE" name="batches" navigable="true">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72IcA3UWEfCgLPzscxyopw"/>
+      <visualProperties xmi:id="_8toEsXUWEfCgLPzscxyopw" position="-6.0,-48.0"/>
+      <visibility xmi:id="_7-hjEHUWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7-hjEXUWEfCgLPzscxyopw" label="1..*" max="-1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_7-4vYHUWEfCgLPzscxyopw" sourceAnchor="161.0,413.0" targetAnchor="128.0,0.0" target="_7-u-YHUWEfCgLPzscxyopw" source="_7-8ZwHUWEfCgLPzscxyopw">
+    <modelElement href="Medicines-Micro-Service-PMS.uml#_72vgAHUWEfCgLPzscxyopw"/>
+    <stereotypes xmi:id="_7-5Wc3UWEfCgLPzscxyopw" name="Reference">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72vgAnUWEfCgLPzscxyopw"/>
+    </stereotypes>
+    <nameVisual xmi:id="_7-5WcHUWEfCgLPzscxyopw" text="">
+      <visualProperties xmi:id="_8toEs3UWEfCgLPzscxyopw" position="-44.0,-8.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_7-5WcXUWEfCgLPzscxyopw" aggregationKind="NONE" name="">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72vgAXUWEfCgLPzscxyopw"/>
+      <visualProperties xmi:id="_8toEsnUWEfCgLPzscxyopw" position="2.0,-18.0"/>
+      <visibility xmi:id="_7-7LoXUWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7-7LoHUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_7-5WcnUWEfCgLPzscxyopw" aggregationKind="NONE" name="medicineRepository" navigable="true">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72UCMHUWEfCgLPzscxyopw"/>
+      <visualProperties xmi:id="_8toEtHUWEfCgLPzscxyopw" position="46.0,-7.0"/>
+      <visibility xmi:id="_7-7Lo3UWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7-7LonUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:GeneralizationVisual" xmi:id="_7-4vYXUWEfCgLPzscxyopw" sourceAnchor="0.0,130.0" targetAnchor="335.0,125.0" dashed="true" superClass="_7-zP0HUWEfCgLPzscxyopw" subClass="_7-8ZwHUWEfCgLPzscxyopw">
+    <modelElement href="Medicines-Micro-Service-PMS.uml#_71kbUXUWEfCgLPzscxyopw"/>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_7_DHcHUWEfCgLPzscxyopw" sourceAnchor="136.0,0.0" targetAnchor="165.0,249.0" target="_7-zP0HUWEfCgLPzscxyopw" source="_7_GKyXUWEfCgLPzscxyopw">
+    <modelElement href="Medicines-Micro-Service-PMS.uml#_72xVMHUWEfCgLPzscxyopw"/>
+    <stereotypes xmi:id="_7_Dug3UWEfCgLPzscxyopw" name="Reference">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72xVMnUWEfCgLPzscxyopw"/>
+    </stereotypes>
+    <nameVisual xmi:id="_7_DugHUWEfCgLPzscxyopw" text="">
+      <visualProperties xmi:id="_8torwXUWEfCgLPzscxyopw" position="-45.0,-7.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_7_DugXUWEfCgLPzscxyopw" aggregationKind="NONE" name="">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72xVMXUWEfCgLPzscxyopw"/>
+      <visualProperties xmi:id="_8torwHUWEfCgLPzscxyopw" position="1.0,-37.0"/>
+      <visibility xmi:id="_7_EVkXUWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7_EVkHUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_7_DugnUWEfCgLPzscxyopw" aggregationKind="NONE" name="medicineService" navigable="true">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72V3YnUWEfCgLPzscxyopw"/>
+      <visualProperties xmi:id="_8torwnUWEfCgLPzscxyopw" position="45.0,6.0"/>
+      <visibility xmi:id="_7_EVk3UWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7_EVknUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_7_E8oHUWEfCgLPzscxyopw" source="_7_GKyXUWEfCgLPzscxyopw">
+    <modelElement href="Medicines-Micro-Service-PMS.uml#_72wHEHUWEfCgLPzscxyopw"/>
+    <stereotypes xmi:id="_7_E8oXUWEfCgLPzscxyopw" name="Reference">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72wHEnUWEfCgLPzscxyopw"/>
+    </stereotypes>
+    <nameVisual xmi:id="_7_E8onUWEfCgLPzscxyopw" text=""/>
+    <sourceRole xmi:id="_7_E8o3UWEfCgLPzscxyopw" aggregationKind="NONE" name="">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72wHEXUWEfCgLPzscxyopw"/>
+      <visibility xmi:id="_7_E8pHUWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7_E8pXUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_7_E8pnUWEfCgLPzscxyopw" aggregationKind="NONE" name="mockMvc" navigable="true">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72UpQHUWEfCgLPzscxyopw"/>
+      <visibility xmi:id="_7_E8p3UWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7_E8qHUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_7_GKwHUWEfCgLPzscxyopw" source="_7_GKyXUWEfCgLPzscxyopw">
+    <modelElement href="Medicines-Micro-Service-PMS.uml#_72wuIHUWEfCgLPzscxyopw"/>
+    <stereotypes xmi:id="_7_GKwXUWEfCgLPzscxyopw" name="Reference">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72wuInUWEfCgLPzscxyopw"/>
+    </stereotypes>
+    <nameVisual xmi:id="_7_GKwnUWEfCgLPzscxyopw" text=""/>
+    <sourceRole xmi:id="_7_GKw3UWEfCgLPzscxyopw" aggregationKind="NONE" name="">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72wuIXUWEfCgLPzscxyopw"/>
+      <visibility xmi:id="_7_GKxHUWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7_GKxXUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_7_GKxnUWEfCgLPzscxyopw" aggregationKind="NONE" name="objectMapper" navigable="true">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72VQUnUWEfCgLPzscxyopw"/>
+      <visibility xmi:id="_7_GKx3UWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7_GKyHUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:InterfaceVisual" xmi:id="_7-u-YHUWEfCgLPzscxyopw" name="MedicineRepository" associationsIn="_7-4vYHUWEfCgLPzscxyopw">
+    <modelElement href="Medicines-Micro-Service-PMS.uml#_7wjYcHUWEfCgLPzscxyopw"/>
+    <visualProperties xmi:id="_7-u-YXUWEfCgLPzscxyopw" position="-531.0,-522.0" size="256.0,127.0"/>
+    <stereotypes xmi:id="_7-u-YnUWEfCgLPzscxyopw" name="LegacyStyledElement">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7wkmkHUWEfCgLPzscxyopw"/>
+    </stereotypes>
+    <stereotypes xmi:id="_7-u-Y3UWEfCgLPzscxyopw" name="Annotations">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7wnp4HUWEfCgLPzscxyopw"/>
+    </stereotypes>
+    <visibility xmi:id="_7-u-ZHUWEfCgLPzscxyopw" label="+"/>
+    <operations xmi:id="_7-u-ZXUWEfCgLPzscxyopw" name="findByStockStatus">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7wlNoHUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-u-ZnUWEfCgLPzscxyopw" name="StyledElement">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7wmbwHUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-u-Z3UWEfCgLPzscxyopw" label="~"/>
+      <cardinality xmi:id="_7-u-aHUWEfCgLPzscxyopw" label="1..*" max="-1" min="1"/>
+      <outParameters xmi:id="_7-u-aXUWEfCgLPzscxyopw">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7wl0sHUWEfCgLPzscxyopw"/>
+        <type xmi:id="_7-u-anUWEfCgLPzscxyopw" name="MedicineEO">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_7wUH4HUWEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_7-u-a3UWEfCgLPzscxyopw" name="stockStatus">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7wlNoXUWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-u-bHUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-u-bXUWEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_7-u-bnUWEfCgLPzscxyopw" name="findByMedicine_Category">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7wmbwXUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-vlcHUWEfCgLPzscxyopw" name="StyledElement">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7wnC0nUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-vlcXUWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7-vlcnUWEfCgLPzscxyopw" label="1..*" max="-1" min="1"/>
+      <outParameters xmi:id="_7-vlc3UWEfCgLPzscxyopw">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7wnC0HUWEfCgLPzscxyopw"/>
+        <type xmi:id="_7-vldHUWEfCgLPzscxyopw" name="MedicineEO">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_7wUH4HUWEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_7-vldXUWEfCgLPzscxyopw" name="category">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7wmbwnUWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-vldnUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-vld3UWEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_7-XK8HUWEfCgLPzscxyopw" name="MedicineController" associationsOut="_7-Wj4HUWEfCgLPzscxyopw">
+    <modelElement href="Medicines-Micro-Service-PMS.uml#_7v0_sXUWEfCgLPzscxyopw"/>
+    <visualProperties xmi:id="_7-XK8XUWEfCgLPzscxyopw" position="-1308.0,-937.0" size="288.0,280.0"/>
+    <stereotypes xmi:id="_7-XK8nUWEfCgLPzscxyopw" name="LegacyStyledElement">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7v1mwHUWEfCgLPzscxyopw"/>
+    </stereotypes>
+    <stereotypes xmi:id="_7-XK83UWEfCgLPzscxyopw" name="Annotations">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7wOBQHUWEfCgLPzscxyopw"/>
+    </stereotypes>
+    <visibility xmi:id="_7-XK9HUWEfCgLPzscxyopw" label="+"/>
+    <attributes xmi:id="_7-XK9XUWEfCgLPzscxyopw" name="medicineService">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72FYsHUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-XK9nUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_72F_wHUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-XK93UWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7-XK-HUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_7-XK-XUWEfCgLPzscxyopw" name="MedicineService">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7wo4AHUWEfCgLPzscxyopw"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_7-XK-nUWEfCgLPzscxyopw" name="getAllMedicines">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7v1mwXUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-XK-3UWEfCgLPzscxyopw" name="Generics">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7v3b8HUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_7-XK_HUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7v4DAHUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-XK_XUWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7-XK_nUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_7-XK_3UWEfCgLPzscxyopw">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_716ZkHUWEfCgLPzscxyopw"/>
+        <type xmi:id="_7-XLAHUWEfCgLPzscxyopw" name="ResponseEntity">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_71IWcXUWEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_7-XLAXUWEfCgLPzscxyopw" name="getMedicineById">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7v4qEHUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-XLAnUWEfCgLPzscxyopw" name="Generics">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7v54MHUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_7-XLA3UWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7v6fQnUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-XLBHUWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7-XLBXUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_7-XLBnUWEfCgLPzscxyopw">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_716ZkXUWEfCgLPzscxyopw"/>
+        <type xmi:id="_7-XLB3UWEfCgLPzscxyopw" name="ResponseEntity">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_71IWcXUWEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_7-XLCHUWEfCgLPzscxyopw" name="id">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7v4qEXUWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-XLCXUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-XLCnUWEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_7-XLC3UWEfCgLPzscxyopw" name="getMedicineByCategory">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7v7GUnUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-XLDHUWEfCgLPzscxyopw" name="Generics">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7v8UcHUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_7-XLDXUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7v9ikHUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-XLDnUWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7-XLD3UWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_7-XLEHUWEfCgLPzscxyopw">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_716ZknUWEfCgLPzscxyopw"/>
+        <type xmi:id="_7-XLEXUWEfCgLPzscxyopw" name="ResponseEntity">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_71IWcXUWEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_7-XLEnUWEfCgLPzscxyopw" name="category">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7v7GU3UWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-XLE3UWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-XLFHUWEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_7-XLFXUWEfCgLPzscxyopw" name="getMedicineByStockStatus">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7v-JoHUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-XLFnUWEfCgLPzscxyopw" name="Generics">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7v_XwHUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_7-XLF3UWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7wBM8HUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-XLGHUWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7-XLGXUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_7-XLGnUWEfCgLPzscxyopw">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_716Zk3UWEfCgLPzscxyopw"/>
+        <type xmi:id="_7-XLG3UWEfCgLPzscxyopw" name="ResponseEntity">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_71IWcXUWEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_7-XLHHUWEfCgLPzscxyopw" name="status">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7v-JoXUWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-XLHXUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-XLHnUWEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_7-XLH3UWEfCgLPzscxyopw" name="updateMedicineStock">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7wB0AHUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-XLIHUWEfCgLPzscxyopw" name="Generics">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7wDCIHUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_7-XLIXUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7wDpMnUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-XLInUWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7-XLI3UWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_7-XLJHUWEfCgLPzscxyopw">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_717AoHUWEfCgLPzscxyopw"/>
+        <type xmi:id="_7-XLJXUWEfCgLPzscxyopw" name="ResponseEntity">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_71IWcXUWEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_7-XLJnUWEfCgLPzscxyopw" name="id">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7wCbEHUWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-XLJ3UWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-XLKHUWEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_7-XLKXUWEfCgLPzscxyopw" name="newStock">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7wCbEXUWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-XLKnUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-XLK3UWEfCgLPzscxyopw" name="Integer">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_7-XLLHUWEfCgLPzscxyopw" name="getLowStockMedicines">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7wE3UHUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-XLLXUWEfCgLPzscxyopw" name="Generics">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7wFeYHUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_7-XLLnUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7wGsgXUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-XLL3UWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7-XLMHUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_7-XLMXUWEfCgLPzscxyopw">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_717AonUWEfCgLPzscxyopw"/>
+        <type xmi:id="_7-XLMnUWEfCgLPzscxyopw" name="ResponseEntity">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_71IWcXUWEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_7-XLM3UWEfCgLPzscxyopw" name="threshold">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7wE3UXUWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-XLNHUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-XLNXUWEfCgLPzscxyopw" name="Integer">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_7-XLNnUWEfCgLPzscxyopw" name="getExpiredMedicines">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7wHTkXUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-XLN3UWEfCgLPzscxyopw" name="Generics">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7wH6oHUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_7-XLOHUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7wIhsHUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-XLOXUWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7-XLOnUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_7-XLO3UWEfCgLPzscxyopw">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_717Ao3UWEfCgLPzscxyopw"/>
+        <type xmi:id="_7-XLPHUWEfCgLPzscxyopw" name="ResponseEntity">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_71IWcXUWEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_7-XLPXUWEfCgLPzscxyopw" name="getTotalMedicineCount">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7wJIwHUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-XLPnUWEfCgLPzscxyopw" name="Generics">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7wJv0HUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_7-XLP3UWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7wJv0XUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-XLQHUWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7-XLQXUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_7-XLQnUWEfCgLPzscxyopw">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_717ApHUWEfCgLPzscxyopw"/>
+        <type xmi:id="_7-XLQ3UWEfCgLPzscxyopw" name="ResponseEntity">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_71IWcXUWEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_7-XLRHUWEfCgLPzscxyopw" name="deleteMedicine">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7wLlAHUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-XLRXUWEfCgLPzscxyopw" name="Generics">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7wMMEHUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_7-XLRnUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7wNaMHUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-XLR3UWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7-XLSHUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_7-XLSXUWEfCgLPzscxyopw">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_717nsHUWEfCgLPzscxyopw"/>
+        <type xmi:id="_7-XLSnUWEfCgLPzscxyopw" name="ResponseEntity">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_71IWcXUWEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_7-XLS3UWEfCgLPzscxyopw" name="id">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7wLlAXUWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-XLTHUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-XLTXUWEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_7-XLTnUWEfCgLPzscxyopw" name="createMedicine">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_71NO8HUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-XLT3UWEfCgLPzscxyopw" name="Generics">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71N2AHUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_7-XLUHUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71PEIHUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-XLUXUWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7-XLUnUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_7-XLU3UWEfCgLPzscxyopw">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_716ZlHUWEfCgLPzscxyopw"/>
+        <type xmi:id="_7-XLVHUWEfCgLPzscxyopw" name="ResponseEntity">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_71IWcXUWEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_7-XLVXUWEfCgLPzscxyopw" name="medicine">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71NO8XUWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-XLVnUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-XLV3UWEfCgLPzscxyopw" name="MedicineEO">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_7wUH4HUWEfCgLPzscxyopw"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_7-XLWHUWEfCgLPzscxyopw" name="updateMedicine">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_71PrMHUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-XLWXUWEfCgLPzscxyopw" name="Generics">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71QSQHUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_7-XLWnUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71RgYHUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-XLW3UWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7-XLXHUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_7-XLXXUWEfCgLPzscxyopw">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_716ZlXUWEfCgLPzscxyopw"/>
+        <type xmi:id="_7-XLXnUWEfCgLPzscxyopw" name="ResponseEntity">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_71IWcXUWEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_7-XLX3UWEfCgLPzscxyopw" name="id">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71PrMXUWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-XLYHUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-XLYXUWEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_7-XLYnUWEfCgLPzscxyopw" name="medicine">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71PrMnUWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-XLY3UWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-XLZHUWEfCgLPzscxyopw" name="MedicineEO">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_7wUH4HUWEfCgLPzscxyopw"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_7-XLZXUWEfCgLPzscxyopw" name="addMedicineBatch">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_71SHcXUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-XLZnUWEfCgLPzscxyopw" name="Generics">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71SugHUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_7-XLZ3UWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71TVlXUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-XLaHUWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7-XLaXUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_7-XLanUWEfCgLPzscxyopw">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_717AoXUWEfCgLPzscxyopw"/>
+        <type xmi:id="_7-XLa3UWEfCgLPzscxyopw" name="ResponseEntity">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_71IWcXUWEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_7-XLbHUWEfCgLPzscxyopw" name="id">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71SHcnUWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-XLbXUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-XLbnUWEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_7-XLb3UWEfCgLPzscxyopw" name="batch">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71SHc3UWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-XLcHUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-XLcXUWEfCgLPzscxyopw" name="Batch">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_71RgY3UWEfCgLPzscxyopw"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_7-nCkHUWEfCgLPzscxyopw" name="Medicine" associationsIn="_7-hjAHUWEfCgLPzscxyopw">
+    <modelElement href="Medicines-Micro-Service-PMS.uml#_7wXLMHUWEfCgLPzscxyopw"/>
+    <visualProperties xmi:id="_7-nCkXUWEfCgLPzscxyopw" position="-1516.0,-934.0" size="188.0,240.0"/>
+    <keywords xmi:id="_7-nCknUWEfCgLPzscxyopw" keyword="static"/>
+    <stereotypes xmi:id="_7-nCk3UWEfCgLPzscxyopw" name="Annotations">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7wYZUHUWEfCgLPzscxyopw"/>
+    </stereotypes>
+    <visibility xmi:id="_7-nClHUWEfCgLPzscxyopw" label="+"/>
+    <attributes xmi:id="_7-nClXUWEfCgLPzscxyopw" name="name">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72MGZHUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-nClnUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_72MtcHUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-nCl3UWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7-nCmHUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_7-nCmXUWEfCgLPzscxyopw" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_7-nCmnUWEfCgLPzscxyopw" name="description">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72MtdXUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-nCm3UWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_72NUgHUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-nCnHUWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7-nCnXUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_7-nCnnUWEfCgLPzscxyopw" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_7-nCn3UWEfCgLPzscxyopw" name="category">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72NUg3UWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-nCoHUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_72OioHUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-nCoXUWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7-nConUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_7-nCo3UWEfCgLPzscxyopw" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_7-nCpHUWEfCgLPzscxyopw" name="manufacturer">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72OipXUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-nCpXUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_72PJsHUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-nCpnUWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7-nCp3UWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_7-nCqHUWEfCgLPzscxyopw" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_7-nCqXUWEfCgLPzscxyopw" name="price">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72PJtXUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-nCqnUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_72PJtnUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-nCq3UWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7-nCrHUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_7-nCrXUWEfCgLPzscxyopw" name="BigDecimal">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71Vx0HUWEfCgLPzscxyopw"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_7-nCrnUWEfCgLPzscxyopw" name="addedAt">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72PwxHUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-nCr3UWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_72PwxXUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-nCsHUWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7-nCsXUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_7-nCsnUWEfCgLPzscxyopw" name="Date">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71WY4HUWEfCgLPzscxyopw"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_7-nCs3UWEfCgLPzscxyopw" name="medImg">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72PwyHUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-nCtHUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_72QX0HUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-nCtXUWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7-nCtnUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_7-nCt3UWEfCgLPzscxyopw" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_7-nCuHUWEfCgLPzscxyopw" name="imageData">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72QX03UWEfCgLPzscxyopw"/>
+      <visibility xmi:id="_7-nCuXUWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7-nCunUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_7-nCu3UWEfCgLPzscxyopw" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_7-nCvHUWEfCgLPzscxyopw" name="imageType">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72QX1HUWEfCgLPzscxyopw"/>
+      <visibility xmi:id="_7-nCvXUWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7-nCvnUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_7-nCv3UWEfCgLPzscxyopw" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_7-hjEnUWEfCgLPzscxyopw" name="MedicineEO" associationsOut="_7-fGwHUWEfCgLPzscxyopw _7-fGwXUWEfCgLPzscxyopw _7-hjAHUWEfCgLPzscxyopw _7-hjCXUWEfCgLPzscxyopw">
+    <modelElement href="Medicines-Micro-Service-PMS.uml#_7wUH4HUWEfCgLPzscxyopw"/>
+    <visualProperties xmi:id="_7-hjE3UWEfCgLPzscxyopw" position="-1391.0,-657.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_7-hjFHUWEfCgLPzscxyopw" name="LegacyStyledElement">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7wUu8HUWEfCgLPzscxyopw"/>
+    </stereotypes>
+    <stereotypes xmi:id="_7-hjFXUWEfCgLPzscxyopw" name="Annotations">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7wdR0HUWEfCgLPzscxyopw"/>
+    </stereotypes>
+    <visibility xmi:id="_7-hjFnUWEfCgLPzscxyopw" label="+"/>
+    <attributes xmi:id="_7-hjF3UWEfCgLPzscxyopw" name="id">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72HN4HUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-hjGHUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_72HN4XUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-hjGXUWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7-hjGnUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_7-hjG3UWEfCgLPzscxyopw" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_7-hjHHUWEfCgLPzscxyopw" name="medicine">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72H08HUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-hjHXUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_72H08XUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-hjHnUWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7-hjH3UWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_7-hjIHUWEfCgLPzscxyopw" name="Medicine">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7wXLMHUWEfCgLPzscxyopw"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_7-hjIXUWEfCgLPzscxyopw" name="batches">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72IcA3UWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-hjInUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_72JDEHUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-hjI3UWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7-hjJHUWEfCgLPzscxyopw" label="1..*" max="-1" min="1"/>
+      <type xmi:id="_7-hjJXUWEfCgLPzscxyopw" name="Batch">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7waOgHUWEfCgLPzscxyopw"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_7-hjJnUWEfCgLPzscxyopw" name="totalStock">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72JDFHUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-hjJ3UWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_72JqIHUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-hjKHUWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7-hjKXUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_7-hjKnUWEfCgLPzscxyopw" name="Integer">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_7-hjK3UWEfCgLPzscxyopw" name="minimumStockLevel">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72JqJnUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-hjLHUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_72JqJ3UWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-hjLXUWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7-hjLnUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_7-hjL3UWEfCgLPzscxyopw" name="Integer">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_7-hjMHUWEfCgLPzscxyopw" name="maximumStockLevel">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72JqLXUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-hjMXUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_72KRMHUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-hjMnUWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7-hjM3UWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_7-hjNHUWEfCgLPzscxyopw" name="Integer">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_7-hjNXUWEfCgLPzscxyopw" name="reorderPoint">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72KRNnUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-hjNnUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_72K4QHUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-hjN3UWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7-hjOHUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_7-hjOXUWEfCgLPzscxyopw" name="Integer">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_7-hjOnUWEfCgLPzscxyopw" name="stockStatus">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72K4RnUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-hjO3UWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_72LfUHUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-hjPHUWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7-hjPXUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_7-hjPnUWEfCgLPzscxyopw" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_7-hjP3UWEfCgLPzscxyopw" name="lastUpdated">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72LfU3UWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-hjQHUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_72MGYHUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-hjQXUWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7-hjQnUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_7-hjQ3UWEfCgLPzscxyopw" name="Date">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71WY4HUWEfCgLPzscxyopw"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_7-hjRHUWEfCgLPzscxyopw" name="image">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72MGY3UWEfCgLPzscxyopw"/>
+      <visibility xmi:id="_7-hjRXUWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7-hjRnUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_7-hjR3UWEfCgLPzscxyopw" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_7-rUAHUWEfCgLPzscxyopw" name="Batch" associationsIn="_7-hjCXUWEfCgLPzscxyopw">
+    <modelElement href="Medicines-Micro-Service-PMS.uml#_7waOgHUWEfCgLPzscxyopw"/>
+    <visualProperties xmi:id="_7-rUAXUWEfCgLPzscxyopw" position="-1656.0,-667.0" size="-1.0,-1.0"/>
+    <keywords xmi:id="_7-rUAnUWEfCgLPzscxyopw" keyword="static"/>
+    <stereotypes xmi:id="_7-rUA3UWEfCgLPzscxyopw" name="Annotations">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7wbcoHUWEfCgLPzscxyopw"/>
+    </stereotypes>
+    <visibility xmi:id="_7-rUBHUWEfCgLPzscxyopw" label="+"/>
+    <attributes xmi:id="_7-rUBXUWEfCgLPzscxyopw" name="batchNo">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72Q-4HUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-rUBnUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_72Q-4XUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-rUB3UWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7-rUCHUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_7-rUCXUWEfCgLPzscxyopw" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_7-rUCnUWEfCgLPzscxyopw" name="quantity">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72Q-5nUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-rUC3UWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_72Rl8HUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-rUDHUWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7-rUDXUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_7-rUDnUWEfCgLPzscxyopw" name="Integer">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_7-rUD3UWEfCgLPzscxyopw" name="manufactureDate">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72Rl9nUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-rUEHUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_72Rl93UWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-rUEXUWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7-rUEnUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_7-rUE3UWEfCgLPzscxyopw" name="Date">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71WY4HUWEfCgLPzscxyopw"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_7-rUFHUWEfCgLPzscxyopw" name="expiryDate">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72Rl-nUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-rUFXUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_72SNAHUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-rUFnUWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7-rUF3UWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_7-rUGHUWEfCgLPzscxyopw" name="Date">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71WY4HUWEfCgLPzscxyopw"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_7-rUGXUWEfCgLPzscxyopw" name="purchasePrice">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72SNA3UWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-rUGnUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_72SNBHUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-rUG3UWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7-rUHHUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_7-rUHXUWEfCgLPzscxyopw" name="BigDecimal">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71Vx0HUWEfCgLPzscxyopw"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_7-rUHnUWEfCgLPzscxyopw" name="status">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72S0EHUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-rUH3UWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_72S0EXUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-rUIHUWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7-rUIXUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_7-rUInUWEfCgLPzscxyopw" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:InterfaceVisual" xmi:id="_7-zP0HUWEfCgLPzscxyopw" name="MedicineService" associationsIn="_7-fGwHUWEfCgLPzscxyopw _7-fGwXUWEfCgLPzscxyopw _7-Wj4HUWEfCgLPzscxyopw _7_DHcHUWEfCgLPzscxyopw" subclassedBy="_7-4vYXUWEfCgLPzscxyopw">
+    <modelElement href="Medicines-Micro-Service-PMS.uml#_7wo4AHUWEfCgLPzscxyopw"/>
+    <visualProperties xmi:id="_7-zP0XUWEfCgLPzscxyopw" position="-953.0,-939.0" size="335.0,249.0"/>
+    <visibility xmi:id="_7-zP0nUWEfCgLPzscxyopw" label="+"/>
+    <attributes xmi:id="_7-zP03UWEfCgLPzscxyopw" name="allMedicines">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7wpfEHUWEfCgLPzscxyopw"/>
+      <visibility xmi:id="_7-zP1HUWEfCgLPzscxyopw" label="~"/>
+      <cardinality xmi:id="_7-zP1XUWEfCgLPzscxyopw" label="1..*" max="-1" min="1"/>
+      <type xmi:id="_7-zP1nUWEfCgLPzscxyopw" name="MedicineEO">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7wUH4HUWEfCgLPzscxyopw"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_7-zP13UWEfCgLPzscxyopw" name="expiredMedicines">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7wtwgnUWEfCgLPzscxyopw"/>
+      <visibility xmi:id="_7-zP2HUWEfCgLPzscxyopw" label="~"/>
+      <cardinality xmi:id="_7-zP2XUWEfCgLPzscxyopw" label="1..*" max="-1" min="1"/>
+      <type xmi:id="_7-zP2nUWEfCgLPzscxyopw" name="MedicineEO">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7wUH4HUWEfCgLPzscxyopw"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_7-zP23UWEfCgLPzscxyopw" name="totalMedicineCount">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7wuXkXUWEfCgLPzscxyopw"/>
+      <visibility xmi:id="_7-zP3HUWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7-zP3XUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_7-zP3nUWEfCgLPzscxyopw" name="Long">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_72BHQHUWEfCgLPzscxyopw"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_7-zP33UWEfCgLPzscxyopw" name="getMedicineById">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7wqGIHUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-zP4HUWEfCgLPzscxyopw" name="Generics">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7wqtMHUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-zP4XUWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7-zP4nUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_7-zP43UWEfCgLPzscxyopw">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_72AgMXUWEfCgLPzscxyopw"/>
+        <type xmi:id="_7-zP5HUWEfCgLPzscxyopw" name="Optional">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_71HIUXUWEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_7-zP5XUWEfCgLPzscxyopw" name="id">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7wqGIXUWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-zP5nUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-zP53UWEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_7-zP6HUWEfCgLPzscxyopw" name="getMedicineByCategory">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7wrUQHUWEfCgLPzscxyopw"/>
+      <visibility xmi:id="_7-zP6XUWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7-zP6nUWEfCgLPzscxyopw" label="1..*" max="-1" min="1"/>
+      <outParameters xmi:id="_7-zP63UWEfCgLPzscxyopw">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7wrUQnUWEfCgLPzscxyopw"/>
+        <type xmi:id="_7-zP7HUWEfCgLPzscxyopw" name="MedicineEO">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_7wUH4HUWEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_7-zP7XUWEfCgLPzscxyopw" name="category">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7wrUQXUWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-zP7nUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-zP73UWEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_7-zP8HUWEfCgLPzscxyopw" name="getMedicineByStockStatus">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7wr7UHUWEfCgLPzscxyopw"/>
+      <visibility xmi:id="_7-zP8XUWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7-zP8nUWEfCgLPzscxyopw" label="1..*" max="-1" min="1"/>
+      <outParameters xmi:id="_7-zP83UWEfCgLPzscxyopw">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7wr7UnUWEfCgLPzscxyopw"/>
+        <type xmi:id="_7-zP9HUWEfCgLPzscxyopw" name="MedicineEO">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_7wUH4HUWEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_7-zP9XUWEfCgLPzscxyopw" name="status">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7wr7UXUWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-zP9nUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-zP93UWEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_7-zP-HUWEfCgLPzscxyopw" name="updateMedicineStock">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7wsiYHUWEfCgLPzscxyopw"/>
+      <visibility xmi:id="_7-zP-XUWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7-zP-nUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_7-zP-3UWEfCgLPzscxyopw">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71hYBHUWEfCgLPzscxyopw"/>
+        <type xmi:id="_7-zP_HUWEfCgLPzscxyopw" name="MedicineEO">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_7wUH4HUWEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_7-zP_XUWEfCgLPzscxyopw" name="id">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7wsiYXUWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-zP_nUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-zP_3UWEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_7-zQAHUWEfCgLPzscxyopw" name="newStock">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7wsiYnUWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-zQAXUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-zQAnUWEfCgLPzscxyopw" name="Integer">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_7-zQA3UWEfCgLPzscxyopw" name="deleteMedicineById">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7wtJcHUWEfCgLPzscxyopw"/>
+      <visibility xmi:id="_7-zQBHUWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7-zQBXUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <parameters xmi:id="_7-zQBnUWEfCgLPzscxyopw" name="id">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7wtJcXUWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-zQB3UWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-zQCHUWEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_7-zQCXUWEfCgLPzscxyopw" name="getLowStockMedicines">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7wtJcnUWEfCgLPzscxyopw"/>
+      <visibility xmi:id="_7-zQCnUWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7-zQC3UWEfCgLPzscxyopw" label="1..*" max="-1" min="1"/>
+      <outParameters xmi:id="_7-zQDHUWEfCgLPzscxyopw">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7wtwgHUWEfCgLPzscxyopw"/>
+        <type xmi:id="_7-zQDXUWEfCgLPzscxyopw" name="MedicineEO">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_7wUH4HUWEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_7-zQDnUWEfCgLPzscxyopw" name="threshold">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7wtJc3UWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-zQD3UWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-zQEHUWEfCgLPzscxyopw" name="Integer">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_7-zQEXUWEfCgLPzscxyopw" name="createMedicine">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_71gJ4HUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-zQEnUWEfCgLPzscxyopw" name="LegacyStyledElement">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71gJ43UWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-zQE3UWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7-zQFHUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_7-zQFXUWEfCgLPzscxyopw">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71gJ4nUWEfCgLPzscxyopw"/>
+        <type xmi:id="_7-zQFnUWEfCgLPzscxyopw" name="MedicineEO">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_7wUH4HUWEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_7-zQF3UWEfCgLPzscxyopw" name="medicine">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71gJ4XUWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-zQGHUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-zQGXUWEfCgLPzscxyopw" name="MedicineEO">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_7wUH4HUWEfCgLPzscxyopw"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_7-zQGnUWEfCgLPzscxyopw" name="updateMedicine">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_71gw8nUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-zQG3UWEfCgLPzscxyopw" name="LegacyStyledElement">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71hYAXUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-zQHHUWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7-zQHXUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_7-zQHnUWEfCgLPzscxyopw">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71hYAHUWEfCgLPzscxyopw"/>
+        <type xmi:id="_7-zQH3UWEfCgLPzscxyopw" name="MedicineEO">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_7wUH4HUWEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_7-zQIHUWEfCgLPzscxyopw" name="id">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71gw83UWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-z24HUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-z24XUWEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_7-z24nUWEfCgLPzscxyopw" name="medicineDetails">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71gw9HUWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-z243UWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-z25HUWEfCgLPzscxyopw" name="MedicineEO">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_7wUH4HUWEfCgLPzscxyopw"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_7-z25XUWEfCgLPzscxyopw" name="addMedicineBatch">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_71h_EHUWEfCgLPzscxyopw"/>
+      <visibility xmi:id="_7-z25nUWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7-z253UWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_7-z26HUWEfCgLPzscxyopw">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71h_E3UWEfCgLPzscxyopw"/>
+        <type xmi:id="_7-z26XUWEfCgLPzscxyopw" name="MedicineEO">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_7wUH4HUWEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_7-z26nUWEfCgLPzscxyopw" name="id">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71h_EXUWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-z263UWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-z27HUWEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_7-z27XUWEfCgLPzscxyopw" name="batch">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71h_EnUWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-z27nUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-z273UWEfCgLPzscxyopw" name="Batch">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_71RgY3UWEfCgLPzscxyopw"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_7_GKyXUWEfCgLPzscxyopw" name="MedicineControllerTest" associationsOut="_7_DHcHUWEfCgLPzscxyopw _7_E8oHUWEfCgLPzscxyopw _7_GKwHUWEfCgLPzscxyopw">
+    <modelElement href="Medicines-Micro-Service-PMS.uml#_7xBSgHUWEfCgLPzscxyopw"/>
+    <visualProperties xmi:id="_7_GKynUWEfCgLPzscxyopw" position="-924.0,-662.0" size="221.0,344.0"/>
+    <stereotypes xmi:id="_7_GKy3UWEfCgLPzscxyopw" name="LegacyStyledElement">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7xB5kHUWEfCgLPzscxyopw"/>
+    </stereotypes>
+    <stereotypes xmi:id="_7_GKzHUWEfCgLPzscxyopw" name="Annotations">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7xLqkHUWEfCgLPzscxyopw"/>
+    </stereotypes>
+    <visibility xmi:id="_7_GKzXUWEfCgLPzscxyopw" label="+"/>
+    <attributes xmi:id="_7_GKznUWEfCgLPzscxyopw" name="mockMvc">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72UpQHUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7_GKz3UWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_72VQUHUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7_GK0HUWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7_GK0XUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_7_GK0nUWEfCgLPzscxyopw" name="MockMvc">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71wokHUWEfCgLPzscxyopw"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_7_GK03UWEfCgLPzscxyopw" name="objectMapper">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72VQUnUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7_GK1HUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_72V3YHUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7_GK1XUWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7_GK1nUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_7_GK13UWEfCgLPzscxyopw" name="ObjectMapper">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71woknUWEfCgLPzscxyopw"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_7_GK2HUWEfCgLPzscxyopw" name="medicineService">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72V3YnUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7_GK2XUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_72V3Y3UWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7_GK2nUWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7_GK23UWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_7_GK3HUWEfCgLPzscxyopw" name="MedicineService">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7wo4AHUWEfCgLPzscxyopw"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_7_GK3XUWEfCgLPzscxyopw" name="createSampleMedicine">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7xCgoHUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7_GK3nUWEfCgLPzscxyopw" name="StyledElement">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7xDHsHUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7_GK33UWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7_GK4HUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_7_GK4XUWEfCgLPzscxyopw">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71x2sHUWEfCgLPzscxyopw"/>
+        <type xmi:id="_7_GK4nUWEfCgLPzscxyopw" name="MedicineEO">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_7wUH4HUWEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_7_GK43UWEfCgLPzscxyopw" name="testGetAllMedicines">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7xDHsXUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7_GK5HUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7xDHsnUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7_GK5XUWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7_GK5nUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_7_GK53UWEfCgLPzscxyopw" name="testGetMedicineById">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7xEV0HUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7_GK6HUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7xEV0XUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7_GK6XUWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7_GK6nUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_7_GK63UWEfCgLPzscxyopw" name="testGetMedicineByCategory">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7xE84HUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7_GK7HUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7xE84XUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7_GK7XUWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7_GK7nUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_7_GK73UWEfCgLPzscxyopw" name="testGetMedicineByStockStatus">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7xFj8HUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7_GK8HUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7xFj8XUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7_GK8XUWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7_GK8nUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_7_GK83UWEfCgLPzscxyopw" name="testCreateMedicine">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7xFj83UWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7_GK9HUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7xGLAHUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7_GK9XUWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7_GK9nUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_7_GK93UWEfCgLPzscxyopw" name="testUpdateMedicine">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7xGyEHUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7_GK-HUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7xGyEXUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7_GK-XUWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7_Gx0HUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_7_Gx0XUWEfCgLPzscxyopw" name="testUpdateMedicineStock">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7xHZIXUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7_Gx0nUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7xHZInUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7_Gx03UWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7_Gx1HUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_7_Gx1XUWEfCgLPzscxyopw" name="testAddMedicineBatch">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7xIAMXUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7_Gx1nUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7xIAMnUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7_Gx13UWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7_Gx2HUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_7_Gx2XUWEfCgLPzscxyopw" name="testGetLowStockMedicines">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7xInQXUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7_Gx2nUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7xInQnUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7_Gx23UWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7_Gx3HUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_7_Gx3XUWEfCgLPzscxyopw" name="testGetExpiredMedicines">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7xInRHUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7_Gx3nUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7xJOUHUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7_Gx33UWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7_Gx4HUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_7_Gx4XUWEfCgLPzscxyopw" name="testGetTotalMedicineCount">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7xJ1YHUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7_Gx4nUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7xKccHUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7_Gx43UWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7_Gx5HUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_7_Gx5XUWEfCgLPzscxyopw" name="testDeleteMedicine">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7xKccnUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7_Gx5nUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7xLDgHUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7_Gx53UWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7_Gx6HUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_7-8ZwHUWEfCgLPzscxyopw" name="MedicineServiceImpl" associationsOut="_7-4vYHUWEfCgLPzscxyopw" generalizations="_7-4vYXUWEfCgLPzscxyopw">
+    <modelElement href="Medicines-Micro-Service-PMS.uml#_7wxa4HUWEfCgLPzscxyopw"/>
+    <visualProperties xmi:id="_7-8ZwXUWEfCgLPzscxyopw" position="-564.0,-944.0" size="518.0,413.0"/>
+    <stereotypes xmi:id="_7-8ZwnUWEfCgLPzscxyopw" name="LegacyStyledElement">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7wyB8HUWEfCgLPzscxyopw"/>
+    </stereotypes>
+    <stereotypes xmi:id="_7-8Zw3UWEfCgLPzscxyopw" name="Annotations">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7w7L4nUWEfCgLPzscxyopw"/>
+    </stereotypes>
+    <visibility xmi:id="_7-8ZxHUWEfCgLPzscxyopw" label="+"/>
+    <attributes xmi:id="_7-8ZxXUWEfCgLPzscxyopw" name="medicineRepository">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_72UCMHUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-8ZxnUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_72UCMXUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-8Zx3UWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7-8ZyHUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <type xmi:id="_7-8ZyXUWEfCgLPzscxyopw" name="MedicineRepository">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7wjYcHUWEfCgLPzscxyopw"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_7-8ZynUWEfCgLPzscxyopw" name="getAllMedicines">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7wypAHUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-8Zy3UWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7wzQEnUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-8ZzHUWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7-8ZzXUWEfCgLPzscxyopw" label="1..*" max="-1" min="1"/>
+      <outParameters xmi:id="_7-8ZznUWEfCgLPzscxyopw">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7wzQEHUWEfCgLPzscxyopw"/>
+        <type xmi:id="_7-8Zz3UWEfCgLPzscxyopw" name="MedicineEO">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_7wUH4HUWEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_7-8Z0HUWEfCgLPzscxyopw" name="getMedicineById">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7wz3IHUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-8Z0XUWEfCgLPzscxyopw" name="Generics">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7w0eMHUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_7-8Z0nUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7w0eMXUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-8Z03UWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7-8Z1HUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_7-8Z1XUWEfCgLPzscxyopw">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_72BuUHUWEfCgLPzscxyopw"/>
+        <type xmi:id="_7-8Z1nUWEfCgLPzscxyopw" name="Optional">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_71HIUXUWEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_7-8Z13UWEfCgLPzscxyopw" name="id">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7wz3IXUWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-8Z2HUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-8Z2XUWEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_7-8Z2nUWEfCgLPzscxyopw" name="getMedicineByCategory">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7w0eM3UWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-8Z23UWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7w1FQ3UWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-8Z3HUWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7-8Z3XUWEfCgLPzscxyopw" label="1..*" max="-1" min="1"/>
+      <outParameters xmi:id="_7-8Z3nUWEfCgLPzscxyopw">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7w1FQXUWEfCgLPzscxyopw"/>
+        <type xmi:id="_7-8Z33UWEfCgLPzscxyopw" name="MedicineEO">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_7wUH4HUWEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_7-8Z4HUWEfCgLPzscxyopw" name="category">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7w1FQHUWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-8Z4XUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-8Z4nUWEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_7-8Z43UWEfCgLPzscxyopw" name="getMedicineByStockStatus">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7w1sUHUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-8Z5HUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7w2TY3UWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-8Z5XUWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7-8Z5nUWEfCgLPzscxyopw" label="1..*" max="-1" min="1"/>
+      <outParameters xmi:id="_7-8Z53UWEfCgLPzscxyopw">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7w2TYXUWEfCgLPzscxyopw"/>
+        <type xmi:id="_7-8Z6HUWEfCgLPzscxyopw" name="MedicineEO">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_7wUH4HUWEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_7-8Z6XUWEfCgLPzscxyopw" name="status">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7w2TYHUWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-8Z6nUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-8Z63UWEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_7-8Z7HUWEfCgLPzscxyopw" name="updateMedicineStock">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7w26cXUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-8Z7XUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7w3hgnUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-8Z7nUWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7-8Z73UWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_7-8Z8HUWEfCgLPzscxyopw">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71m3lXUWEfCgLPzscxyopw"/>
+        <type xmi:id="_7-8Z8XUWEfCgLPzscxyopw" name="MedicineEO">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_7wUH4HUWEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_7-8Z8nUWEfCgLPzscxyopw" name="id">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7w3hgHUWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-8Z83UWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-8Z9HUWEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_7-8Z9XUWEfCgLPzscxyopw" name="newStock">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7w3hgXUWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-8Z9nUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-8Z93UWEfCgLPzscxyopw" name="Integer">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_7-8Z-HUWEfCgLPzscxyopw" name="getLowStockMedicines">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7w4IkHUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-8Z-XUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7w4vonUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-8Z-nUWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7-8Z-3UWEfCgLPzscxyopw" label="1..*" max="-1" min="1"/>
+      <outParameters xmi:id="_7-8Z_HUWEfCgLPzscxyopw">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7w4voHUWEfCgLPzscxyopw"/>
+        <type xmi:id="_7-8Z_XUWEfCgLPzscxyopw" name="MedicineEO">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_7wUH4HUWEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_7-8Z_nUWEfCgLPzscxyopw" name="threshold">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7w4IkXUWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-8Z_3UWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-8aAHUWEfCgLPzscxyopw" name="Integer">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_7-8aAXUWEfCgLPzscxyopw" name="getExpiredMedicines">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7w5WsXUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-8aAnUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7w59wHUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-8aA3UWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7-8aBHUWEfCgLPzscxyopw" label="1..*" max="-1" min="1"/>
+      <outParameters xmi:id="_7-8aBXUWEfCgLPzscxyopw">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7w5WsnUWEfCgLPzscxyopw"/>
+        <type xmi:id="_7-8aBnUWEfCgLPzscxyopw" name="MedicineEO">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_7wUH4HUWEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_7-8aB3UWEfCgLPzscxyopw" name="getTotalMedicineCount">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7w59wnUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-8aCHUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7w59w3UWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-8aCXUWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7-8aCnUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_7-8aC3UWEfCgLPzscxyopw">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_72BuUXUWEfCgLPzscxyopw"/>
+        <type xmi:id="_7-8aDHUWEfCgLPzscxyopw" name="Long">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_72BHQHUWEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_7-8aDXUWEfCgLPzscxyopw" name="deleteMedicineById">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_7w6k0HUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-8aDnUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7w7L4HUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-8aD3UWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7-8aEHUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <parameters xmi:id="_7-8aEXUWEfCgLPzscxyopw" name="id">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_7w6k0XUWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-8aEnUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-8aE3UWEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_7-8aFHUWEfCgLPzscxyopw" name="createMedicine">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_71lpcHUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-8aFXUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71mQgHUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-8aFnUWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7-8aF3UWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_7-8aGHUWEfCgLPzscxyopw">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71lpcnUWEfCgLPzscxyopw"/>
+        <type xmi:id="_7-8aGXUWEfCgLPzscxyopw" name="MedicineEO">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_7wUH4HUWEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_7-8aGnUWEfCgLPzscxyopw" name="medicine">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71lpcXUWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-8aG3UWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-8aHHUWEfCgLPzscxyopw" name="MedicineEO">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_7wUH4HUWEfCgLPzscxyopw"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_7-8aHXUWEfCgLPzscxyopw" name="updateMedicine">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_71mQgnUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-8aHnUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71m3k3UWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-8aH3UWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7-8aIHUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_7-8aIXUWEfCgLPzscxyopw">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71m3kHUWEfCgLPzscxyopw"/>
+        <type xmi:id="_7-8aInUWEfCgLPzscxyopw" name="MedicineEO">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_7wUH4HUWEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_7-8aI3UWEfCgLPzscxyopw" name="id">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71mQg3UWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-8aJHUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-8aJXUWEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_7-8aJnUWEfCgLPzscxyopw" name="medicineDetails">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71mQhHUWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-8aJ3UWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-8aKHUWEfCgLPzscxyopw" name="MedicineEO">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_7wUH4HUWEfCgLPzscxyopw"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_7-8aKXUWEfCgLPzscxyopw" name="addMedicineBatch">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_71neoHUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-8aKnUWEfCgLPzscxyopw" name="Annotations">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71nepHUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-8aK3UWEfCgLPzscxyopw" label="+"/>
+      <cardinality xmi:id="_7-8aLHUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_7-8aLXUWEfCgLPzscxyopw">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71neo3UWEfCgLPzscxyopw"/>
+        <type xmi:id="_7-8aLnUWEfCgLPzscxyopw" name="MedicineEO">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_7wUH4HUWEfCgLPzscxyopw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_7-8aL3UWEfCgLPzscxyopw" name="id">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71neoXUWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-8aMHUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-8aMXUWEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_7-8aMnUWEfCgLPzscxyopw" name="batch">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71neonUWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-8aM3UWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-8aNHUWEfCgLPzscxyopw" name="Batch">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_71RgY3UWEfCgLPzscxyopw"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_7-8aNXUWEfCgLPzscxyopw" name="preprocessMedicine">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_71oFsHUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-8aNnUWEfCgLPzscxyopw" name="StyledElement">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71oFsnUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-8aN3UWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7-8aOHUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <parameters xmi:id="_7-8aOXUWEfCgLPzscxyopw" name="medicine">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71oFsXUWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-8aOnUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-8aO3UWEfCgLPzscxyopw" name="MedicineEO">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_7wUH4HUWEfCgLPzscxyopw"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_7-8aPHUWEfCgLPzscxyopw" name="determineStockStatus">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_71oFs3UWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-8aPXUWEfCgLPzscxyopw" name="StyledElement">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71oswHUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-8aPnUWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7-8aP3UWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <parameters xmi:id="_7-8aQHUWEfCgLPzscxyopw" name="medicine">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71oFtHUWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-8aQXUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-8aQnUWEfCgLPzscxyopw" name="MedicineEO">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_7wUH4HUWEfCgLPzscxyopw"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_7-8aQ3UWEfCgLPzscxyopw" name="validateBatches">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_71oswXUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-8aRHUWEfCgLPzscxyopw" name="StyledElement">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71osw3UWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-8aRXUWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7-8aRnUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <parameters xmi:id="_7-8aR3UWEfCgLPzscxyopw" name="medicine">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71oswnUWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-8aSHUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-8aSXUWEfCgLPzscxyopw" name="MedicineEO">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_7wUH4HUWEfCgLPzscxyopw"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_7-8aSnUWEfCgLPzscxyopw" name="validateBatch">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_71osxHUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-8aS3UWEfCgLPzscxyopw" name="StyledElement">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71pT0HUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-8aTHUWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7-8aTXUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <parameters xmi:id="_7-8aTnUWEfCgLPzscxyopw" name="batch">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71osxXUWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-8aT3UWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-8aUHUWEfCgLPzscxyopw" name="Batch">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_71RgY3UWEfCgLPzscxyopw"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_7-8aUXUWEfCgLPzscxyopw" name="determineBatchStatus">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_71pT0XUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-8aUnUWEfCgLPzscxyopw" name="StyledElement">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71pT1HUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-8aU3UWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7-8aVHUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_7-8aVXUWEfCgLPzscxyopw">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71pT03UWEfCgLPzscxyopw"/>
+        <type xmi:id="_7-8aVnUWEfCgLPzscxyopw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_7-8aV3UWEfCgLPzscxyopw" name="batch">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71pT0nUWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-8aWHUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-8aWXUWEfCgLPzscxyopw" name="Batch">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_71RgY3UWEfCgLPzscxyopw"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_7-8aWnUWEfCgLPzscxyopw" name="updateTotalStock">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_71pT1XUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-8aW3UWEfCgLPzscxyopw" name="StyledElement">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71p64HUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-8aXHUWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7-8aXXUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <parameters xmi:id="_7-8aXnUWEfCgLPzscxyopw" name="medicine">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71pT1nUWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-8aX3UWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-8aYHUWEfCgLPzscxyopw" name="MedicineEO">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_7wUH4HUWEfCgLPzscxyopw"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_7-8aYXUWEfCgLPzscxyopw" name="updateMedicineFields">
+      <modelElement href="Medicines-Micro-Service-PMS.uml#_71p64XUWEfCgLPzscxyopw"/>
+      <stereotypes xmi:id="_7-8aYnUWEfCgLPzscxyopw" name="StyledElement">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71p65HUWEfCgLPzscxyopw"/>
+      </stereotypes>
+      <visibility xmi:id="_7-8aY3UWEfCgLPzscxyopw" label="-"/>
+      <cardinality xmi:id="_7-8aZHUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+      <parameters xmi:id="_7-8aZXUWEfCgLPzscxyopw" name="existingMedicine">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71p64nUWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-8aZnUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-8aZ3UWEfCgLPzscxyopw" name="MedicineEO">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_7wUH4HUWEfCgLPzscxyopw"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_7-8aaHUWEfCgLPzscxyopw" name="updatedMedicine">
+        <modelElement href="Medicines-Micro-Service-PMS.uml#_71p643UWEfCgLPzscxyopw"/>
+        <cardinality xmi:id="_7-8aaXUWEfCgLPzscxyopw" label="1" max="1" min="1"/>
+        <type xmi:id="_7-8aanUWEfCgLPzscxyopw" name="MedicineEO">
+          <modelElement href="Medicines-Micro-Service-PMS.uml#_7wUH4HUWEfCgLPzscxyopw"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+</com.yattasolutions.uml.diagrams.classifier:ClassDiagram>
